@@ -1,0 +1,27 @@
+name: Build APK debug
+on:
+  push:
+  workflow_dispatch:
+jobs:
+  test-and-build:
+    runs-on: ubuntu-22.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Tests
+        run: |
+          pip install pytest pillow
+          python -m pytest -q
+      - name: Build debug APK
+        uses: ArtemSBulgakov/buildozer-action@v1
+        id: buildozer
+        with:
+          command: buildozer android debug
+          buildozer_version: stable
+      - name: Upload APK
+        uses: actions/upload-artifact@v4
+        with:
+          name: nexakids-debug-apk
+          path: ${{ steps.buildozer.outputs.filename }}
