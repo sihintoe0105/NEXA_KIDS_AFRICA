@@ -1,0 +1,821 @@
+{
+ "homophones": [
+  {
+   "id": "hom1",
+   "type": "qcm",
+   "text": "Complète : Il ___ faim.",
+   "choices": [
+    "a",
+    "à"
+   ],
+   "answer": 0,
+   "correction": "« a » = verbe avoir : on peut dire « il avait faim ».",
+   "niveau": 3,
+   "theme": "homophones"
+  },
+  {
+   "id": "hom2",
+   "type": "qcm",
+   "text": "Complète : Je vais ___ l'école.",
+   "choices": [
+    "a",
+    "à"
+   ],
+   "answer": 1,
+   "correction": "« à » est une préposition : on ne peut pas dire « avait ».",
+   "niveau": 3,
+   "theme": "homophones"
+  },
+  {
+   "id": "hom3",
+   "type": "qcm",
+   "text": "Complète : Maman ___ acheté du riz.",
+   "choices": [
+    "a",
+    "à"
+   ],
+   "answer": 0,
+   "correction": "« a » = verbe avoir (« maman avait acheté »).",
+   "niveau": 3,
+   "theme": "homophones"
+  },
+  {
+   "id": "hom4",
+   "type": "qcm",
+   "text": "Complète : Nous parlons ___ la maîtresse.",
+   "choices": [
+    "a",
+    "à"
+   ],
+   "answer": 1,
+   "correction": "« à » est une préposition.",
+   "niveau": 3,
+   "theme": "homophones"
+  },
+  {
+   "id": "hom5",
+   "type": "qcm",
+   "text": "Complète : Le chat ___ noir.",
+   "choices": [
+    "et",
+    "est"
+   ],
+   "answer": 1,
+   "correction": "« est » = verbe être : « le chat était noir ».",
+   "niveau": 3,
+   "theme": "homophones"
+  },
+  {
+   "id": "hom6",
+   "type": "qcm",
+   "text": "Complète : Papa ___ maman sont là.",
+   "choices": [
+    "et",
+    "est"
+   ],
+   "answer": 0,
+   "correction": "« et » relie deux mots ; on ne peut pas dire « était ».",
+   "niveau": 3,
+   "theme": "homophones"
+  },
+  {
+   "id": "hom7",
+   "type": "qcm",
+   "text": "Complète : Le ciel ___ bleu.",
+   "choices": [
+    "et",
+    "est"
+   ],
+   "answer": 1,
+   "correction": "« est » = verbe être.",
+   "niveau": 3,
+   "theme": "homophones"
+  },
+  {
+   "id": "hom8",
+   "type": "qcm",
+   "text": "Complète : Je mange du riz ___ du poisson.",
+   "choices": [
+    "et",
+    "est"
+   ],
+   "answer": 0,
+   "correction": "« et » relie « du riz » et « du poisson ».",
+   "niveau": 3,
+   "theme": "homophones"
+  },
+  {
+   "id": "hom9",
+   "type": "qcm",
+   "text": "Complète : Les enfants ___ un ballon.",
+   "choices": [
+    "on",
+    "ont"
+   ],
+   "answer": 1,
+   "correction": "« ont » = verbe avoir : « ils avaient ».",
+   "niveau": 3,
+   "theme": "homophones"
+  },
+  {
+   "id": "hom10",
+   "type": "qcm",
+   "text": "Complète : ___ joue dans la cour.",
+   "choices": [
+    "On",
+    "Ont"
+   ],
+   "answer": 0,
+   "correction": "« on » = « nous » ou « quelqu'un » ; on peut dire « il ».",
+   "niveau": 3,
+   "theme": "homophones"
+  },
+  {
+   "id": "hom11",
+   "type": "qcm",
+   "text": "Complète : Ils ___ contents.",
+   "choices": [
+    "son",
+    "sont"
+   ],
+   "answer": 1,
+   "correction": "« sont » = verbe être : « ils étaient ».",
+   "niveau": 3,
+   "theme": "homophones"
+  },
+  {
+   "id": "hom12",
+   "type": "qcm",
+   "text": "Complète : Il range ___ cahier.",
+   "choices": [
+    "son",
+    "sont"
+   ],
+   "answer": 0,
+   "correction": "« son » = « le sien » : on peut dire « mon cahier ».",
+   "niveau": 3,
+   "theme": "homophones"
+  },
+  {
+   "id": "hom13",
+   "type": "qcm",
+   "text": "Complète : ___ garçon est grand.",
+   "choices": [
+    "Ce",
+    "Se"
+   ],
+   "answer": 0,
+   "correction": "« ce » est un déterminant : on peut dire « un garçon » / « le garçon ».",
+   "niveau": 4,
+   "theme": "homophones"
+  },
+  {
+   "id": "hom14",
+   "type": "qcm",
+   "text": "Complète : Il ___ lave les mains.",
+   "choices": [
+    "ce",
+    "se"
+   ],
+   "answer": 1,
+   "correction": "« se » accompagne un verbe pronominal : « se laver ».",
+   "niveau": 4,
+   "theme": "homophones"
+  },
+  {
+   "id": "hom15",
+   "type": "qcm",
+   "text": "Complète : Marie range ___ livres.",
+   "choices": [
+    "ses",
+    "ces"
+   ],
+   "answer": 0,
+   "correction": "« ses » = « les siens » : on peut dire « mes livres ».",
+   "niveau": 4,
+   "theme": "homophones"
+  },
+  {
+   "id": "hom16",
+   "type": "qcm",
+   "text": "Complète : ___ fleurs sont belles.",
+   "choices": [
+    "Ses",
+    "Ces"
+   ],
+   "answer": 1,
+   "correction": "« ces » montre : « ces fleurs-là ».",
+   "niveau": 4,
+   "theme": "homophones"
+  },
+  {
+   "id": "hom17",
+   "type": "qcm",
+   "text": "Complète : Veux-tu du thé ___ du café ?",
+   "choices": [
+    "ou",
+    "où"
+   ],
+   "answer": 0,
+   "correction": "« ou » = « ou bien » : on peut dire « ou bien ».",
+   "niveau": 4,
+   "theme": "homophones"
+  },
+  {
+   "id": "hom18",
+   "type": "qcm",
+   "text": "Complète : ___ habites-tu ?",
+   "choices": [
+    "Ou",
+    "Où"
+   ],
+   "answer": 1,
+   "correction": "« où » indique un lieu.",
+   "niveau": 4,
+   "theme": "homophones"
+  },
+  {
+   "id": "hom19",
+   "type": "qcm",
+   "text": "Complète : Il ___ vu hier.",
+   "choices": [
+    "l'a",
+    "là"
+   ],
+   "answer": 0,
+   "correction": "« l'a » = « l'avait » : on peut dire « il l'avait vu ».",
+   "niveau": 4,
+   "theme": "homophones"
+  },
+  {
+   "id": "hom20",
+   "type": "qcm",
+   "text": "Complète : Viens ___ !",
+   "choices": [
+    "la",
+    "là"
+   ],
+   "answer": 1,
+   "correction": "« là » indique un lieu : « ici / là-bas ».",
+   "niveau": 4,
+   "theme": "homophones"
+  },
+  {
+   "id": "hom21",
+   "type": "qcm",
+   "text": "Complète : Je veux jouer, ___ il pleut.",
+   "choices": [
+    "mais",
+    "mes"
+   ],
+   "answer": 0,
+   "correction": "« mais » exprime une opposition.",
+   "niveau": 4,
+   "theme": "homophones"
+  },
+  {
+   "id": "hom22",
+   "type": "qcm",
+   "text": "Complète : J'ai perdu ___ clés.",
+   "choices": [
+    "mais",
+    "mes"
+   ],
+   "answer": 1,
+   "correction": "« mes » = « les miennes » : « mes clés ».",
+   "niveau": 4,
+   "theme": "homophones"
+  },
+  {
+   "id": "hom23",
+   "type": "qcm",
+   "text": "Complète : Il ___ venir demain.",
+   "choices": [
+    "peu",
+    "peut"
+   ],
+   "answer": 1,
+   "correction": "« peut » = verbe pouvoir : « il pouvait ».",
+   "niveau": 4,
+   "theme": "homophones"
+  },
+  {
+   "id": "hom24",
+   "type": "qcm",
+   "text": "Complète : Il y a ___ d'eau dans le seau.",
+   "choices": [
+    "peu",
+    "peut"
+   ],
+   "answer": 0,
+   "correction": "« peu » signifie « pas beaucoup ».",
+   "niveau": 4,
+   "theme": "homophones"
+  }
+ ],
+ "nature_des_mots": [
+  {
+   "id": "nat1",
+   "type": "qcm",
+   "text": "Dans « Le chat dort sur le tapis. », quelle est la nature du mot « chat » ?",
+   "choices": [
+    "nom",
+    "verbe",
+    "adjectif",
+    "déterminant",
+    "pronom",
+    "adverbe",
+    "préposition"
+   ],
+   "answer": 0,
+   "correction": "« chat » est un nom.",
+   "niveau": 3,
+   "theme": "nature des mots"
+  },
+  {
+   "id": "nat2",
+   "type": "qcm",
+   "text": "Dans « Le chat dort sur le tapis. », quelle est la nature du mot « dort » ?",
+   "choices": [
+    "nom",
+    "verbe",
+    "adjectif",
+    "déterminant",
+    "pronom",
+    "adverbe",
+    "préposition"
+   ],
+   "answer": 1,
+   "correction": "« dort » est un verbe.",
+   "niveau": 3,
+   "theme": "nature des mots"
+  },
+  {
+   "id": "nat3",
+   "type": "qcm",
+   "text": "Dans « Le chat dort sur le tapis. », quelle est la nature du mot « Le » ?",
+   "choices": [
+    "nom",
+    "verbe",
+    "adjectif",
+    "déterminant",
+    "pronom",
+    "adverbe",
+    "préposition"
+   ],
+   "answer": 3,
+   "correction": "« Le » est un déterminant.",
+   "niveau": 3,
+   "theme": "nature des mots"
+  },
+  {
+   "id": "nat4",
+   "type": "qcm",
+   "text": "Dans « Un grand arbre pousse ici. », quelle est la nature du mot « grand » ?",
+   "choices": [
+    "nom",
+    "verbe",
+    "adjectif",
+    "déterminant",
+    "pronom",
+    "adverbe",
+    "préposition"
+   ],
+   "answer": 2,
+   "correction": "« grand » est un adjectif.",
+   "niveau": 3,
+   "theme": "nature des mots"
+  },
+  {
+   "id": "nat5",
+   "type": "qcm",
+   "text": "Dans « Elle chante bien. », quelle est la nature du mot « Elle » ?",
+   "choices": [
+    "nom",
+    "verbe",
+    "adjectif",
+    "déterminant",
+    "pronom",
+    "adverbe",
+    "préposition"
+   ],
+   "answer": 4,
+   "correction": "« Elle » est un pronom.",
+   "niveau": 3,
+   "theme": "nature des mots"
+  },
+  {
+   "id": "nat6",
+   "type": "qcm",
+   "text": "Dans « Elle chante bien. », quelle est la nature du mot « bien » ?",
+   "choices": [
+    "nom",
+    "verbe",
+    "adjectif",
+    "déterminant",
+    "pronom",
+    "adverbe",
+    "préposition"
+   ],
+   "answer": 5,
+   "correction": "« bien » est un adverbe.",
+   "niveau": 3,
+   "theme": "nature des mots"
+  },
+  {
+   "id": "nat7",
+   "type": "qcm",
+   "text": "Dans « Il va à l'école. », quelle est la nature du mot « à » ?",
+   "choices": [
+    "nom",
+    "verbe",
+    "adjectif",
+    "déterminant",
+    "pronom",
+    "adverbe",
+    "préposition"
+   ],
+   "answer": 6,
+   "correction": "« à » est un préposition.",
+   "niveau": 3,
+   "theme": "nature des mots"
+  },
+  {
+   "id": "nat8",
+   "type": "qcm",
+   "text": "Dans « Ma mère cuisine du riz. », quelle est la nature du mot « Ma » ?",
+   "choices": [
+    "nom",
+    "verbe",
+    "adjectif",
+    "déterminant",
+    "pronom",
+    "adverbe",
+    "préposition"
+   ],
+   "answer": 3,
+   "correction": "« Ma » est un déterminant.",
+   "niveau": 3,
+   "theme": "nature des mots"
+  },
+  {
+   "id": "nat9",
+   "type": "qcm",
+   "text": "Dans « Nous mangeons du riz. », quelle est la nature du mot « Nous » ?",
+   "choices": [
+    "nom",
+    "verbe",
+    "adjectif",
+    "déterminant",
+    "pronom",
+    "adverbe",
+    "préposition"
+   ],
+   "answer": 4,
+   "correction": "« Nous » est un pronom.",
+   "niveau": 3,
+   "theme": "nature des mots"
+  },
+  {
+   "id": "nat10",
+   "type": "qcm",
+   "text": "Dans « Le petit garçon court vite. », quelle est la nature du mot « vite » ?",
+   "choices": [
+    "nom",
+    "verbe",
+    "adjectif",
+    "déterminant",
+    "pronom",
+    "adverbe",
+    "préposition"
+   ],
+   "answer": 5,
+   "correction": "« vite » est un adverbe.",
+   "niveau": 3,
+   "theme": "nature des mots"
+  },
+  {
+   "id": "nat11",
+   "type": "qcm",
+   "text": "Dans « Le petit garçon court vite. », quelle est la nature du mot « petit » ?",
+   "choices": [
+    "nom",
+    "verbe",
+    "adjectif",
+    "déterminant",
+    "pronom",
+    "adverbe",
+    "préposition"
+   ],
+   "answer": 2,
+   "correction": "« petit » est un adjectif.",
+   "niveau": 3,
+   "theme": "nature des mots"
+  },
+  {
+   "id": "nat12",
+   "type": "qcm",
+   "text": "Dans « Les oiseaux volent dans le ciel. », quelle est la nature du mot « dans » ?",
+   "choices": [
+    "nom",
+    "verbe",
+    "adjectif",
+    "déterminant",
+    "pronom",
+    "adverbe",
+    "préposition"
+   ],
+   "answer": 6,
+   "correction": "« dans » est un préposition.",
+   "niveau": 3,
+   "theme": "nature des mots"
+  },
+  {
+   "id": "nat13",
+   "type": "qcm",
+   "text": "Dans « Les oiseaux volent dans le ciel. », quelle est la nature du mot « volent » ?",
+   "choices": [
+    "nom",
+    "verbe",
+    "adjectif",
+    "déterminant",
+    "pronom",
+    "adverbe",
+    "préposition"
+   ],
+   "answer": 1,
+   "correction": "« volent » est un verbe.",
+   "niveau": 3,
+   "theme": "nature des mots"
+  },
+  {
+   "id": "nat14",
+   "type": "qcm",
+   "text": "Dans « La girafe mange des feuilles vertes. », quelle est la nature du mot « vertes » ?",
+   "choices": [
+    "nom",
+    "verbe",
+    "adjectif",
+    "déterminant",
+    "pronom",
+    "adverbe",
+    "préposition"
+   ],
+   "answer": 2,
+   "correction": "« vertes » est un adjectif.",
+   "niveau": 3,
+   "theme": "nature des mots"
+  },
+  {
+   "id": "nat15",
+   "type": "qcm",
+   "text": "Dans « La girafe mange des feuilles vertes. », quelle est la nature du mot « girafe » ?",
+   "choices": [
+    "nom",
+    "verbe",
+    "adjectif",
+    "déterminant",
+    "pronom",
+    "adverbe",
+    "préposition"
+   ],
+   "answer": 0,
+   "correction": "« girafe » est un nom.",
+   "niveau": 3,
+   "theme": "nature des mots"
+  },
+  {
+   "id": "nat16",
+   "type": "qcm",
+   "text": "Dans « Tu joues avec ton ami. », quelle est la nature du mot « Tu » ?",
+   "choices": [
+    "nom",
+    "verbe",
+    "adjectif",
+    "déterminant",
+    "pronom",
+    "adverbe",
+    "préposition"
+   ],
+   "answer": 4,
+   "correction": "« Tu » est un pronom.",
+   "niveau": 3,
+   "theme": "nature des mots"
+  },
+  {
+   "id": "nat17",
+   "type": "qcm",
+   "text": "Dans « Tu joues avec ton ami. », quelle est la nature du mot « avec » ?",
+   "choices": [
+    "nom",
+    "verbe",
+    "adjectif",
+    "déterminant",
+    "pronom",
+    "adverbe",
+    "préposition"
+   ],
+   "answer": 6,
+   "correction": "« avec » est un préposition.",
+   "niveau": 3,
+   "theme": "nature des mots"
+  },
+  {
+   "id": "nat18",
+   "type": "qcm",
+   "text": "Dans « Le lion rugit fort. », quelle est la nature du mot « fort » ?",
+   "choices": [
+    "nom",
+    "verbe",
+    "adjectif",
+    "déterminant",
+    "pronom",
+    "adverbe",
+    "préposition"
+   ],
+   "answer": 5,
+   "correction": "« fort » est un adverbe.",
+   "niveau": 3,
+   "theme": "nature des mots"
+  }
+ ],
+ "types_de_phrases": [
+  {
+   "id": "tph1",
+   "type": "qcm",
+   "text": "Quel est le type de la phrase : « Il pleut beaucoup. » ?",
+   "choices": [
+    "déclarative",
+    "interrogative",
+    "exclamative",
+    "impérative"
+   ],
+   "answer": 0,
+   "correction": "C'est une phrase déclarative.",
+   "niveau": 3,
+   "theme": "types de phrases"
+  },
+  {
+   "id": "tph2",
+   "type": "qcm",
+   "text": "Quel est le type de la phrase : « Où vas-tu ? » ?",
+   "choices": [
+    "déclarative",
+    "interrogative",
+    "exclamative",
+    "impérative"
+   ],
+   "answer": 1,
+   "correction": "C'est une phrase interrogative.",
+   "niveau": 3,
+   "theme": "types de phrases"
+  },
+  {
+   "id": "tph3",
+   "type": "qcm",
+   "text": "Quel est le type de la phrase : « Quel beau dessin ! » ?",
+   "choices": [
+    "déclarative",
+    "interrogative",
+    "exclamative",
+    "impérative"
+   ],
+   "answer": 2,
+   "correction": "C'est une phrase exclamative.",
+   "niveau": 3,
+   "theme": "types de phrases"
+  },
+  {
+   "id": "tph4",
+   "type": "qcm",
+   "text": "Quel est le type de la phrase : « Range ton cahier. » ?",
+   "choices": [
+    "déclarative",
+    "interrogative",
+    "exclamative",
+    "impérative"
+   ],
+   "answer": 3,
+   "correction": "C'est une phrase impérative.",
+   "niveau": 3,
+   "theme": "types de phrases"
+  },
+  {
+   "id": "tph5",
+   "type": "qcm",
+   "text": "Quel est le type de la phrase : « Les enfants jouent dehors. » ?",
+   "choices": [
+    "déclarative",
+    "interrogative",
+    "exclamative",
+    "impérative"
+   ],
+   "answer": 0,
+   "correction": "C'est une phrase déclarative.",
+   "niveau": 3,
+   "theme": "types de phrases"
+  },
+  {
+   "id": "tph6",
+   "type": "qcm",
+   "text": "Quel est le type de la phrase : « Veux-tu du riz ? » ?",
+   "choices": [
+    "déclarative",
+    "interrogative",
+    "exclamative",
+    "impérative"
+   ],
+   "answer": 1,
+   "correction": "C'est une phrase interrogative.",
+   "niveau": 3,
+   "theme": "types de phrases"
+  },
+  {
+   "id": "tph7",
+   "type": "qcm",
+   "text": "Quel est le type de la phrase : « Comme il fait chaud ! » ?",
+   "choices": [
+    "déclarative",
+    "interrogative",
+    "exclamative",
+    "impérative"
+   ],
+   "answer": 2,
+   "correction": "C'est une phrase exclamative.",
+   "niveau": 3,
+   "theme": "types de phrases"
+  },
+  {
+   "id": "tph8",
+   "type": "qcm",
+   "text": "Quel est le type de la phrase : « Écoute la maîtresse. » ?",
+   "choices": [
+    "déclarative",
+    "interrogative",
+    "exclamative",
+    "impérative"
+   ],
+   "answer": 3,
+   "correction": "C'est une phrase impérative.",
+   "niveau": 3,
+   "theme": "types de phrases"
+  }
+ ],
+ "sujet": [
+  {
+   "id": "suj1",
+   "type": "reponse_courte",
+   "text": "Quel est le sujet du verbe dans : « Les enfants jouent dans la cour. » ?",
+   "answer": [
+    "Les enfants"
+   ],
+   "correction": "On pose la question « qui est-ce qui ? » devant le verbe : Les enfants.",
+   "niveau": 4,
+   "theme": "sujet"
+  },
+  {
+   "id": "suj2",
+   "type": "reponse_courte",
+   "text": "Quel est le sujet du verbe dans : « Ma sœur lit un livre. » ?",
+   "answer": [
+    "Ma sœur"
+   ],
+   "correction": "On pose la question « qui est-ce qui ? » devant le verbe : Ma sœur.",
+   "niveau": 4,
+   "theme": "sujet"
+  },
+  {
+   "id": "suj3",
+   "type": "reponse_courte",
+   "text": "Quel est le sujet du verbe dans : « Le chien aboie. » ?",
+   "answer": [
+    "Le chien"
+   ],
+   "correction": "On pose la question « qui est-ce qui ? » devant le verbe : Le chien.",
+   "niveau": 4,
+   "theme": "sujet"
+  },
+  {
+   "id": "suj4",
+   "type": "reponse_courte",
+   "text": "Quel est le sujet du verbe dans : « Nous mangeons à midi. » ?",
+   "answer": [
+    "Nous"
+   ],
+   "correction": "On pose la question « qui est-ce qui ? » devant le verbe : Nous.",
+   "niveau": 4,
+   "theme": "sujet"
+  },
+  {
+   "id": "suj5",
+   "type": "reponse_courte",
+   "text": "Quel est le sujet du verbe dans : « Les oiseaux chantent le matin. » ?",
+   "answer": [
+    "Les oiseaux"
+   ],
+   "correction": "On pose la question « qui est-ce qui ? » devant le verbe : Les oiseaux.",
+   "niveau": 4,
+   "theme": "sujet"
+  }
+ ]
+}

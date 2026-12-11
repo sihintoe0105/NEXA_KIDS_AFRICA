@@ -1,0 +1,783 @@
+{
+ "vocabulaire": {
+  "salutations": [
+   [
+    "Bonjour (matin)",
+    "Good morning"
+   ],
+   [
+    "Bonjour (après-midi)",
+    "Good afternoon"
+   ],
+   [
+    "Bonsoir",
+    "Good evening"
+   ],
+   [
+    "Bonne nuit",
+    "Good night"
+   ],
+   [
+    "Au revoir",
+    "Goodbye"
+   ],
+   [
+    "Merci",
+    "Thank you"
+   ],
+   [
+    "S'il te plaît",
+    "Please"
+   ],
+   [
+    "Pardon / désolé",
+    "Sorry"
+   ],
+   [
+    "Comment vas-tu ?",
+    "How are you?"
+   ],
+   [
+    "Je vais bien",
+    "I am fine"
+   ],
+   [
+    "Quel est ton nom ?",
+    "What is your name?"
+   ],
+   [
+    "Je m'appelle...",
+    "My name is"
+   ],
+   [
+    "À demain",
+    "See you tomorrow"
+   ],
+   [
+    "Salut",
+    "Hello"
+   ]
+  ],
+  "famille": [
+   [
+    "mère",
+    "mother"
+   ],
+   [
+    "père",
+    "father"
+   ],
+   [
+    "frère",
+    "brother"
+   ],
+   [
+    "sœur",
+    "sister"
+   ],
+   [
+    "grand-mère",
+    "grandmother"
+   ],
+   [
+    "grand-père",
+    "grandfather"
+   ],
+   [
+    "oncle",
+    "uncle"
+   ],
+   [
+    "tante",
+    "aunt"
+   ],
+   [
+    "bébé",
+    "baby"
+   ]
+  ],
+  "ecole": [
+   [
+    "livre",
+    "book"
+   ],
+   [
+    "stylo",
+    "pen"
+   ],
+   [
+    "crayon",
+    "pencil"
+   ],
+   [
+    "cartable",
+    "bag"
+   ],
+   [
+    "bureau",
+    "desk"
+   ],
+   [
+    "chaise",
+    "chair"
+   ],
+   [
+    "tableau",
+    "board"
+   ],
+   [
+    "règle",
+    "ruler"
+   ],
+   [
+    "gomme",
+    "eraser"
+   ],
+   [
+    "cahier",
+    "notebook"
+   ],
+   [
+    "maître / maîtresse",
+    "teacher"
+   ],
+   [
+    "élève",
+    "student"
+   ]
+  ],
+  "nourriture": [
+   [
+    "riz",
+    "rice"
+   ],
+   [
+    "pain",
+    "bread"
+   ],
+   [
+    "eau",
+    "water"
+   ],
+   [
+    "lait",
+    "milk"
+   ],
+   [
+    "banane",
+    "banana"
+   ],
+   [
+    "mangue",
+    "mango"
+   ],
+   [
+    "poisson",
+    "fish"
+   ],
+   [
+    "œuf",
+    "egg"
+   ],
+   [
+    "pomme",
+    "apple"
+   ],
+   [
+    "orange",
+    "orange"
+   ],
+   [
+    "viande",
+    "meat"
+   ],
+   [
+    "poulet",
+    "chicken"
+   ]
+  ],
+  "nombres_11_20": [
+   [
+    "onze",
+    "eleven"
+   ],
+   [
+    "douze",
+    "twelve"
+   ],
+   [
+    "treize",
+    "thirteen"
+   ],
+   [
+    "quatorze",
+    "fourteen"
+   ],
+   [
+    "quinze",
+    "fifteen"
+   ],
+   [
+    "seize",
+    "sixteen"
+   ],
+   [
+    "dix-sept",
+    "seventeen"
+   ],
+   [
+    "dix-huit",
+    "eighteen"
+   ],
+   [
+    "dix-neuf",
+    "nineteen"
+   ],
+   [
+    "vingt",
+    "twenty"
+   ]
+  ],
+  "mois": [
+   [
+    "janvier",
+    "January"
+   ],
+   [
+    "février",
+    "February"
+   ],
+   [
+    "mars",
+    "March"
+   ],
+   [
+    "avril",
+    "April"
+   ],
+   [
+    "mai",
+    "May"
+   ],
+   [
+    "juin",
+    "June"
+   ],
+   [
+    "juillet",
+    "July"
+   ],
+   [
+    "août",
+    "August"
+   ],
+   [
+    "septembre",
+    "September"
+   ],
+   [
+    "octobre",
+    "October"
+   ],
+   [
+    "novembre",
+    "November"
+   ],
+   [
+    "décembre",
+    "December"
+   ]
+  ],
+  "animaux": [
+   [
+    "chèvre",
+    "goat"
+   ],
+   [
+    "mouton",
+    "sheep"
+   ],
+   [
+    "cheval",
+    "horse"
+   ],
+   [
+    "poule",
+    "hen"
+   ],
+   [
+    "serpent",
+    "snake"
+   ],
+   [
+    "crocodile",
+    "crocodile"
+   ],
+   [
+    "hippopotame",
+    "hippo"
+   ],
+   [
+    "girafe",
+    "giraffe"
+   ],
+   [
+    "zèbre",
+    "zebra"
+   ],
+   [
+    "singe",
+    "monkey"
+   ],
+   [
+    "lion",
+    "lion"
+   ],
+   [
+    "éléphant",
+    "elephant"
+   ],
+   [
+    "chien",
+    "dog"
+   ],
+   [
+    "chat",
+    "cat"
+   ],
+   [
+    "vache",
+    "cow"
+   ],
+   [
+    "oiseau",
+    "bird"
+   ]
+  ],
+  "adjectifs": [
+   [
+    "grand",
+    "big"
+   ],
+   [
+    "petit",
+    "small"
+   ],
+   [
+    "chaud",
+    "hot"
+   ],
+   [
+    "froid",
+    "cold"
+   ],
+   [
+    "content",
+    "happy"
+   ],
+   [
+    "triste",
+    "sad"
+   ],
+   [
+    "rapide",
+    "fast"
+   ],
+   [
+    "lent",
+    "slow"
+   ],
+   [
+    "beau",
+    "beautiful"
+   ],
+   [
+    "nouveau",
+    "new"
+   ]
+  ],
+  "verbes": [
+   [
+    "courir",
+    "run"
+   ],
+   [
+    "manger",
+    "eat"
+   ],
+   [
+    "boire",
+    "drink"
+   ],
+   [
+    "dormir",
+    "sleep"
+   ],
+   [
+    "lire",
+    "read"
+   ],
+   [
+    "écrire",
+    "write"
+   ],
+   [
+    "chanter",
+    "sing"
+   ],
+   [
+    "jouer",
+    "play"
+   ],
+   [
+    "marcher",
+    "walk"
+   ],
+   [
+    "parler",
+    "speak"
+   ]
+  ],
+  "prepositions": [
+   [
+    "dans",
+    "in"
+   ],
+   [
+    "sur",
+    "on"
+   ],
+   [
+    "sous",
+    "under"
+   ],
+   [
+    "derrière",
+    "behind"
+   ],
+   [
+    "devant",
+    "in front of"
+   ],
+   [
+    "à côté de",
+    "next to"
+   ]
+  ],
+  "couleurs": [
+   [
+    "rouge",
+    "red"
+   ],
+   [
+    "bleu",
+    "blue"
+   ],
+   [
+    "vert",
+    "green"
+   ],
+   [
+    "jaune",
+    "yellow"
+   ],
+   [
+    "noir",
+    "black"
+   ],
+   [
+    "blanc",
+    "white"
+   ],
+   [
+    "rose",
+    "pink"
+   ],
+   [
+    "marron",
+    "brown"
+   ],
+   [
+    "violet",
+    "purple"
+   ]
+  ],
+  "corps": [
+   [
+    "tête",
+    "head"
+   ],
+   [
+    "main",
+    "hand"
+   ],
+   [
+    "pied",
+    "foot"
+   ],
+   [
+    "œil",
+    "eye"
+   ],
+   [
+    "nez",
+    "nose"
+   ],
+   [
+    "bouche",
+    "mouth"
+   ],
+   [
+    "oreille",
+    "ear"
+   ],
+   [
+    "bras",
+    "arm"
+   ],
+   [
+    "jambe",
+    "leg"
+   ],
+   [
+    "dent",
+    "tooth"
+   ]
+  ],
+  "jours": [
+   [
+    "lundi",
+    "Monday"
+   ],
+   [
+    "mardi",
+    "Tuesday"
+   ],
+   [
+    "mercredi",
+    "Wednesday"
+   ],
+   [
+    "jeudi",
+    "Thursday"
+   ],
+   [
+    "vendredi",
+    "Friday"
+   ],
+   [
+    "samedi",
+    "Saturday"
+   ],
+   [
+    "dimanche",
+    "Sunday"
+   ]
+  ]
+ },
+ "grammaire": [
+  {
+   "id": "eng1",
+   "type": "qcm",
+   "text": "Complete: I ___ a student.",
+   "choices": [
+    "am",
+    "is",
+    "are"
+   ],
+   "answer": 0,
+   "correction": "Avec « I », on utilise « am ».",
+   "niveau": 4,
+   "theme": "to be / to have"
+  },
+  {
+   "id": "eng2",
+   "type": "qcm",
+   "text": "Complete: She ___ happy.",
+   "choices": [
+    "am",
+    "is",
+    "are"
+   ],
+   "answer": 1,
+   "correction": "Avec « she », on utilise « is ».",
+   "niveau": 4,
+   "theme": "to be / to have"
+  },
+  {
+   "id": "eng3",
+   "type": "qcm",
+   "text": "Complete: They ___ friends.",
+   "choices": [
+    "am",
+    "is",
+    "are"
+   ],
+   "answer": 2,
+   "correction": "Avec « they », on utilise « are ».",
+   "niveau": 4,
+   "theme": "to be / to have"
+  },
+  {
+   "id": "eng4",
+   "type": "qcm",
+   "text": "Complete: We ___ at school.",
+   "choices": [
+    "am",
+    "is",
+    "are"
+   ],
+   "answer": 2,
+   "correction": "Avec « we », on utilise « are ».",
+   "niveau": 4,
+   "theme": "to be / to have"
+  },
+  {
+   "id": "eng5",
+   "type": "qcm",
+   "text": "Complete: He ___ a dog.",
+   "choices": [
+    "has",
+    "have"
+   ],
+   "answer": 0,
+   "correction": "Avec « he », on utilise « has ».",
+   "niveau": 4,
+   "theme": "to be / to have"
+  },
+  {
+   "id": "eng6",
+   "type": "qcm",
+   "text": "Complete: I ___ a book.",
+   "choices": [
+    "has",
+    "have"
+   ],
+   "answer": 1,
+   "correction": "Avec « I », on utilise « have ».",
+   "niveau": 4,
+   "theme": "to be / to have"
+  },
+  {
+   "id": "eng7",
+   "type": "qcm",
+   "text": "Complete: You ___ a pen.",
+   "choices": [
+    "has",
+    "have"
+   ],
+   "answer": 1,
+   "correction": "Avec « you », on utilise « have ».",
+   "niveau": 4,
+   "theme": "to be / to have"
+  },
+  {
+   "id": "eng8",
+   "type": "qcm",
+   "text": "Complete: My mother ___ a bag.",
+   "choices": [
+    "has",
+    "have"
+   ],
+   "answer": 0,
+   "correction": "« My mother » = « she » : « has ».",
+   "niveau": 4,
+   "theme": "to be / to have"
+  },
+  {
+   "id": "eng9",
+   "type": "qcm",
+   "text": "Complete: The cat ___ black.",
+   "choices": [
+    "am",
+    "is",
+    "are"
+   ],
+   "answer": 1,
+   "correction": "« The cat » = « it » : « is ».",
+   "niveau": 4,
+   "theme": "to be / to have"
+  },
+  {
+   "id": "eng10",
+   "type": "qcm",
+   "text": "Complete: The children ___ in the garden.",
+   "choices": [
+    "is",
+    "are"
+   ],
+   "answer": 1,
+   "correction": "« The children » est pluriel : « are ».",
+   "niveau": 4,
+   "theme": "to be / to have"
+  }
+ ],
+ "pluriels": [
+  [
+   "book",
+   "books"
+  ],
+  [
+   "box",
+   "boxes"
+  ],
+  [
+   "child",
+   "children"
+  ],
+  [
+   "man",
+   "men"
+  ],
+  [
+   "woman",
+   "women"
+  ],
+  [
+   "foot",
+   "feet"
+  ],
+  [
+   "mouse",
+   "mice"
+  ],
+  [
+   "baby",
+   "babies"
+  ],
+  [
+   "bus",
+   "buses"
+  ],
+  [
+   "knife",
+   "knives"
+  ],
+  [
+   "tooth",
+   "teeth"
+  ],
+  [
+   "cat",
+   "cats"
+  ],
+  [
+   "fish",
+   "fish"
+  ]
+ ],
+ "to_be": {
+  "I": "am",
+  "you": "are",
+  "he/she/it": "is",
+  "we": "are",
+  "they": "are"
+ },
+ "to_have": {
+  "I": "have",
+  "you": "have",
+  "he/she/it": "has",
+  "we": "have",
+  "they": "have"
+ }
+}

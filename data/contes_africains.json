@@ -1,0 +1,325 @@
+[
+ {
+  "code": "HIS-AF-001",
+  "niveau": 2,
+  "titre": "Anansi et le pot de sagesse",
+  "origine": "Conte traditionnel ashanti (Ghana) — récit réécrit",
+  "texte": [
+   "Il y a très longtemps, Anansi l'araignée avait ramassé toute la sagesse du monde dans un grand pot.",
+   "« Je vais la cacher au sommet du plus grand arbre, pensa-t-il. Ainsi, je serai le seul à être sage. »",
+   "Il attacha le pot devant son ventre et commença à grimper. Mais le pot gênait ses pattes et il glissait toujours.",
+   "Son fils Ntikuma le regardait d'en bas. « Papa, dit-il, attache le pot dans ton dos, tu pourras grimper ! »",
+   "Anansi se fâcha : « Il reste donc de la sagesse que je n'ai pas ! » Il jeta le pot. Le pot se brisa et la sagesse se répandit sur toute la terre.",
+   "Depuis ce jour, chacun en possède un peu, et personne ne détient toute la sagesse."
+  ],
+  "morale": "Personne ne possède toute la sagesse : il faut écouter les autres, même les plus petits.",
+  "questions": [
+   {
+    "id": "q1",
+    "type": "qcm",
+    "text": "Qui est Anansi ?",
+    "choices": [
+     "Un lion",
+     "Une araignée",
+     "Un éléphant"
+    ],
+    "answer": 1,
+    "correction": "Anansi est une araignée."
+   },
+   {
+    "id": "q2",
+    "type": "qcm",
+    "text": "Qui donne un bon conseil à Anansi ?",
+    "choices": [
+     "Son fils Ntikuma",
+     "Le roi",
+     "Le vent"
+    ],
+    "answer": 0,
+    "correction": "C'est son fils qui conseille d'attacher le pot dans le dos."
+   },
+   {
+    "id": "q3",
+    "type": "qcm",
+    "text": "Que devient la sagesse à la fin ?",
+    "choices": [
+     "Elle est perdue",
+     "Elle se répand sur la terre",
+     "Anansi la garde"
+    ],
+    "answer": 1,
+    "correction": "Le pot se brise et la sagesse se répand."
+   }
+  ],
+  "statut": "récit réécrit pour le projet : à relire et valider par des enseignants / conteurs"
+ },
+ {
+  "code": "HIS-AF-002",
+  "niveau": 3,
+  "titre": "Le moustique et l'iguane",
+  "origine": "Conte traditionnel d'Afrique de l'Ouest — récit réécrit",
+  "texte": [
+   "Un jour, un moustique dit à une iguane : « Hier, j'ai vu un fermier avec une igname aussi grosse qu'une maison ! »",
+   "L'iguane, très fatiguée de ces exagérations, se boucha les oreilles avec deux bâtons et partit sans répondre.",
+   "Dans la forêt, le python la vit passer et prit peur : « Elle a certainement de mauvaises intentions ! » Il se cacha dans un terrier de lapin.",
+   "Le lapin, voyant le python entrer chez lui, s'enfuit en courant. Un oiseau, alarmé, donna l'alerte à tous les animaux.",
+   "Dans la panique, un singe sauta d'une branche sur le nid d'un oiseau et brisa les œufs. La maman oiseau ne put plus réveiller le soleil par son chant.",
+   "Le lion convoqua tous les animaux et remonta de proche en proche jusqu'au moustique. « C'est toi la cause de tout ce malheur ! »",
+   "Depuis, le moustique bourdonne aux oreilles des gens, en demandant : « Est-ce que tout le monde m'en veut encore ? »"
+  ],
+  "morale": "Une petite parole peut avoir de grandes conséquences : réfléchis avant de parler.",
+  "questions": [
+   {
+    "id": "q1",
+    "type": "qcm",
+    "text": "Que fait l'iguane quand le moustique parle ?",
+    "choices": [
+     "Elle se bouche les oreilles",
+     "Elle rit",
+     "Elle mange"
+    ],
+    "answer": 0,
+    "correction": "Elle met deux bâtons dans ses oreilles."
+   },
+   {
+    "id": "q2",
+    "type": "qcm",
+    "text": "Qui est la cause de tous les malheurs ?",
+    "choices": [
+     "Le python",
+     "Le moustique",
+     "Le lapin"
+    ],
+    "answer": 1,
+    "correction": "Le lion remonte jusqu'au moustique."
+   },
+   {
+    "id": "q3",
+    "type": "qcm",
+    "text": "Que signifie la morale ?",
+    "choices": [
+     "Il faut toujours parler fort",
+     "Une petite parole peut avoir de grandes conséquences",
+     "Les iguanes sont dangereuses"
+    ],
+    "answer": 1,
+    "correction": "Réfléchis avant de parler."
+   }
+  ],
+  "statut": "récit réécrit pour le projet : à relire et valider par des enseignants / conteurs"
+ },
+ {
+  "code": "HIS-AF-003",
+  "niveau": 3,
+  "titre": "Le lièvre, l'éléphant et l'hippopotame",
+  "origine": "Conte traditionnel d'Afrique — récit réécrit",
+  "texte": [
+   "Le petit lièvre, malin mais faible, dit à l'éléphant : « Je suis plus fort que toi ! Je te propose un concours de tir à la corde. »",
+   "L'éléphant éclata de rire, mais il accepta. Le lièvre lui tendit une longue liane : « Tire de ton côté, je tire du mien. »",
+   "Puis il alla voir l'hippopotame et lui proposa la même chose avec l'autre bout de la liane.",
+   "Cachés des deux côtés de la forêt, l'éléphant et l'hippopotame tirèrent de toutes leurs forces. Longtemps, personne ne l'emporta.",
+   "Fatigués, ils vinrent voir qui tenait la liane. Chacun trouva l'autre au bout, et tous deux comprirent la ruse du lièvre.",
+   "Ils rirent de bon cœur : « Ce petit lièvre est plus rusé que nous deux ! »"
+  ],
+  "morale": "L'intelligence et la ruse peuvent valoir autant que la force.",
+  "questions": [
+   {
+    "id": "q1",
+    "type": "qcm",
+    "text": "Quel jeu propose le lièvre ?",
+    "choices": [
+     "Une course",
+     "Un tir à la corde",
+     "Un concours de chant"
+    ],
+    "answer": 1,
+    "correction": "C'est un tir à la corde."
+   },
+   {
+    "id": "q2",
+    "type": "qcm",
+    "text": "Avec qui le lièvre joue-t-il ?",
+    "choices": [
+     "Le lion et le singe",
+     "L'éléphant et l'hippopotame",
+     "Le python et l'iguane"
+    ],
+    "answer": 1,
+    "correction": "Il joue avec l'éléphant et l'hippopotame."
+   },
+   {
+    "id": "q3",
+    "type": "qcm",
+    "text": "Quelle qualité montre le lièvre ?",
+    "choices": [
+     "La force",
+     "La ruse",
+     "La paresse"
+    ],
+    "answer": 1,
+    "correction": "Le lièvre est rusé."
+   }
+  ],
+  "statut": "récit réécrit pour le projet : à relire et valider par des enseignants / conteurs"
+ },
+ {
+  "code": "HIS-AF-004",
+  "niveau": 4,
+  "titre": "Soundiata Keïta, le lion du Mandé",
+  "origine": "Épopée mandingue (Mali, Guinée) — résumé pour enfants, à faire valider",
+  "texte": [
+   "Soundiata Keïta est le héros d'une grande épopée racontée par les griots d'Afrique de l'Ouest. Il vécut au XIIIe siècle.",
+   "Enfant, il ne pouvait pas marcher et on se moquait de lui. Sa mère, Sogolon, restait à ses côtés.",
+   "Un jour, il se leva avec une grande barre de fer et se tint debout. Sa détermination étonna tout le monde.",
+   "Devenu grand, il dut s'exiler car des rivaux craignaient son pouvoir. Il revint à la tête d'une armée pour libérer son peuple.",
+   "Il vainquit le roi Soumaoro Kanté à la bataille de Kirina, vers 1235, et fonda l'empire du Mali.",
+   "On lui attribue la charte du Manden, transmise par les griots, qui parle de respect de la vie et de justice."
+  ],
+  "morale": "La persévérance et le courage permettent de dépasser les difficultés.",
+  "questions": [
+   {
+    "id": "q1",
+    "type": "qcm",
+    "text": "Qui raconte l'épopée de Soundiata ?",
+    "choices": [
+     "Les griots",
+     "Les soldats",
+     "Les marchands"
+    ],
+    "answer": 0,
+    "correction": "Ce sont les griots."
+   },
+   {
+    "id": "q2",
+    "type": "qcm",
+    "text": "Quel empire Soundiata a-t-il fondé ?",
+    "choices": [
+     "L'empire du Mali",
+     "L'empire du Ghana",
+     "L'empire d'Égypte"
+    ],
+    "answer": 0,
+    "correction": "L'empire du Mali."
+   },
+   {
+    "id": "q3",
+    "type": "qcm",
+    "text": "Quelle qualité est mise en valeur ?",
+    "choices": [
+     "La persévérance",
+     "La paresse",
+     "La colère"
+    ],
+    "answer": 0,
+    "correction": "Soundiata surmonte ses difficultés."
+   }
+  ],
+  "statut": "récit réécrit pour le projet : à relire et valider par des enseignants / conteurs"
+ },
+ {
+  "code": "HIS-AF-005",
+  "niveau": 3,
+  "titre": "Pourquoi le soleil et la lune vivent dans le ciel",
+  "origine": "Conte traditionnel (Nigeria, Efik/Ibibio) — récit réécrit",
+  "texte": [
+   "Autrefois, le Soleil et l'Eau étaient grands amis. Le Soleil rendait souvent visite à l'Eau, mais l'Eau ne venait jamais chez lui.",
+   "« Ta maison est trop petite pour moi, dit l'Eau. Si tu veux que je vienne, construis une très grande maison. »",
+   "Le Soleil et la Lune, son épouse, bâtirent un immense palais. L'Eau arriva avec tous les poissons et les animaux de la mer.",
+   "L'eau monta, monta, jusqu'au toit. Le Soleil et la Lune durent grimper sur le toit, puis dans le ciel.",
+   "Depuis ce jour, ils sont restés là-haut, loin de l'Eau qui avait tout recouvert."
+  ],
+  "morale": "Avant d'inviter quelqu'un, il faut penser aux conséquences.",
+  "questions": [
+   {
+    "id": "q1",
+    "type": "qcm",
+    "text": "Qui est l'ami du Soleil ?",
+    "choices": [
+     "L'Eau",
+     "Le Vent",
+     "La Forêt"
+    ],
+    "answer": 0,
+    "correction": "C'est l'Eau."
+   },
+   {
+    "id": "q2",
+    "type": "qcm",
+    "text": "Pourquoi le Soleil et la Lune montent-ils dans le ciel ?",
+    "choices": [
+     "Ils ont peur du lion",
+     "L'eau a rempli la maison",
+     "Ils aiment voyager"
+    ],
+    "answer": 1,
+    "correction": "L'eau a tout recouvert."
+   },
+   {
+    "id": "q3",
+    "type": "qcm",
+    "text": "Qui est l'épouse du Soleil ?",
+    "choices": [
+     "La Lune",
+     "L'Étoile",
+     "La Pluie"
+    ],
+    "answer": 0,
+    "correction": "C'est la Lune."
+   }
+  ],
+  "statut": "récit réécrit pour le projet : à relire et valider par des enseignants / conteurs"
+ },
+ {
+  "code": "HIS-AF-006",
+  "niveau": 2,
+  "titre": "La tortue et les oiseaux",
+  "origine": "Conte traditionnel d'Afrique de l'Ouest — récit réécrit",
+  "texte": [
+   "Un jour, les oiseaux furent invités à une grande fête au ciel. La tortue, qui aimait les bons repas, voulait y aller aussi.",
+   "« Prêtez-moi des plumes, dit-elle, et je volerai avec vous. » Chaque oiseau lui donna une plume.",
+   "Avant de partir, la tortue dit : « À la fête, je m'appellerai Tous-les-Autres. » Au ciel, on servit le repas.",
+   "« Pour qui est ce repas ? — Pour Tous-les-Autres », répondit l'hôte. La tortue mangea tout, et les oiseaux eurent faim.",
+   "Furieux, les oiseaux reprirent leurs plumes. La tortue tomba sur le sol et sa carapace se brisa en morceaux."
+  ],
+  "morale": "Il ne faut pas être égoïste : on partage avec ceux qui nous aident.",
+  "questions": [
+   {
+    "id": "q1",
+    "type": "qcm",
+    "text": "Qui prête des plumes à la tortue ?",
+    "choices": [
+     "Les oiseaux",
+     "Les poissons",
+     "Les singes"
+    ],
+    "answer": 0,
+    "correction": "Les oiseaux."
+   },
+   {
+    "id": "q2",
+    "type": "qcm",
+    "text": "Quel nom la tortue se donne-t-elle ?",
+    "choices": [
+     "Tous-les-Autres",
+     "Le Roi",
+     "La Reine"
+    ],
+    "answer": 0,
+    "correction": "Elle se nomme Tous-les-Autres."
+   },
+   {
+    "id": "q3",
+    "type": "qcm",
+    "text": "Que veut nous apprendre ce conte ?",
+    "choices": [
+     "Partager et ne pas être égoïste",
+     "Courir vite",
+     "Voler haut"
+    ],
+    "answer": 0,
+    "correction": "La morale parle de partage."
+   }
+  ],
+  "statut": "récit réécrit pour le projet : à relire et valider par des enseignants / conteurs"
+ }
+]

@@ -1,0 +1,646 @@
+{
+ "pluriels": [
+  [
+   "chat",
+   "chats"
+  ],
+  [
+   "cheval",
+   "chevaux"
+  ],
+  [
+   "journal",
+   "journaux"
+  ],
+  [
+   "bal",
+   "bals"
+  ],
+  [
+   "carnaval",
+   "carnavals"
+  ],
+  [
+   "festival",
+   "festivals"
+  ],
+  [
+   "animal",
+   "animaux"
+  ],
+  [
+   "château",
+   "châteaux"
+  ],
+  [
+   "bateau",
+   "bateaux"
+  ],
+  [
+   "jeu",
+   "jeux"
+  ],
+  [
+   "feu",
+   "feux"
+  ],
+  [
+   "pneu",
+   "pneus"
+  ],
+  [
+   "bleu",
+   "bleus"
+  ],
+  [
+   "landau",
+   "landaus"
+  ],
+  [
+   "clou",
+   "clous"
+  ],
+  [
+   "trou",
+   "trous"
+  ],
+  [
+   "bijou",
+   "bijoux"
+  ],
+  [
+   "caillou",
+   "cailloux"
+  ],
+  [
+   "chou",
+   "choux"
+  ],
+  [
+   "genou",
+   "genoux"
+  ],
+  [
+   "hibou",
+   "hiboux"
+  ],
+  [
+   "travail",
+   "travaux"
+  ],
+  [
+   "vitrail",
+   "vitraux"
+  ],
+  [
+   "corail",
+   "coraux"
+  ],
+  [
+   "détail",
+   "détails"
+  ],
+  [
+   "portail",
+   "portails"
+  ],
+  [
+   "gaz",
+   "gaz"
+  ],
+  [
+   "nez",
+   "nez"
+  ],
+  [
+   "souris",
+   "souris"
+  ],
+  [
+   "prix",
+   "prix"
+  ],
+  [
+   "voix",
+   "voix"
+  ],
+  [
+   "bras",
+   "bras"
+  ],
+  [
+   "œil",
+   "yeux"
+  ],
+  [
+   "monsieur",
+   "messieurs"
+  ],
+  [
+   "madame",
+   "mesdames"
+  ]
+ ],
+ "feminins": [
+  [
+   "petit",
+   "petite"
+  ],
+  [
+   "grand",
+   "grande"
+  ],
+  [
+   "content",
+   "contente"
+  ],
+  [
+   "élève",
+   "élève"
+  ],
+  [
+   "ami",
+   "amie"
+  ],
+  [
+   "lion",
+   "lionne"
+  ],
+  [
+   "chat",
+   "chatte"
+  ],
+  [
+   "chien",
+   "chienne"
+  ],
+  [
+   "voisin",
+   "voisine"
+  ],
+  [
+   "boulanger",
+   "boulangère"
+  ],
+  [
+   "premier",
+   "première"
+  ],
+  [
+   "léger",
+   "légère"
+  ],
+  [
+   "heureux",
+   "heureuse"
+  ],
+  [
+   "peureux",
+   "peureuse"
+  ],
+  [
+   "chanteur",
+   "chanteuse"
+  ],
+  [
+   "danseur",
+   "danseuse"
+  ],
+  [
+   "acteur",
+   "actrice"
+  ],
+  [
+   "directeur",
+   "directrice"
+  ],
+  [
+   "roi",
+   "reine"
+  ],
+  [
+   "garçon",
+   "fille"
+  ],
+  [
+   "frère",
+   "sœur"
+  ],
+  [
+   "oncle",
+   "tante"
+  ],
+  [
+   "neveu",
+   "nièce"
+  ],
+  [
+   "cheval",
+   "jument"
+  ],
+  [
+   "coq",
+   "poule"
+  ],
+  [
+   "beau",
+   "belle"
+  ],
+  [
+   "nouveau",
+   "nouvelle"
+  ],
+  [
+   "vieux",
+   "vieille"
+  ],
+  [
+   "blanc",
+   "blanche"
+  ],
+  [
+   "gentil",
+   "gentille"
+  ]
+ ],
+ "orthographe_usage": [
+  {
+   "id": "ort1",
+   "type": "qcm",
+   "text": "Quelle est la bonne orthographe ?",
+   "choices": [
+    "éléphant",
+    "élephant",
+    "éléfant"
+   ],
+   "answer": 0,
+   "correction": "On écrit « éléphant ».",
+   "niveau": 3,
+   "theme": "orthographe d'usage"
+  },
+  {
+   "id": "ort2",
+   "type": "qcm",
+   "text": "Quelle est la bonne orthographe ?",
+   "choices": [
+    "girafe",
+    "jirafe",
+    "girraffe"
+   ],
+   "answer": 0,
+   "correction": "On écrit « girafe ».",
+   "niveau": 3,
+   "theme": "orthographe d'usage"
+  },
+  {
+   "id": "ort3",
+   "type": "qcm",
+   "text": "Quelle est la bonne orthographe ?",
+   "choices": [
+    "cahier",
+    "cayer",
+    "cahié"
+   ],
+   "answer": 0,
+   "correction": "On écrit « cahier ».",
+   "niveau": 3,
+   "theme": "orthographe d'usage"
+  },
+  {
+   "id": "ort4",
+   "type": "qcm",
+   "text": "Quelle est la bonne orthographe ?",
+   "choices": [
+    "école",
+    "ecole",
+    "écol"
+   ],
+   "answer": 0,
+   "correction": "On écrit « école ».",
+   "niveau": 3,
+   "theme": "orthographe d'usage"
+  },
+  {
+   "id": "ort5",
+   "type": "qcm",
+   "text": "Quelle est la bonne orthographe ?",
+   "choices": [
+    "très",
+    "tres",
+    "trés"
+   ],
+   "answer": 0,
+   "correction": "On écrit « très ».",
+   "niveau": 3,
+   "theme": "orthographe d'usage"
+  },
+  {
+   "id": "ort6",
+   "type": "qcm",
+   "text": "Quelle est la bonne orthographe ?",
+   "choices": [
+    "être",
+    "etre",
+    "êtr"
+   ],
+   "answer": 0,
+   "correction": "On écrit « être ».",
+   "niveau": 3,
+   "theme": "orthographe d'usage"
+  },
+  {
+   "id": "ort7",
+   "type": "qcm",
+   "text": "Quelle est la bonne orthographe ?",
+   "choices": [
+    "fenêtre",
+    "fenètre",
+    "fenetre"
+   ],
+   "answer": 0,
+   "correction": "On écrit « fenêtre ».",
+   "niveau": 3,
+   "theme": "orthographe d'usage"
+  },
+  {
+   "id": "ort8",
+   "type": "qcm",
+   "text": "Quelle est la bonne orthographe ?",
+   "choices": [
+    "tableau",
+    "tablau",
+    "tablo"
+   ],
+   "answer": 0,
+   "correction": "On écrit « tableau ».",
+   "niveau": 3,
+   "theme": "orthographe d'usage"
+  },
+  {
+   "id": "ort9",
+   "type": "qcm",
+   "text": "Quelle est la bonne orthographe ?",
+   "choices": [
+    "légume",
+    "legume",
+    "léguhme"
+   ],
+   "answer": 0,
+   "correction": "On écrit « légume ».",
+   "niveau": 3,
+   "theme": "orthographe d'usage"
+  },
+  {
+   "id": "ort10",
+   "type": "qcm",
+   "text": "Quelle est la bonne orthographe ?",
+   "choices": [
+    "hôpital",
+    "hopital",
+    "hôpitale"
+   ],
+   "answer": 0,
+   "correction": "On écrit « hôpital ».",
+   "niveau": 3,
+   "theme": "orthographe d'usage"
+  },
+  {
+   "id": "ort11",
+   "type": "qcm",
+   "text": "Quelle est la bonne orthographe ?",
+   "choices": [
+    "crayon",
+    "craillon",
+    "crayyon"
+   ],
+   "answer": 0,
+   "correction": "On écrit « crayon ».",
+   "niveau": 3,
+   "theme": "orthographe d'usage"
+  },
+  {
+   "id": "ort12",
+   "type": "qcm",
+   "text": "Quelle est la bonne orthographe ?",
+   "choices": [
+    "maison",
+    "maizon",
+    "maisson"
+   ],
+   "answer": 0,
+   "correction": "On écrit « maison ».",
+   "niveau": 3,
+   "theme": "orthographe d'usage"
+  },
+  {
+   "id": "ort13",
+   "type": "qcm",
+   "text": "Quelle est la bonne orthographe ?",
+   "choices": [
+    "bonjour",
+    "bonjoure",
+    "bonjor"
+   ],
+   "answer": 0,
+   "correction": "On écrit « bonjour ».",
+   "niveau": 3,
+   "theme": "orthographe d'usage"
+  },
+  {
+   "id": "ort14",
+   "type": "qcm",
+   "text": "Quelle est la bonne orthographe ?",
+   "choices": [
+    "pharmacie",
+    "farmacie",
+    "pharmassie"
+   ],
+   "answer": 0,
+   "correction": "On écrit « pharmacie ».",
+   "niveau": 3,
+   "theme": "orthographe d'usage"
+  },
+  {
+   "id": "ort15",
+   "type": "qcm",
+   "text": "Quelle est la bonne orthographe ?",
+   "choices": [
+    "mangue",
+    "mangu",
+    "mangeu"
+   ],
+   "answer": 0,
+   "correction": "On écrit « mangue ».",
+   "niveau": 3,
+   "theme": "orthographe d'usage"
+  },
+  {
+   "id": "ort16",
+   "type": "qcm",
+   "text": "Quelle est la bonne orthographe ?",
+   "choices": [
+    "poisson",
+    "poiçon",
+    "poissson"
+   ],
+   "answer": 0,
+   "correction": "On écrit « poisson ».",
+   "niveau": 3,
+   "theme": "orthographe d'usage"
+  },
+  {
+   "id": "ort17",
+   "type": "qcm",
+   "text": "Quelle est la bonne orthographe ?",
+   "choices": [
+    "savane",
+    "savanne",
+    "savan"
+   ],
+   "answer": 0,
+   "correction": "On écrit « savane ».",
+   "niveau": 3,
+   "theme": "orthographe d'usage"
+  },
+  {
+   "id": "ort18",
+   "type": "qcm",
+   "text": "Quelle est la bonne orthographe ?",
+   "choices": [
+    "village",
+    "vilage",
+    "villaje"
+   ],
+   "answer": 0,
+   "correction": "On écrit « village ».",
+   "niveau": 3,
+   "theme": "orthographe d'usage"
+  },
+  {
+   "id": "ort19",
+   "type": "qcm",
+   "text": "Quelle est la bonne orthographe ?",
+   "choices": [
+    "soleil",
+    "soleille",
+    "solei"
+   ],
+   "answer": 0,
+   "correction": "On écrit « soleil ».",
+   "niveau": 3,
+   "theme": "orthographe d'usage"
+  },
+  {
+   "id": "ort20",
+   "type": "qcm",
+   "text": "Quelle est la bonne orthographe ?",
+   "choices": [
+    "montagne",
+    "montagn",
+    "montaigne"
+   ],
+   "answer": 0,
+   "correction": "On écrit « montagne ».",
+   "niveau": 3,
+   "theme": "orthographe d'usage"
+  },
+  {
+   "id": "ort21",
+   "type": "qcm",
+   "text": "Quelle est la bonne orthographe ?",
+   "choices": [
+    "ordinateur",
+    "ordinateure",
+    "ordinatteur"
+   ],
+   "answer": 0,
+   "correction": "On écrit « ordinateur ».",
+   "niveau": 3,
+   "theme": "orthographe d'usage"
+  },
+  {
+   "id": "ort22",
+   "type": "qcm",
+   "text": "Quelle est la bonne orthographe ?",
+   "choices": [
+    "bibliothèque",
+    "bibliotèque",
+    "bibliothèke"
+   ],
+   "answer": 0,
+   "correction": "On écrit « bibliothèque ».",
+   "niveau": 3,
+   "theme": "orthographe d'usage"
+  },
+  {
+   "id": "ort23",
+   "type": "qcm",
+   "text": "Quelle est la bonne orthographe ?",
+   "choices": [
+    "dimanche",
+    "dimenche",
+    "dimanch"
+   ],
+   "answer": 0,
+   "correction": "On écrit « dimanche ».",
+   "niveau": 3,
+   "theme": "orthographe d'usage"
+  },
+  {
+   "id": "ort24",
+   "type": "qcm",
+   "text": "Quelle est la bonne orthographe ?",
+   "choices": [
+    "gâteau",
+    "gâto",
+    "gatau"
+   ],
+   "answer": 0,
+   "correction": "On écrit « gâteau ».",
+   "niveau": 3,
+   "theme": "orthographe d'usage"
+  },
+  {
+   "id": "ort25",
+   "type": "qcm",
+   "text": "Quelle est la bonne orthographe ?",
+   "choices": [
+    "fraise",
+    "frèse",
+    "fraize"
+   ],
+   "answer": 0,
+   "correction": "On écrit « fraise ».",
+   "niveau": 3,
+   "theme": "orthographe d'usage"
+  }
+ ],
+ "dictees": {
+  "1": [
+   "Papa a un chat.",
+   "Maman lit un livre.",
+   "Le soleil brille."
+  ],
+  "2": [
+   "La petite fille mange une mangue.",
+   "Les enfants vont à l'école.",
+   "Mon frère joue au ballon."
+  ],
+  "3": [
+   "Le dimanche, nous allons au marché avec ma grand-mère.",
+   "Les oiseaux chantent dans les grands arbres."
+  ],
+  "4": [
+   "Ce matin, les élèves ont écouté la maîtresse avec attention.",
+   "Mon oncle prépare un délicieux repas pour la famille."
+  ],
+  "5": [
+   "Pendant les vacances, nous avons visité un village situé près du fleuve.",
+   "Les agriculteurs récoltent le riz quand la saison des pluies se termine."
+  ],
+  "6": [
+   "Hier soir, mes parents m'ont expliqué pourquoi il faut protéger la nature qui nous entoure.",
+   "Les élèves qui avaient bien révisé ont réussi leur examen."
+  ]
+ }
+}

@@ -1,0 +1,22 @@
+[
+  {
+    "code": "MAT-3-NUM-001",
+    "niveau": 3,
+    "matiere": "maths",
+    "chapitre": "Numération",
+    "titre": "Compter par dizaines",
+    "objectif": "Compter de 10 en 10 jusqu'à 100.",
+    "explication": "Une dizaine, c'est 10 unités. On compte : 10, 20, 30, 40...",
+    "exemples": ["3 dizaines = 30", "7 dizaines = 70"],
+    "questions": [
+      {"id": "q1", "type": "qcm", "text": "Combien font 4 dizaines ?", "choices": ["14", "40", "400"], "answer": 1,
+       "correction": "4 dizaines = 4 × 10 = 40."},
+      {"id": "q2", "type": "vrai_faux", "text": "5 dizaines font 50.", "answer": true,
+       "correction": "5 × 10 = 50."},
+      {"id": "q3", "type": "reponse_courte", "text": "Complète : 10, 20, 30, ...", "answer": ["40", "quarante"],
+       "correction": "On ajoute 10 à chaque fois."}
+    ],
+    "correction": "Retenir : une dizaine vaut 10.",
+    "source_validation": "À valider par un enseignant de 3ème année (programme officiel à vérifier)."
+  }
+]

@@ -1,0 +1,704 @@
+[
+ {
+  "id": "qz1",
+  "type": "qcm",
+  "text": "Quelle est la capitale de : Cabo Verde ?",
+  "choices": [
+   "Monrovia",
+   "N'Djamena",
+   "Libreville",
+   "Praia"
+  ],
+  "answer": 3,
+  "correction": "Cabo Verde → Praia."
+ },
+ {
+  "id": "qz2",
+  "type": "qcm",
+  "text": "Quelle est la capitale de : Ghana ?",
+  "choices": [
+   "Mbabane",
+   "Tunis",
+   "Yamoussoukro",
+   "Accra"
+  ],
+  "answer": 3,
+  "correction": "Ghana → Accra."
+ },
+ {
+  "id": "qz3",
+  "type": "qcm",
+  "text": "Quelle est la capitale de : Maurice ?",
+  "choices": [
+   "Moroni",
+   "Port-Louis",
+   "Malabo",
+   "Lilongwe"
+  ],
+  "answer": 1,
+  "correction": "Maurice → Port-Louis."
+ },
+ {
+  "id": "qz4",
+  "type": "qcm",
+  "text": "Quelle est la capitale de : Tunisie ?",
+  "choices": [
+   "Banjul",
+   "Tunis",
+   "Yaoundé",
+   "Victoria"
+  ],
+  "answer": 1,
+  "correction": "Tunisie → Tunis."
+ },
+ {
+  "id": "qz5",
+  "type": "qcm",
+  "text": "Quelle est la capitale de : Sao Tomé-et-Principe ?",
+  "choices": [
+   "Lomé",
+   "Niamey",
+   "Pretoria",
+   "São Tomé"
+  ],
+  "answer": 3,
+  "correction": "Sao Tomé-et-Principe → São Tomé."
+ },
+ {
+  "id": "qz6",
+  "type": "qcm",
+  "text": "Quelle est la capitale de : Burundi ?",
+  "choices": [
+   "Djouba",
+   "Bangui",
+   "Ouagadougou",
+   "Gitega"
+  ],
+  "answer": 3,
+  "correction": "Burundi → Gitega."
+ },
+ {
+  "id": "qz7",
+  "type": "qcm",
+  "text": "Quelle est la capitale de : Égypte ?",
+  "choices": [
+   "Rabat",
+   "Monrovia",
+   "Freetown",
+   "Le Caire"
+  ],
+  "answer": 3,
+  "correction": "Égypte → Le Caire."
+ },
+ {
+  "id": "qz8",
+  "type": "qcm",
+  "text": "Quelle est la capitale de : Ouganda ?",
+  "choices": [
+   "Moroni",
+   "Port-Louis",
+   "Yamoussoukro",
+   "Kampala"
+  ],
+  "answer": 3,
+  "correction": "Ouganda → Kampala."
+ },
+ {
+  "id": "qz9",
+  "type": "qcm",
+  "text": "Quelle est la capitale de : République démocratique du Congo ?",
+  "choices": [
+   "Gitega",
+   "Gaborone",
+   "Kinshasa",
+   "Dakar"
+  ],
+  "answer": 2,
+  "correction": "République démocratique du Congo → Kinshasa."
+ },
+ {
+  "id": "qz10",
+  "type": "qcm",
+  "text": "Quelle est la capitale de : Namibie ?",
+  "choices": [
+   "Lusaka",
+   "Ouagadougou",
+   "Nairobi",
+   "Windhoek"
+  ],
+  "answer": 3,
+  "correction": "Namibie → Windhoek."
+ },
+ {
+  "id": "qz11",
+  "type": "qcm",
+  "text": "Quelle est la capitale de : Libéria ?",
+  "choices": [
+   "Freetown",
+   "Pretoria",
+   "Maputo",
+   "Monrovia"
+  ],
+  "answer": 3,
+  "correction": "Libéria → Monrovia."
+ },
+ {
+  "id": "qz12",
+  "type": "qcm",
+  "text": "Quelle est la capitale de : Niger ?",
+  "choices": [
+   "Niamey",
+   "Monrovia",
+   "Lomé",
+   "Yamoussoukro"
+  ],
+  "answer": 0,
+  "correction": "Niger → Niamey."
+ },
+ {
+  "id": "qz13",
+  "type": "qcm",
+  "text": "Quelle est la capitale de : Sierra Leone ?",
+  "choices": [
+   "Malabo",
+   "Yamoussoukro",
+   "Bamako",
+   "Freetown"
+  ],
+  "answer": 3,
+  "correction": "Sierra Leone → Freetown."
+ },
+ {
+  "id": "qz14",
+  "type": "qcm",
+  "text": "Quelle est la capitale de : Maroc ?",
+  "choices": [
+   "Lomé",
+   "Conakry",
+   "Luanda",
+   "Rabat"
+  ],
+  "answer": 3,
+  "correction": "Maroc → Rabat."
+ },
+ {
+  "id": "qz15",
+  "type": "qcm",
+  "text": "Quelle est la capitale de : Nigéria ?",
+  "choices": [
+   "Maseru",
+   "Abuja",
+   "Bangui",
+   "Le Caire"
+  ],
+  "answer": 1,
+  "correction": "Nigéria → Abuja."
+ },
+ {
+  "id": "qz16",
+  "type": "qcm",
+  "text": "Quelle est la capitale de : Madagascar ?",
+  "choices": [
+   "Abuja",
+   "Lusaka",
+   "Antananarivo",
+   "Brazzaville"
+  ],
+  "answer": 2,
+  "correction": "Madagascar → Antananarivo."
+ },
+ {
+  "id": "qz17",
+  "type": "qcm",
+  "text": "Quelle est la capitale de : Érythrée ?",
+  "choices": [
+   "Asmara",
+   "Bamako",
+   "Nairobi",
+   "Monrovia"
+  ],
+  "answer": 0,
+  "correction": "Érythrée → Asmara."
+ },
+ {
+  "id": "qz18",
+  "type": "qcm",
+  "text": "Quelle est la capitale de : Afrique du Sud ?",
+  "choices": [
+   "Niamey",
+   "Addis-Abeba",
+   "Pretoria",
+   "Tunis"
+  ],
+  "answer": 2,
+  "correction": "Afrique du Sud → Pretoria."
+ },
+ {
+  "id": "qz19",
+  "type": "qcm",
+  "text": "Quelle est la capitale de : Burkina Faso ?",
+  "choices": [
+   "Abuja",
+   "Bissau",
+   "Kampala",
+   "Ouagadougou"
+  ],
+  "answer": 3,
+  "correction": "Burkina Faso → Ouagadougou."
+ },
+ {
+  "id": "qz20",
+  "type": "qcm",
+  "text": "Quelle est la capitale de : Zimbabwe ?",
+  "choices": [
+   "Monrovia",
+   "Harare",
+   "Maputo",
+   "Djouba"
+  ],
+  "answer": 1,
+  "correction": "Zimbabwe → Harare."
+ },
+ {
+  "id": "qz21",
+  "type": "qcm",
+  "text": "Quelle est la capitale de : Gabon ?",
+  "choices": [
+   "Porto-Novo",
+   "Libreville",
+   "Asmara",
+   "Lomé"
+  ],
+  "answer": 1,
+  "correction": "Gabon → Libreville."
+ },
+ {
+  "id": "qz22",
+  "type": "qcm",
+  "text": "Quelle est la capitale de : Tanzanie ?",
+  "choices": [
+   "Dodoma",
+   "Mbabane",
+   "Libreville",
+   "Lomé"
+  ],
+  "answer": 0,
+  "correction": "Tanzanie → Dodoma."
+ },
+ {
+  "id": "qz23",
+  "type": "qcm",
+  "text": "Quelle est la capitale de : Soudan ?",
+  "choices": [
+   "Abuja",
+   "Bamako",
+   "Libreville",
+   "Khartoum"
+  ],
+  "answer": 3,
+  "correction": "Soudan → Khartoum."
+ },
+ {
+  "id": "qz24",
+  "type": "qcm",
+  "text": "Quelle est la capitale de : Sénégal ?",
+  "choices": [
+   "Victoria",
+   "Port-Louis",
+   "Dakar",
+   "Kinshasa"
+  ],
+  "answer": 2,
+  "correction": "Sénégal → Dakar."
+ },
+ {
+  "id": "qz25",
+  "type": "qcm",
+  "text": "Quelle est la capitale de : Seychelles ?",
+  "choices": [
+   "Harare",
+   "Kampala",
+   "Porto-Novo",
+   "Victoria"
+  ],
+  "answer": 3,
+  "correction": "Seychelles → Victoria."
+ },
+ {
+  "id": "qz26",
+  "type": "qcm",
+  "text": "Quelle est la capitale de : Rwanda ?",
+  "choices": [
+   "Kigali",
+   "N'Djamena",
+   "Maseru",
+   "Malabo"
+  ],
+  "answer": 0,
+  "correction": "Rwanda → Kigali."
+ },
+ {
+  "id": "qz27",
+  "type": "qcm",
+  "text": "Quelle est la capitale de : Guinée ?",
+  "choices": [
+   "Nouakchott",
+   "Luanda",
+   "Kigali",
+   "Conakry"
+  ],
+  "answer": 3,
+  "correction": "Guinée → Conakry."
+ },
+ {
+  "id": "qz28",
+  "type": "qcm",
+  "text": "Quelle est la capitale de : Somalie ?",
+  "choices": [
+   "Rabat",
+   "Antananarivo",
+   "Praia",
+   "Mogadiscio"
+  ],
+  "answer": 3,
+  "correction": "Somalie → Mogadiscio."
+ },
+ {
+  "id": "qz29",
+  "type": "qcm",
+  "text": "Quelle est la capitale de : Libye ?",
+  "choices": [
+   "Addis-Abeba",
+   "Tripoli",
+   "Conakry",
+   "Ouagadougou"
+  ],
+  "answer": 1,
+  "correction": "Libye → Tripoli."
+ },
+ {
+  "id": "qz30",
+  "type": "qcm",
+  "text": "Quelle est la capitale de : Comores ?",
+  "choices": [
+   "Rabat",
+   "Praia",
+   "Moroni",
+   "Malabo"
+  ],
+  "answer": 2,
+  "correction": "Comores → Moroni."
+ },
+ {
+  "id": "qz31",
+  "type": "qcm",
+  "text": "Quelle est la capitale de : Togo ?",
+  "choices": [
+   "Lomé",
+   "Windhoek",
+   "Banjul",
+   "Mogadiscio"
+  ],
+  "answer": 0,
+  "correction": "Togo → Lomé."
+ },
+ {
+  "id": "qz32",
+  "type": "qcm",
+  "text": "Quelle est la capitale de : Côte d'Ivoire ?",
+  "choices": [
+   "Lomé",
+   "Gaborone",
+   "Le Caire",
+   "Yamoussoukro"
+  ],
+  "answer": 3,
+  "correction": "Côte d'Ivoire → Yamoussoukro."
+ },
+ {
+  "id": "qz33",
+  "type": "qcm",
+  "text": "Quelle est la capitale de : Cameroun ?",
+  "choices": [
+   "Harare",
+   "Kigali",
+   "Yaoundé",
+   "Conakry"
+  ],
+  "answer": 2,
+  "correction": "Cameroun → Yaoundé."
+ },
+ {
+  "id": "qz34",
+  "type": "qcm",
+  "text": "Quelle est la capitale de : Congo ?",
+  "choices": [
+   "Maseru",
+   "Yaoundé",
+   "Victoria",
+   "Brazzaville"
+  ],
+  "answer": 3,
+  "correction": "Congo → Brazzaville."
+ },
+ {
+  "id": "qz35",
+  "type": "qcm",
+  "text": "Quelle est la capitale de : Zambie ?",
+  "choices": [
+   "Mogadiscio",
+   "Conakry",
+   "Kampala",
+   "Lusaka"
+  ],
+  "answer": 3,
+  "correction": "Zambie → Lusaka."
+ },
+ {
+  "id": "qz36",
+  "type": "qcm",
+  "text": "Quelle est la capitale de : Guinée-Bissau ?",
+  "choices": [
+   "Windhoek",
+   "Gitega",
+   "Bissau",
+   "Mogadiscio"
+  ],
+  "answer": 2,
+  "correction": "Guinée-Bissau → Bissau."
+ },
+ {
+  "id": "qz37",
+  "type": "qcm",
+  "text": "Quelle est la capitale de : Eswatini ?",
+  "choices": [
+   "Mbabane",
+   "Abuja",
+   "Asmara",
+   "Lusaka"
+  ],
+  "answer": 0,
+  "correction": "Eswatini → Mbabane."
+ },
+ {
+  "id": "qz38",
+  "type": "qcm",
+  "text": "Quelle est la capitale de : Angola ?",
+  "choices": [
+   "Kigali",
+   "Accra",
+   "Luanda",
+   "Brazzaville"
+  ],
+  "answer": 2,
+  "correction": "Angola → Luanda."
+ },
+ {
+  "id": "qz39",
+  "type": "qcm",
+  "text": "Quelle est la capitale de : Kenya ?",
+  "choices": [
+   "Nouakchott",
+   "Bangui",
+   "Nairobi",
+   "Rabat"
+  ],
+  "answer": 2,
+  "correction": "Kenya → Nairobi."
+ },
+ {
+  "id": "qz40",
+  "type": "qcm",
+  "text": "Quelle est la capitale de : Algérie ?",
+  "choices": [
+   "Gitega",
+   "Alger",
+   "N'Djamena",
+   "Harare"
+  ],
+  "answer": 1,
+  "correction": "Algérie → Alger."
+ },
+ {
+  "id": "qz41",
+  "type": "qcm",
+  "text": "Quelle est la capitale de : Lesotho ?",
+  "choices": [
+   "Lomé",
+   "Maseru",
+   "Brazzaville",
+   "Bamako"
+  ],
+  "answer": 1,
+  "correction": "Lesotho → Maseru."
+ },
+ {
+  "id": "qz42",
+  "type": "qcm",
+  "text": "Quelle est la capitale de : Djibouti ?",
+  "choices": [
+   "Djibouti",
+   "Tunis",
+   "São Tomé",
+   "Kinshasa"
+  ],
+  "answer": 0,
+  "correction": "Djibouti → Djibouti."
+ },
+ {
+  "id": "qz43",
+  "type": "qcm",
+  "text": "Quelle est la capitale de : Botswana ?",
+  "choices": [
+   "Gaborone",
+   "Gitega",
+   "Khartoum",
+   "Mbabane"
+  ],
+  "answer": 0,
+  "correction": "Botswana → Gaborone."
+ },
+ {
+  "id": "qz44",
+  "type": "qcm",
+  "text": "Quelle est la capitale de : Gambie ?",
+  "choices": [
+   "Banjul",
+   "Antananarivo",
+   "Gaborone",
+   "Conakry"
+  ],
+  "answer": 0,
+  "correction": "Gambie → Banjul."
+ },
+ {
+  "id": "qz45",
+  "type": "qcm",
+  "text": "Quelle est la capitale de : Mozambique ?",
+  "choices": [
+   "Abuja",
+   "Alger",
+   "Maputo",
+   "Lilongwe"
+  ],
+  "answer": 2,
+  "correction": "Mozambique → Maputo."
+ },
+ {
+  "id": "qz46",
+  "type": "qcm",
+  "text": "Quelle est la capitale de : Éthiopie ?",
+  "choices": [
+   "Kampala",
+   "Addis-Abeba",
+   "Banjul",
+   "Bangui"
+  ],
+  "answer": 1,
+  "correction": "Éthiopie → Addis-Abeba."
+ },
+ {
+  "id": "qz47",
+  "type": "qcm",
+  "text": "Quelle est la capitale de : Malawi ?",
+  "choices": [
+   "Lilongwe",
+   "Port-Louis",
+   "Ouagadougou",
+   "Niamey"
+  ],
+  "answer": 0,
+  "correction": "Malawi → Lilongwe."
+ },
+ {
+  "id": "qz48",
+  "type": "qcm",
+  "text": "Quelle est la capitale de : Mali ?",
+  "choices": [
+   "Djouba",
+   "Niamey",
+   "Malabo",
+   "Bamako"
+  ],
+  "answer": 3,
+  "correction": "Mali → Bamako."
+ },
+ {
+  "id": "qz49",
+  "type": "qcm",
+  "text": "Quelle est la capitale de : Tchad ?",
+  "choices": [
+   "Praia",
+   "N'Djamena",
+   "Kinshasa",
+   "Maseru"
+  ],
+  "answer": 1,
+  "correction": "Tchad → N'Djamena."
+ },
+ {
+  "id": "qz50",
+  "type": "qcm",
+  "text": "Quelle est la capitale de : Mauritanie ?",
+  "choices": [
+   "Alger",
+   "Kigali",
+   "Yaoundé",
+   "Nouakchott"
+  ],
+  "answer": 3,
+  "correction": "Mauritanie → Nouakchott."
+ },
+ {
+  "id": "qz51",
+  "type": "qcm",
+  "text": "Quelle est la capitale de : Centrafrique ?",
+  "choices": [
+   "Bangui",
+   "Harare",
+   "Kigali",
+   "Pretoria"
+  ],
+  "answer": 0,
+  "correction": "Centrafrique → Bangui."
+ },
+ {
+  "id": "qz52",
+  "type": "qcm",
+  "text": "Quelle est la capitale de : Soudan du Sud ?",
+  "choices": [
+   "Nairobi",
+   "Djouba",
+   "Khartoum",
+   "Accra"
+  ],
+  "answer": 1,
+  "correction": "Soudan du Sud → Djouba."
+ },
+ {
+  "id": "qz53",
+  "type": "qcm",
+  "text": "Quelle est la capitale de : Bénin ?",
+  "choices": [
+   "Bangui",
+   "Brazzaville",
+   "Porto-Novo",
+   "São Tomé"
+  ],
+  "answer": 2,
+  "correction": "Bénin → Porto-Novo."
+ },
+ {
+  "id": "qz54",
+  "type": "qcm",
+  "text": "Quelle est la capitale de : Guinée équatoriale ?",
+  "choices": [
+   "Malabo",
+   "Mogadiscio",
+   "Banjul",
+   "Kigali"
+  ],
+  "answer": 0,
+  "correction": "Guinée équatoriale → Malabo."
+ }
+]

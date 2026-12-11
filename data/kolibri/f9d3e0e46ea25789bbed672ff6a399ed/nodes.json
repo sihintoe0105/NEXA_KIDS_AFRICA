@@ -1,0 +1,3522 @@
+{
+ "channel": {
+  "id": "f9d3e0e46ea25789bbed672ff6a399ed",
+  "name": "African Storybook Library (multiple languages)",
+  "description": "Library of picture storybooks in all the languages of African countries, designed to promote basic literacy and reading for learners of young ages and varying literacy levels.",
+  "author": ""
+ },
+ "allowed_licenses": [
+  "CC BY",
+  "CC BY-SA",
+  "CC BY-NC",
+  "CC BY-NC-SA",
+  "Public Domain"
+ ],
+ "nodes": [
+  {
+   "id": "bbb15b9ac3415df2ad64a408e5f9bea0",
+   "parent_id": "60c2298973ea580db7e25d27d0d6a59d",
+   "kind": "document",
+   "title": "Abebe et les Anglais",
+   "description": "Abebe est un jeune garçon qui est très content d'apprendre une langue étrangère.",
+   "language": "fr",
+   "license": "CC BY",
+   "license_owner": "African Storybook Initiative",
+   "author": "Francoise  LHOMME",
+   "path": [
+    "African Storybook Library (multiple languages)",
+    "French",
+    "Level 4"
+   ],
+   "files": [
+    {
+     "preset": "epub",
+     "file_id": "d251748f0aaad4f6e05f0113e6648768",
+     "ext": "epub",
+     "size": 1197644
+    }
+   ]
+  },
+  {
+   "id": "92cd6edc412b5678a061bd71260a9f9c",
+   "parent_id": "60c2298973ea580db7e25d27d0d6a59d",
+   "kind": "document",
+   "title": "Anansi Donne Les Histoires Au Monde",
+   "description": "Il y a très, très longtemps, le dieu du ciel gardait toutes les histoires enfermées à clé dans un coffret de bois. Les gens du peuple demandèrent à l'astucieux Anansi d'implorer le dieu du ciel de leur donner les histoires. Celui-ci accepta, mais seulement à condition qu'Anansi accomplisse trois tâches apparemment impossibles.",
+   "language": "fr",
+   "license": "CC BY",
+   "license_owner": "African Storybook Initiative",
+   "author": "Anne Duranceau",
+   "path": [
+    "African Storybook Library (multiple languages)",
+    "French",
+    "Level 4"
+   ],
+   "files": [
+    {
+     "preset": "epub",
+     "file_id": "70f89d6d8148f9905b76cd79c17a03a8",
+     "ext": "epub",
+     "size": 1979081
+    }
+   ]
+  },
+  {
+   "id": "f2fdf057560552cab48068abcdf7fb42",
+   "parent_id": "60c2298973ea580db7e25d27d0d6a59d",
+   "kind": "document",
+   "title": "Anansi Et Vautour",
+   "description": "Anansi est pauvre, mais son ami Lapin est un riche fermier. Anansi est jaloux et trouve un moyen de voler la ferme de son ami. Il gagne beaucoup d'argent en vendant la récolte de Lapin. Mais un jour, il se passe quelque chose qui va faire encore tourner la chance d'Anansi.",
+   "language": "fr",
+   "license": "CC BY",
+   "license_owner": "African Storybook Initiative",
+   "author": " Hacène Dramchini",
+   "path": [
+    "African Storybook Library (multiple languages)",
+    "French",
+    "Level 4"
+   ],
+   "files": [
+    {
+     "preset": "epub",
+     "file_id": "fb4da309a371db046be007518d7d971d",
+     "ext": "epub",
+     "size": 1981193
+    }
+   ]
+  },
+  {
+   "id": "28d2b1ee7e5b5e6a83f5642c98ef83bd",
+   "parent_id": "60c2298973ea580db7e25d27d0d6a59d",
+   "kind": "document",
+   "title": "Anansi, La Fainéante",
+   "description": "Anansi, l'araignée, adore manger, mais elle ne veut pas faire tout le travail de préparation pour cuisiner un repas. Elle pense à une idée intelligence qui lui permettrait de savoir quand les repas de ses amis sont prêts. Mais malheureusement, ses plans se retournent contre elle et c'est la raison pour laquelle les araignées ont des jambes longues et fines",
+   "language": "fr",
+   "license": "CC BY",
+   "license_owner": "African Storybook Initiative",
+   "author": " Isabelle Barth",
+   "path": [
+    "African Storybook Library (multiple languages)",
+    "French",
+    "Level 4"
+   ],
+   "files": [
+    {
+     "preset": "epub",
+     "file_id": "c068a23b0eebf5c1cb8fba29f55d2ed1",
+     "ext": "epub",
+     "size": 1631101
+    }
+   ]
+  },
+  {
+   "id": "2fcebd69420951a09a674705970d4e2f",
+   "parent_id": "60c2298973ea580db7e25d27d0d6a59d",
+   "kind": "document",
+   "title": "Emeka et le vieil homme",
+   "description": "Emeka est un jeune garçon dont les parents peuvent être fiers !",
+   "language": "fr",
+   "license": "CC BY",
+   "license_owner": "African Storybook Initiative",
+   "author": "Francoise  LHOMME",
+   "path": [
+    "African Storybook Library (multiple languages)",
+    "French",
+    "Level 4"
+   ],
+   "files": [
+    {
+     "preset": "epub",
+     "file_id": "d7647afcf5b4ec24de76fe8d52d14cb0",
+     "ext": "epub",
+     "size": 1129379
+    }
+   ]
+  },
+  {
+   "id": "8f414853dfb856cc8f0391b4eae3efeb",
+   "parent_id": "60c2298973ea580db7e25d27d0d6a59d",
+   "kind": "document",
+   "title": "La Citrouille De M'dame Maneo",
+   "description": "M'dame  Maneo plante une graine de citrouille. Elle pousse et devient une énorme citrouille. En été, cette citouille offre  une grande surprise à  tous les habitants de la vallée.",
+   "language": "fr",
+   "license": "CC BY",
+   "license_owner": "African Storybook Initiative",
+   "author": " Véronique Mazet",
+   "path": [
+    "African Storybook Library (multiple languages)",
+    "French",
+    "Level 4"
+   ],
+   "files": [
+    {
+     "preset": "epub",
+     "file_id": "9571da8af9d1e5d3f54aba90809ad348",
+     "ext": "epub",
+     "size": 2909335
+    }
+   ]
+  },
+  {
+   "id": "8f99d43f79895114ae00cd9568466cb9",
+   "parent_id": "60c2298973ea580db7e25d27d0d6a59d",
+   "kind": "document",
+   "title": "La course pour l'unité de l'Afrique",
+   "description": "C'est l'histoire de deux jeunes qui courent à travers toute l'Afrique afin de diffuser le message de l'Unité. En route, d'autres viennent se joindre à la course.",
+   "language": "fr",
+   "license": "CC BY",
+   "license_owner": "African Storybook Initiative",
+   "author": "Stefanie Zaske",
+   "path": [
+    "African Storybook Library (multiple languages)",
+    "French",
+    "Level 4"
+   ],
+   "files": [
+    {
+     "preset": "epub",
+     "file_id": "8cdcf6325bde629e10ad2be6782f4ef8",
+     "ext": "epub",
+     "size": 2803242
+    }
+   ]
+  },
+  {
+   "id": "26b8ab43e1ef5cc0be3065f0f0e59d82",
+   "parent_id": "60c2298973ea580db7e25d27d0d6a59d",
+   "kind": "document",
+   "title": "La Forêt Des Serpents",
+   "description": "Trois sœurs vont chercher du bois dans la forêt, mais seules deux d'entre elles rentrent à la maison. Récit de ce qui arrive à la troisième sœur.",
+   "language": "fr",
+   "license": "CC BY",
+   "license_owner": "African Storybook Initiative",
+   "author": " Véronique Nowak-Solinska",
+   "path": [
+    "African Storybook Library (multiple languages)",
+    "French",
+    "Level 4"
+   ],
+   "files": [
+    {
+     "preset": "epub",
+     "file_id": "646ee33ad766f1c108f39c2a3b40306e",
+     "ext": "epub",
+     "size": 2348551
+    }
+   ]
+  },
+  {
+   "id": "2086fc5d2fc25241a5816bdb9c2f71a4",
+   "parent_id": "60c2298973ea580db7e25d27d0d6a59d",
+   "kind": "document",
+   "title": "La Gourde De Khayanga",
+   "description": "Khayanga a perdu ses parents, mais ils lui ont laissé une gourde avec des pouvoirs magiques. Avec cette gourde elle reste en contact avec eux, mais un jour, celle-ci se brise.",
+   "language": "fr",
+   "license": "CC BY",
+   "license_owner": "African Storybook Initiative",
+   "author": " Isabelle Duston et Véronique Biddau",
+   "path": [
+    "African Storybook Library (multiple languages)",
+    "French",
+    "Level 4"
+   ],
+   "files": [
+    {
+     "preset": "epub",
+     "file_id": "6607ff5d6bae5f74ab80972fe31fba72",
+     "ext": "epub",
+     "size": 1411960
+    }
+   ]
+  },
+  {
+   "id": "580734921978558799e5c006ee482386",
+   "parent_id": "60c2298973ea580db7e25d27d0d6a59d",
+   "kind": "document",
+   "title": "La Poule Et Le Mille-Pattes",
+   "description": "La poule et le millepatte sont toujours en compétition l'un avec l'autre. Un jour la poule en a tellement assez de perdre qu'elle fait quelque-chose de vraiment stupide.",
+   "language": "fr",
+   "license": "CC BY",
+   "license_owner": "African Storybook Initiative",
+   "author": " Isabelle Duston et Véronique Biddau",
+   "path": [
+    "African Storybook Library (multiple languages)",
+    "French",
+    "Level 4"
+   ],
+   "files": [
+    {
+     "preset": "epub",
+     "file_id": "9694f1c6db3f98f9cf2c314265272085",
+     "ext": "epub",
+     "size": 1612634
+    }
+   ]
+  },
+  {
+   "id": "b47435ed97be53838661b4b354f3aa75",
+   "parent_id": "60c2298973ea580db7e25d27d0d6a59d",
+   "kind": "document",
+   "title": "L'Oiseau Pam-Pam",
+   "description": "Le chasseur apprend une leçon précieuse de l'oiseau Pam-Pam sur la nécessité de coopérer entre humains et animaux.",
+   "language": "fr",
+   "license": "CC BY",
+   "license_owner": "African Storybook Initiative",
+   "author": " Nadine Verdier",
+   "path": [
+    "African Storybook Library (multiple languages)",
+    "French",
+    "Level 4"
+   ],
+   "files": [
+    {
+     "preset": "epub",
+     "file_id": "395706461c25bb822490596122a1a9ca",
+     "ext": "epub",
+     "size": 973321
+    }
+   ]
+  },
+  {
+   "id": "2765783d7ade58cc87961a6957ab28e0",
+   "parent_id": "60c2298973ea580db7e25d27d0d6a59d",
+   "kind": "document",
+   "title": "Le Chacal Rusé Joue Un Tour À L'âne Stupide",
+   "description": "Chacal tombe dans un puits et ses appels à l'aide sont entendus par Âne. Chacal dit à Âne qu'il aimerait que quelqu'un vienne nager avec lui dans l'eau fraîche. Âne hésite parce qu'il ne sait pas très bien nager, mais Chacal promet de l'aider. Est-ce que Chacal rusé tiendra sa parole ?",
+   "language": "fr",
+   "license": "CC BY",
+   "license_owner": "African Storybook Initiative",
+   "author": " Isabelle Barth",
+   "path": [
+    "African Storybook Library (multiple languages)",
+    "French",
+    "Level 4"
+   ],
+   "files": [
+    {
+     "preset": "epub",
+     "file_id": "7782a10ec6538985d760e562e4955c1e",
+     "ext": "epub",
+     "size": 1410710
+    }
+   ]
+  },
+  {
+   "id": "af3740f395815d05a7932ed166e5b2cf",
+   "parent_id": "60c2298973ea580db7e25d27d0d6a59d",
+   "kind": "document",
+   "title": "Le Garçon Que Personne N'Aimait",
+   "description": "Un garçon laid rentre dans une forêt pour trouver une racine spéciale qu'une mystérieuse vieille femme a promis d'utiliser pour le rendre beau.",
+   "language": "fr",
+   "license": "CC BY",
+   "license_owner": "African Storybook Initiative",
+   "author": " Hacène Dramchini",
+   "path": [
+    "African Storybook Library (multiple languages)",
+    "French",
+    "Level 4"
+   ],
+   "files": [
+    {
+     "preset": "epub",
+     "file_id": "4674825c37ee6f077596458b4e0ca730",
+     "ext": "epub",
+     "size": 2113413
+    }
+   ]
+  },
+  {
+   "id": "d7757c0901fc521a8437b475d238cd87",
+   "parent_id": "60c2298973ea580db7e25d27d0d6a59d",
+   "kind": "document",
+   "title": "Le Jeune Palinyang",
+   "description": "Un jour, alors que Palinyang' et les autres garçons font paître le bétail, il commence à pleuvoir. Les garçons se mettent à l'abri, et lorsque la pluie s'arrête finalement, le troupeau a disparu. Palingyang' part alors à la recherche des animaux.",
+   "language": "fr",
+   "license": "CC BY",
+   "license_owner": "African Storybook Initiative",
+   "author": " Nathalie Hecker",
+   "path": [
+    "African Storybook Library (multiple languages)",
+    "French",
+    "Level 4"
+   ],
+   "files": [
+    {
+     "preset": "epub",
+     "file_id": "02a59965c3a9eb71348d4af7a9e5252a",
+     "ext": "epub",
+     "size": 1470720
+    }
+   ]
+  },
+  {
+   "id": "6d6e8fd2d0b259a09bce64f4ae88575c",
+   "parent_id": "60c2298973ea580db7e25d27d0d6a59d",
+   "kind": "document",
+   "title": "Le Lion Et Warthog",
+   "description": "Warthog libère le Lion du piège du chasseur. Que fait le Lion en retour ?",
+   "language": "fr",
+   "license": "CC BY",
+   "license_owner": "African Storybook Initiative",
+   "author": " Muriel Binek",
+   "path": [
+    "African Storybook Library (multiple languages)",
+    "French",
+    "Level 4"
+   ],
+   "files": [
+    {
+     "preset": "epub",
+     "file_id": "bd1f486b5607535340b7c6d9ca96e985",
+     "ext": "epub",
+     "size": 2338485
+    }
+   ]
+  },
+  {
+   "id": "b8242c1eba4e5593811b519b393f3d23",
+   "parent_id": "60c2298973ea580db7e25d27d0d6a59d",
+   "kind": "document",
+   "title": "Le Roi Kayanja Et Sa Fille",
+   "description": "L'histoire d'amour tragique d'une jeune et belle princesse qui décide d'écouter son cœur plutôt que la volonté de son père.",
+   "language": "fr",
+   "license": "CC BY",
+   "license_owner": "African Storybook Initiative",
+   "author": " Cecilia Divett",
+   "path": [
+    "African Storybook Library (multiple languages)",
+    "French",
+    "Level 4"
+   ],
+   "files": [
+    {
+     "preset": "epub",
+     "file_id": "66848c699edaaf0ef7983660f7896784",
+     "ext": "epub",
+     "size": 2198030
+    }
+   ]
+  },
+  {
+   "id": "404043b23dc55d6587df06f7e73faed9",
+   "parent_id": "60c2298973ea580db7e25d27d0d6a59d",
+   "kind": "document",
+   "title": "Le Septième Soleil: Une Fable Tribale D'Odisha, en Inde",
+   "description": "Il y avait jadis sept soleils dans le ciel. Comme il faisait très chaud, les gens décidèrent de s'en débarrasser. Mais ils allèrent trop loin, et c'est finalement un coq qui sauva le jour.",
+   "language": "fr",
+   "license": "CC BY",
+   "license_owner": "African Storybook Initiative",
+   "author": " Olivia Mahe",
+   "path": [
+    "African Storybook Library (multiple languages)",
+    "French",
+    "Level 4"
+   ],
+   "files": [
+    {
+     "preset": "epub",
+     "file_id": "12b681bfbf81b9b09b1eceee0090f144",
+     "ext": "epub",
+     "size": 1359248
+    }
+   ]
+  },
+  {
+   "id": "5f666434c50f56338057269673465579",
+   "parent_id": "60c2298973ea580db7e25d27d0d6a59d",
+   "kind": "document",
+   "title": "Le Sourire De Sizwe",
+   "description": "Sizwe égaye un jour de pluie grâce à son sourire qui fait le tour de la  ville.",
+   "language": "fr",
+   "license": "CC BY",
+   "license_owner": "African Storybook Initiative",
+   "author": "Isabelle Barth",
+   "path": [
+    "African Storybook Library (multiple languages)",
+    "French",
+    "Level 4"
+   ],
+   "files": [
+    {
+     "preset": "epub",
+     "file_id": "4c5b1b0513e4da7195ecb72ecb25859b",
+     "ext": "epub",
+     "size": 1321203
+    }
+   ]
+  },
+  {
+   "id": "c94541289f1e56e6bc5079cee48da78f",
+   "parent_id": "60c2298973ea580db7e25d27d0d6a59d",
+   "kind": "document",
+   "title": "Le Vieux Coq",
+   "description": "Quatre animaux âgés se rassemblent pour se libérer de leurs maîtres ingrats, et trouver un endroit pour passer leurs vieux jours en paix.",
+   "language": "fr",
+   "license": "CC BY",
+   "license_owner": "African Storybook Initiative",
+   "author": " Isabelle Barth",
+   "path": [
+    "African Storybook Library (multiple languages)",
+    "French",
+    "Level 4"
+   ],
+   "files": [
+    {
+     "preset": "epub",
+     "file_id": "4dcee1a004486993b6d9c96f59d81efb",
+     "ext": "epub",
+     "size": 1936483
+    }
+   ]
+  },
+  {
+   "id": "3588e5e6ec055740bc4a9464fde639b1",
+   "parent_id": "60c2298973ea580db7e25d27d0d6a59d",
+   "kind": "document",
+   "title": "Les Bananes De Grand-Mère",
+   "description": "La petite fille est curieuse, lorsqu'elle regarde sa grand-mère faire mûrir les bananes. Mais l'endroit où la grand-mère conserve les bananes est secret à la grande déception de sa petite-fille. Combien de temps faudra-t-il à la petite-fille pour découvrir le secret de grand-mère ?",
+   "language": "fr",
+   "license": "CC BY",
+   "license_owner": "African Storybook Initiative",
+   "author": " Isabelle Duston et Véronique Biddau",
+   "path": [
+    "African Storybook Library (multiple languages)",
+    "French",
+    "Level 4"
+   ],
+   "files": [
+    {
+     "preset": "epub",
+     "file_id": "f760e5297e567e33928d32b152b16331",
+     "ext": "epub",
+     "size": 1631336
+    }
+   ]
+  },
+  {
+   "id": "6a8c394828155943b0d3b3d7c897d823",
+   "parent_id": "60c2298973ea580db7e25d27d0d6a59d",
+   "kind": "document",
+   "title": "Ma Première Visite Au Marché",
+   "description": "Pour le sixième anniversaire d'Etabo, sa mère et sa tante l'emmenent dans une ville lointaine pour visiter le marché. Sur le marché, il a une aventure qui se termine finalement avec un merveilleux cadeau d'anniversaire.",
+   "language": "fr",
+   "license": "CC BY",
+   "license_owner": "African Storybook Initiative",
+   "author": " Isabelle Duston et Véronique Biddau",
+   "path": [
+    "African Storybook Library (multiple languages)",
+    "French",
+    "Level 4"
+   ],
+   "files": [
+    {
+     "preset": "epub",
+     "file_id": "e8d3a10d211d1c438788243de693f1e9",
+     "ext": "epub",
+     "size": 1714063
+    }
+   ]
+  },
+  {
+   "id": "472fd27f2da95e29acf9e64a0e6bfb8b",
+   "parent_id": "60c2298973ea580db7e25d27d0d6a59d",
+   "kind": "document",
+   "title": "Magozwe",
+   "description": "Magozwe vit dans la rue avec d'autres enfants. Cette une histoire riche et pleine de defis qui parle de sa vie et de sa métamorphose.",
+   "language": "fr",
+   "license": "CC BY",
+   "license_owner": "African Storybook Initiative",
+   "author": " Patricia Roth",
+   "path": [
+    "African Storybook Library (multiple languages)",
+    "French",
+    "Level 4"
+   ],
+   "files": [
+    {
+     "preset": "epub",
+     "file_id": "3b246d49f40d4ec2c44a8c232a47c48d",
+     "ext": "epub",
+     "size": 2211560
+    }
+   ]
+  },
+  {
+   "id": "8ba4e49ee8535ba6b195e004735a77cb",
+   "parent_id": "60c2298973ea580db7e25d27d0d6a59d",
+   "kind": "document",
+   "title": "Mulongo Et Les Hyènes",
+   "description": "Mulungo va dans la forêt pour jouer avec ses amis. Elle se perd et s'endort dans seule sous un arbre. Elle se réveille entourée de hyènes, comment va-t-elle pouvoir leur échapper ?",
+   "language": "fr",
+   "license": "CC BY",
+   "license_owner": "African Storybook Initiative",
+   "author": " Isabelle Duston et Véronique Biddau",
+   "path": [
+    "African Storybook Library (multiple languages)",
+    "French",
+    "Level 4"
+   ],
+   "files": [
+    {
+     "preset": "epub",
+     "file_id": "3ebdaa2f7f9d3c6f75ea3cee91a1cb6d",
+     "ext": "epub",
+     "size": 1683344
+    }
+   ]
+  },
+  {
+   "id": "131e1c19e4d259b3974e0824b26d2601",
+   "parent_id": "60c2298973ea580db7e25d27d0d6a59d",
+   "kind": "document",
+   "title": "Nonkungu Et L'imbulu",
+   "description": "Nonkugu allait rendre visite à son oncle et sa mère lui avait fait porter une très jolie jupe brodée avec des perles. En chemin vers le village de son oncle, Nonkungu rencontre une fille qui lui demande d'essayer sa superbe jupe. Quand elles échangent leurs habits, Nonkungu voit la queue de la fille et se rend compte qu'en fait c'est un Imbulu !",
+   "language": "fr",
+   "license": "CC BY",
+   "license_owner": "African Storybook Initiative",
+   "author": " Isabelle Barth",
+   "path": [
+    "African Storybook Library (multiple languages)",
+    "French",
+    "Level 4"
+   ],
+   "files": [
+    {
+     "preset": "epub",
+     "file_id": "0ac78dce12245c76399fa36b0fb12ad1",
+     "ext": "epub",
+     "size": 1743440
+    }
+   ]
+  },
+  {
+   "id": "c4f7d9dd4e685310809ccbafc3f3c35c",
+   "parent_id": "60c2298973ea580db7e25d27d0d6a59d",
+   "kind": "document",
+   "title": "Que Va Dire La Sœur De Vusi ?",
+   "description": "La grand-mère de Vusi lui donne un œuf à apporter à ses parents. L'œuf est un ingrédient important pour le gâteau du mariage de sa sœur. Cependant sur son chemin, Vusi doit faire face à de nombreuses difficultés.",
+   "language": "fr",
+   "license": "CC BY",
+   "license_owner": "African Storybook Initiative",
+   "author": " Isabelle Duston et Véronique Biddau",
+   "path": [
+    "African Storybook Library (multiple languages)",
+    "French",
+    "Level 4"
+   ],
+   "files": [
+    {
+     "preset": "epub",
+     "file_id": "e43784dacd45f02896e1cff3f944c4c3",
+     "ext": "epub",
+     "size": 1945170
+    }
+   ]
+  },
+  {
+   "id": "e28c1511673d54f68f8f8cec948bf137",
+   "parent_id": "60c2298973ea580db7e25d27d0d6a59d",
+   "kind": "document",
+   "title": "Tselane et le géant",
+   "description": "Tselane est une petite fille qui aime beaucoup son village. Après le décès de son père, elle refuse de déménager dans un autre village. Le géant qui habite dans les environs tente de profiter de la situation, va-t-il réussir ?",
+   "language": "fr",
+   "license": "CC BY",
+   "license_owner": "African Storybook Initiative",
+   "author": " Isabelle Duston et Véronique Biddau",
+   "path": [
+    "African Storybook Library (multiple languages)",
+    "French",
+    "Level 4"
+   ],
+   "files": [
+    {
+     "preset": "epub",
+     "file_id": "fc1522ba3a560d344752594db1aaa68b",
+     "ext": "epub",
+     "size": 1881521
+    }
+   ]
+  },
+  {
+   "id": "fdf7ed2b2b8750d9995d7ae6d0708302",
+   "parent_id": "60c2298973ea580db7e25d27d0d6a59d",
+   "kind": "document",
+   "title": "Une Petite Graine: L'Histoire De Wangari Maathai",
+   "description": "Dans un village situé sur les flancs du Mont Kenya, une petite fille travaillait dans les champs avec sa mère. Elle s'inquiétait car elle voyait les grandes forêts disparaître mais elle connaissait le pouvoir d'une petite graine.",
+   "language": "fr",
+   "license": "CC BY",
+   "license_owner": "African Storybook Initiative",
+   "author": " Boulanger Mirei",
+   "path": [
+    "African Storybook Library (multiple languages)",
+    "French",
+    "Level 4"
+   ],
+   "files": [
+    {
+     "preset": "epub",
+     "file_id": "98acbb9e2a4882df93b6da564e96c314",
+     "ext": "epub",
+     "size": 914449
+    }
+   ]
+  },
+  {
+   "id": "2c49580470e55ac5938f5327f03d26b0",
+   "parent_id": "684e7bcc3ffb53f9a4f021f1b6e01612",
+   "kind": "document",
+   "title": "Allons-Y!",
+   "description": "Quelques phrases sur l'expérience des sens: sentir, goûter, voir et toucher.",
+   "language": "fr",
+   "license": "CC BY",
+   "license_owner": "African Storybook Initiative",
+   "author": " Isabelle Duston et Véronique Biddau",
+   "path": [
+    "African Storybook Library (multiple languages)",
+    "French",
+    "Level 1"
+   ],
+   "files": [
+    {
+     "preset": "epub",
+     "file_id": "ef0393778ce759ab89e2a46b197a5a9c",
+     "ext": "epub",
+     "size": 1850418
+    }
+   ]
+  },
+  {
+   "id": "1fc6740f0b4e5a6bb34c907893a98cc6",
+   "parent_id": "684e7bcc3ffb53f9a4f021f1b6e01612",
+   "kind": "document",
+   "title": "Écoute",
+   "description": "Écoute les différents cris des animaux.",
+   "language": "fr",
+   "license": "CC BY",
+   "license_owner": "African Storybook Initiative",
+   "author": " Claire Sjaarda",
+   "path": [
+    "African Storybook Library (multiple languages)",
+    "French",
+    "Level 1"
+   ],
+   "files": [
+    {
+     "preset": "epub",
+     "file_id": "a7235ea9cd7a2bdbd5361b02df9ccd77",
+     "ext": "epub",
+     "size": 1702960
+    }
+   ]
+  },
+  {
+   "id": "c205d0c2d14b51e39ebc06cc20d41bd7",
+   "parent_id": "684e7bcc3ffb53f9a4f021f1b6e01612",
+   "kind": "document",
+   "title": "Cache - Cache",
+   "description": "Le plaisir de ne pas être trouvé quand vous jouez au  jeu de 'Cache-Cache.' (Histoire et illustrations créées lors d'un atelier de vacances en Juin 2019, facilité par des services psychologiques communautaires de Sophiatown, à Johannesbourg).",
+   "language": "fr",
+   "license": "CC BY",
+   "license_owner": "African Storybook Initiative",
+   "author": "Caroline  Oyugi",
+   "path": [
+    "African Storybook Library (multiple languages)",
+    "French",
+    "Level 1"
+   ],
+   "files": [
+    {
+     "preset": "epub",
+     "file_id": "63b21be02cdd7e7eb8072f70e8062872",
+     "ext": "epub",
+     "size": 1293487
+    }
+   ]
+  },
+  {
+   "id": "e1bfe40d1ee850808448d1dd0bd4f7a0",
+   "parent_id": "684e7bcc3ffb53f9a4f021f1b6e01612",
+   "kind": "document",
+   "title": "Compter Les Animaux",
+   "description": "Tous les animaux ont soif. Compte-les pendant qu'ils vont boire au point d'eau.",
+   "language": "fr",
+   "license": "CC BY",
+   "license_owner": "African Storybook Initiative",
+   "author": "Stefanie Zaske",
+   "path": [
+    "African Storybook Library (multiple languages)",
+    "French",
+    "Level 1"
+   ],
+   "files": [
+    {
+     "preset": "epub",
+     "file_id": "d640777257300b66c4ade0cc00ef0c21",
+     "ext": "epub",
+     "size": 1700067
+    }
+   ]
+  },
+  {
+   "id": "bda3fede02045038ac4b7d5ab47781f9",
+   "parent_id": "684e7bcc3ffb53f9a4f021f1b6e01612",
+   "kind": "document",
+   "title": "Compter Les Animaux",
+   "description": "Tous les animaux ont soif. Compte-les pendant qu'ils vont boire au point d'eau.",
+   "language": "fr",
+   "license": "CC BY",
+   "license_owner": "African Storybook Initiative",
+   "author": " Gilles Falcone",
+   "path": [
+    "African Storybook Library (multiple languages)",
+    "French",
+    "Level 1"
+   ],
+   "files": [
+    {
+     "preset": "epub",
+     "file_id": "162069f25c7fbd46ea7929d24f8b4e64",
+     "ext": "epub",
+     "size": 1699746
+    }
+   ]
+  },
+  {
+   "id": "8195cd9b1ea85b8da18635d0f13effd1",
+   "parent_id": "684e7bcc3ffb53f9a4f021f1b6e01612",
+   "kind": "document",
+   "title": "Jaaka Le Pêcheur",
+   "description": "La description de la vie d'un pêcheur du Nil.",
+   "language": "fr",
+   "license": "CC BY",
+   "license_owner": "African Storybook Initiative",
+   "author": " Johanne Jean-maître",
+   "path": [
+    "African Storybook Library (multiple languages)",
+    "French",
+    "Level 1"
+   ],
+   "files": [
+    {
+     "preset": "epub",
+     "file_id": "a4a26abbbef75a4e5c75a1de98cb14e8",
+     "ext": "epub",
+     "size": 1178189
+    }
+   ]
+  },
+  {
+   "id": "b8025fcbf685518491e3f4dfdef68d8a",
+   "parent_id": "684e7bcc3ffb53f9a4f021f1b6e01612",
+   "kind": "document",
+   "title": "J'Aime Lire",
+   "description": "Voici l'histoire d'un petit garçon qui aime lire des histoires. Il aime tellement la lecture qu'il veut partager une histoire avec sa famille.",
+   "language": "fr",
+   "license": "CC BY",
+   "license_owner": "African Storybook Initiative",
+   "author": " Lina Scarpellini",
+   "path": [
+    "African Storybook Library (multiple languages)",
+    "French",
+    "Level 1"
+   ],
+   "files": [
+    {
+     "preset": "epub",
+     "file_id": "7d4225fc4035b97a1e62e8d5703ade8b",
+     "ext": "epub",
+     "size": 1207380
+    }
+   ]
+  },
+  {
+   "id": "a3ccafe343465a4cbc0ce81be1cfced3",
+   "parent_id": "684e7bcc3ffb53f9a4f021f1b6e01612",
+   "kind": "document",
+   "title": "Josias fait les courses",
+   "description": "La joie de prendre une boisson fraîche et sucrée quand il fait chaud. (L'histoire et les illustrations ont été créées lors d'un atelier de vacances au mois de juin 2019, facilitée par les services psychologiques communautaires de Sophiatown, à Johannesbourg).",
+   "language": "fr",
+   "license": "CC BY",
+   "license_owner": "African Storybook Initiative",
+   "author": "Caroline  Oyugi",
+   "path": [
+    "African Storybook Library (multiple languages)",
+    "French",
+    "Level 1"
+   ],
+   "files": [
+    {
+     "preset": "epub",
+     "file_id": "365450ee9a379601ba780f9b02a5cb2b",
+     "ext": "epub",
+     "size": 1355585
+    }
+   ]
+  },
+  {
+   "id": "b6f1f31b6b755ef6b76ec74329fc99d7",
+   "parent_id": "684e7bcc3ffb53f9a4f021f1b6e01612",
+   "kind": "document",
+   "title": "La Lune Et La Casquette",
+   "description": "Un petit garçon reçoit une casquette bleue de la part de sa mère. Le vent souffle et envoie la casquette au sommet d'un vieil arbre. Le petit garçon est alors très triste. Le soir, c'est une invitée surprise qui porte la casquette, mais ça ne dérange pas le petit garçon. Parviendra-t-il à récupérer sa casquette ?",
+   "language": "fr",
+   "license": "CC BY",
+   "license_owner": "African Storybook Initiative",
+   "author": " Sébastien Rolland",
+   "path": [
+    "African Storybook Library (multiple languages)",
+    "French",
+    "Level 1"
+   ],
+   "files": [
+    {
+     "preset": "epub",
+     "file_id": "7b55ceaa5d008c80bd3ec1b8fc1b708a",
+     "ext": "epub",
+     "size": 1669998
+    }
+   ]
+  },
+  {
+   "id": "12aff3e1a1a058eda0e4d20a8abde2df",
+   "parent_id": "684e7bcc3ffb53f9a4f021f1b6e01612",
+   "kind": "document",
+   "title": "Le corps",
+   "description": "Ce petit livre nous montre les différentes parties du corps humain.",
+   "language": "fr",
+   "license": "CC BY",
+   "license_owner": "African Storybook Initiative",
+   "author": "Mounifatou Idrissou",
+   "path": [
+    "African Storybook Library (multiple languages)",
+    "French",
+    "Level 1"
+   ],
+   "files": [
+    {
+     "preset": "epub",
+     "file_id": "127de525f914fb8ba0a3f4dc501f6858",
+     "ext": "epub",
+     "size": 1149299
+    }
+   ]
+  },
+  {
+   "id": "2e709edd8dad51dba3335f22a129f942",
+   "parent_id": "684e7bcc3ffb53f9a4f021f1b6e01612",
+   "kind": "document",
+   "title": "Le Haricot Qui Germe",
+   "description": "Plantez une graine de haricot et voyez ce qui se passe quand vous l'arrosez et en prenez soin.",
+   "language": "fr",
+   "license": "CC BY",
+   "license_owner": "African Storybook Initiative",
+   "author": " Isabelle Barth",
+   "path": [
+    "African Storybook Library (multiple languages)",
+    "French",
+    "Level 1"
+   ],
+   "files": [
+    {
+     "preset": "epub",
+     "file_id": "aa4ceb70f454b7593b359d1c60314735",
+     "ext": "epub",
+     "size": 810729
+    }
+   ]
+  },
+  {
+   "id": "4844cc565f015de1812ae573995f25ec",
+   "parent_id": "684e7bcc3ffb53f9a4f021f1b6e01612",
+   "kind": "document",
+   "title": "Le Porridge",
+   "description": "Maman est en déplacement et c'est papa qui prépare le porridge ce matin.",
+   "language": "fr",
+   "license": "CC BY",
+   "license_owner": "African Storybook Initiative",
+   "author": " Patricia Roth",
+   "path": [
+    "African Storybook Library (multiple languages)",
+    "French",
+    "Level 1"
+   ],
+   "files": [
+    {
+     "preset": "epub",
+     "file_id": "a9d14e52ec78b2ae9f74c14abfcd8665",
+     "ext": "epub",
+     "size": 1925710
+    }
+   ]
+  },
+  {
+   "id": "f0bf62ba654654c3bd1d57fed4eafc2f",
+   "parent_id": "684e7bcc3ffb53f9a4f021f1b6e01612",
+   "kind": "document",
+   "title": "Les animaux domestiques",
+   "description": "Quelques beaux dessins accompagnent les noms de quelques animaux bien connus.",
+   "language": "fr",
+   "license": "CC BY",
+   "license_owner": "African Storybook Initiative",
+   "author": "Stefanie Zaske",
+   "path": [
+    "African Storybook Library (multiple languages)",
+    "French",
+    "Level 1"
+   ],
+   "files": [
+    {
+     "preset": "epub",
+     "file_id": "05fc3eed1aada3310b0020fd543d8ea2",
+     "ext": "epub",
+     "size": 1117864
+    }
+   ]
+  },
+  {
+   "id": "d43eede4507e525a9b38a6531d6d9b01",
+   "parent_id": "684e7bcc3ffb53f9a4f021f1b6e01612",
+   "kind": "document",
+   "title": "Les Aventures De Super Vache",
+   "description": "Une histoire pour les petits à propos d'une vache, qui est une peluche pendant la journée et devient une super vache la nuit.",
+   "language": "fr",
+   "license": "CC BY",
+   "license_owner": "African Storybook Initiative",
+   "author": " Isabelle Duston et Véronique Biddau",
+   "path": [
+    "African Storybook Library (multiple languages)",
+    "French",
+    "Level 1"
+   ],
+   "files": [
+    {
+     "preset": "epub",
+     "file_id": "f20c5262cdcf35dde0705f8759843153",
+     "ext": "epub",
+     "size": 930010
+    }
+   ]
+  },
+  {
+   "id": "b965e9e5002e5118ac2aad75c7708df5",
+   "parent_id": "684e7bcc3ffb53f9a4f021f1b6e01612",
+   "kind": "document",
+   "title": "Mes Amis",
+   "description": "L'histoire d'un garçon et de ses amis, et des activités qu'ils aiment faire.",
+   "language": "fr",
+   "license": "CC BY",
+   "license_owner": "African Storybook Initiative",
+   "author": " Véronique Thomas",
+   "path": [
+    "African Storybook Library (multiple languages)",
+    "French",
+    "Level 1"
+   ],
+   "files": [
+    {
+     "preset": "epub",
+     "file_id": "d0b715040a87879cb8f79c8dc2a67af7",
+     "ext": "epub",
+     "size": 2059356
+    }
+   ]
+  },
+  {
+   "id": "3f0aa9e66d2656f09bd04ebebf9dd62e",
+   "parent_id": "684e7bcc3ffb53f9a4f021f1b6e01612",
+   "kind": "document",
+   "title": "Mes vêtements d'école",
+   "description": "Dans cette histoire, un enfant essaie des vêtements qui sont trop grands, trop petits et juste ce qu'il faut. C'est une adaptation de \"School Clothes\" (histoire SEED de l'Université du Kwazulu-Natal).",
+   "language": "fr",
+   "license": "CC BY",
+   "license_owner": "African Storybook Initiative",
+   "author": "Zanne Viljoen",
+   "path": [
+    "African Storybook Library (multiple languages)",
+    "French",
+    "Level 1"
+   ],
+   "files": [
+    {
+     "preset": "epub",
+     "file_id": "f753fc4135ed5080a1dde56331949e7d",
+     "ext": "epub",
+     "size": 1258455
+    }
+   ]
+  },
+  {
+   "id": "4d6d0e8fcb2d598992f4c21dd4434535",
+   "parent_id": "684e7bcc3ffb53f9a4f021f1b6e01612",
+   "kind": "document",
+   "title": "Pendo Notre Vache",
+   "description": "C'est l'histoire d'une vache qui  précieuse aux yeux de sa famille.",
+   "language": "fr",
+   "license": "CC BY",
+   "license_owner": "African Storybook Initiative",
+   "author": " Patricia Roth",
+   "path": [
+    "African Storybook Library (multiple languages)",
+    "French",
+    "Level 1"
+   ],
+   "files": [
+    {
+     "preset": "epub",
+     "file_id": "2315198dc58ca3f50a8734eaaba68751",
+     "ext": "epub",
+     "size": 1976692
+    }
+   ]
+  },
+  {
+   "id": "63cc52d47b665c50aeeef13388caa0e6",
+   "parent_id": "684e7bcc3ffb53f9a4f021f1b6e01612",
+   "kind": "document",
+   "title": "Petit Frère Paresseux",
+   "description": "Grand Frère est fâché après son petit frère qui passe son temps à s'amuser pendant que lui fait tout à la maison !",
+   "language": "fr",
+   "license": "CC BY",
+   "license_owner": "African Storybook Initiative",
+   "author": "Stefanie Zaske",
+   "path": [
+    "African Storybook Library (multiple languages)",
+    "French",
+    "Level 1"
+   ],
+   "files": [
+    {
+     "preset": "epub",
+     "file_id": "480a09298d2e62c19fd040d76b6b6e9a",
+     "ext": "epub",
+     "size": 1108132
+    }
+   ]
+  },
+  {
+   "id": "9021761e8ce65dd2923fd655f71672a7",
+   "parent_id": "684e7bcc3ffb53f9a4f021f1b6e01612",
+   "kind": "document",
+   "title": "Raconte-Moi … Maintenant ! Heureux Et Triste",
+   "description": "Des phrases qui explorent les sentiments et ce qui bouleverse les gens, heureux ou triste.",
+   "language": "fr",
+   "license": "CC BY",
+   "license_owner": "African Storybook Initiative",
+   "author": " Nadine Verdier",
+   "path": [
+    "African Storybook Library (multiple languages)",
+    "French",
+    "Level 1"
+   ],
+   "files": [
+    {
+     "preset": "epub",
+     "file_id": "f9f4fcb1f1ae3722ba71fb9fe2361b3c",
+     "ext": "epub",
+     "size": 1266303
+    }
+   ]
+  },
+  {
+   "id": "528a636335495c3fb7ae1693eae69ec1",
+   "parent_id": "684e7bcc3ffb53f9a4f021f1b6e01612",
+   "kind": "document",
+   "title": "Raconte-Moi… Maintenant ! Les Couleurs",
+   "description": "Pourquoi les choses sont de couleurs différentes ?",
+   "language": "fr",
+   "license": "CC BY",
+   "license_owner": "African Storybook Initiative",
+   "author": " Nadine Verdier",
+   "path": [
+    "African Storybook Library (multiple languages)",
+    "French",
+    "Level 1"
+   ],
+   "files": [
+    {
+     "preset": "epub",
+     "file_id": "d4e4724431ae77c492b6cb92bf1457d2",
+     "ext": "epub",
+     "size": 1559061
+    }
+   ]
+  },
+  {
+   "id": "a469e50bbfb75a1297ade0cb58065d19",
+   "parent_id": "684e7bcc3ffb53f9a4f021f1b6e01612",
+   "kind": "document",
+   "title": "Tout le monde est différent",
+   "description": "Apprenez quelques mots simples pour décrire des personnes.",
+   "language": "fr",
+   "license": "CC BY",
+   "license_owner": "African Storybook Initiative",
+   "author": "Stefanie Zaske",
+   "path": [
+    "African Storybook Library (multiple languages)",
+    "French",
+    "Level 1"
+   ],
+   "files": [
+    {
+     "preset": "epub",
+     "file_id": "f6fa228b1939b765a26c410ca58bb28b",
+     "ext": "epub",
+     "size": 1197712
+    }
+   ]
+  },
+  {
+   "id": "c921ca4a22555a249e398b344bf4ab6b",
+   "parent_id": "684e7bcc3ffb53f9a4f021f1b6e01612",
+   "kind": "document",
+   "title": "Trop Petits",
+   "description": "Lebo a bien grandi et tous ses vêtements sont maintenant trop petits pour elle. Que va-t-elle en faire ?",
+   "language": "fr",
+   "license": "CC BY",
+   "license_owner": "African Storybook Initiative",
+   "author": " Sébastien Rolland",
+   "path": [
+    "African Storybook Library (multiple languages)",
+    "French",
+    "Level 1"
+   ],
+   "files": [
+    {
+     "preset": "epub",
+     "file_id": "c9a7a0f32b42b7ce31f7426017791d04",
+     "ext": "epub",
+     "size": 1704799
+    }
+   ]
+  },
+  {
+   "id": "1afad50d6a8450e8a7168571211f7d3f",
+   "parent_id": "684e7bcc3ffb53f9a4f021f1b6e01612",
+   "kind": "document",
+   "title": "Un Grave Accident",
+   "description": "Deux enfants sont témoins d'un accident terrible entre un camion et une voiture",
+   "language": "fr",
+   "license": "CC BY",
+   "license_owner": "African Storybook Initiative",
+   "author": " Isabelle Barth",
+   "path": [
+    "African Storybook Library (multiple languages)",
+    "French",
+    "Level 1"
+   ],
+   "files": [
+    {
+     "preset": "epub",
+     "file_id": "e887fd94b9eb629b1dcf6755a8fefbd8",
+     "ext": "epub",
+     "size": 1456853
+    }
+   ]
+  },
+  {
+   "id": "fe7f5e223adf5abb8cce07fffcf113f5",
+   "parent_id": "684e7bcc3ffb53f9a4f021f1b6e01612",
+   "kind": "document",
+   "title": "Un nouveau chaton",
+   "description": "Priscille voulait un chaton. La famille entière voulait un chaton. Ils ont finalement trouvé le bon chaton pour eux.",
+   "language": "fr",
+   "license": "CC BY",
+   "license_owner": "African Storybook Initiative",
+   "author": "Stefanie Zaske",
+   "path": [
+    "African Storybook Library (multiple languages)",
+    "French",
+    "Level 1"
+   ],
+   "files": [
+    {
+     "preset": "epub",
+     "file_id": "4634f316ff43879572ba5173495122be",
+     "ext": "epub",
+     "size": 886645
+    }
+   ]
+  },
+  {
+   "id": "65d8d488d2a45895bc9cb903742b75f0",
+   "parent_id": "684e7bcc3ffb53f9a4f021f1b6e01612",
+   "kind": "document",
+   "title": "Une Partie De Football",
+   "description": "C'est l'histoire d'un groupe de jeunes qui aiment jouer au foot. Leur entraîneur a une belle surprise pour l'équipe.",
+   "language": "fr",
+   "license": "CC BY",
+   "license_owner": "African Storybook Initiative",
+   "author": " Gilles",
+   "path": [
+    "African Storybook Library (multiple languages)",
+    "French",
+    "Level 1"
+   ],
+   "files": [
+    {
+     "preset": "epub",
+     "file_id": "5242854962a7d89309e8d5a3b8eeb6db",
+     "ext": "epub",
+     "size": 1823682
+    }
+   ]
+  },
+  {
+   "id": "e1a5441df9fd5f43a956f23acf4da391",
+   "parent_id": "69f3600732df501abb82776037afe13d",
+   "kind": "document",
+   "title": "Allons Nager",
+   "description": "Serpent apprend à nager et manque de se noyer. Heureusement que Tortue sait ce qu'il faut faire.",
+   "language": "fr",
+   "license": "CC BY",
+   "license_owner": "African Storybook Initiative",
+   "author": "Isabelle Barth",
+   "path": [
+    "African Storybook Library (multiple languages)",
+    "French",
+    "Level 2"
+   ],
+   "files": [
+    {
+     "preset": "epub",
+     "file_id": "517d619f0b47f17bac163a5d3825e11f",
+     "ext": "epub",
+     "size": 1921876
+    }
+   ]
+  },
+  {
+   "id": "daa1d7f102d95cba9b1d1b7b9760e73b",
+   "parent_id": "69f3600732df501abb82776037afe13d",
+   "kind": "document",
+   "title": "Azizi la poupée",
+   "description": "Cette enfant adore s'occuper de sa poupée. Et sa poupée est pour elle un bon ami.",
+   "language": "fr",
+   "license": "CC BY",
+   "license_owner": "African Storybook Initiative",
+   "author": "Marianne Pasty-Abdul Wahid",
+   "path": [
+    "African Storybook Library (multiple languages)",
+    "French",
+    "Level 2"
+   ],
+   "files": [
+    {
+     "preset": "epub",
+     "file_id": "3bff90c4bad359fbaf0f6a0b52eb0e9a",
+     "ext": "epub",
+     "size": 2038943
+    }
+   ]
+  },
+  {
+   "id": "479022f3a008576a99259210ee05bac9",
+   "parent_id": "69f3600732df501abb82776037afe13d",
+   "kind": "document",
+   "title": "Comment La Fourmi Sauva La Colombe",
+   "description": "La campagne est sèche, et la petite fourmi a soif. Elle s'approche de la rivière pour boire mais se fait emporter par l'eau avant d'être sauvée par une colombe. Comment la fourmi va-t-elle pouvoir remercier la colombe ?",
+   "language": "fr",
+   "license": "CC BY",
+   "license_owner": "African Storybook Initiative",
+   "author": " Isabelle Duston et Véronique Biddau",
+   "path": [
+    "African Storybook Library (multiple languages)",
+    "French",
+    "Level 2"
+   ],
+   "files": [
+    {
+     "preset": "epub",
+     "file_id": "eefd69779b4e7506e0ded3f494a907e3",
+     "ext": "epub",
+     "size": 2694665
+    }
+   ]
+  },
+  {
+   "id": "e88da2d913ce5c7f894746476fa5b45c",
+   "parent_id": "69f3600732df501abb82776037afe13d",
+   "kind": "document",
+   "title": "Des proverbes du peuple Nyungwe",
+   "description": "Des sagesses traditionnelles du peuple Nyungwe de Mozambique, avec de belles illustrations par Max Okoto.",
+   "language": "fr",
+   "license": "CC BY",
+   "license_owner": "African Storybook Initiative",
+   "author": "Stefanie Zaske",
+   "path": [
+    "African Storybook Library (multiple languages)",
+    "French",
+    "Level 2"
+   ],
+   "files": [
+    {
+     "preset": "epub",
+     "file_id": "4f689a2f3745bcfd9a1f80ea12abe2d6",
+     "ext": "epub",
+     "size": 1628191
+    }
+   ]
+  },
+  {
+   "id": "a7ad8180f5f754ee989f9b1b188d2857",
+   "parent_id": "69f3600732df501abb82776037afe13d",
+   "kind": "document",
+   "title": "J'aime",
+   "description": "A propos de tout et de tout le monde qui est aimé par cette jeune écrivaine. (L'histoire et les illustrations créées lors d'un atelier de vacances au mois de juin 2019, facilitée par les services psychologiques communautaires de Sophiatown, à Johannesbourg).",
+   "language": "fr",
+   "license": "CC BY",
+   "license_owner": "African Storybook Initiative",
+   "author": "Caroline  Oyugi",
+   "path": [
+    "African Storybook Library (multiple languages)",
+    "French",
+    "Level 2"
+   ],
+   "files": [
+    {
+     "preset": "epub",
+     "file_id": "b0d1340346f2cc7e37dc88ecc8857c13",
+     "ext": "epub",
+     "size": 1247772
+    }
+   ]
+  },
+  {
+   "id": "a82e192728645a5e9d6aa9a2ecc043fb",
+   "parent_id": "69f3600732df501abb82776037afe13d",
+   "kind": "document",
+   "title": "Jardin au Congo",
+   "description": "À propos de la maison et du jardin que cette jeune écrivaine a dû abandonner quand elle a quitté sa maison au Congo. (Histoire et illustrations créées lors d'un atelier de vacances en Juin 2019, facilité  des services psychologiques communautaires de Sophiatown, à Johannesbourg.)",
+   "language": "fr",
+   "license": "CC BY",
+   "license_owner": "African Storybook Initiative",
+   "author": "Caroline  Oyugi",
+   "path": [
+    "African Storybook Library (multiple languages)",
+    "French",
+    "Level 2"
+   ],
+   "files": [
+    {
+     "preset": "epub",
+     "file_id": "af01c84a380f6b361b796de332553202",
+     "ext": "epub",
+     "size": 1081430
+    }
+   ]
+  },
+  {
+   "id": "0c2376b894b450c19ebd5765fd4ba98a",
+   "parent_id": "69f3600732df501abb82776037afe13d",
+   "kind": "document",
+   "title": "Je M'amuse - I Enjoy",
+   "description": "Une petite fille décrit tout ce qu'elle aime.",
+   "language": "fr",
+   "license": "CC BY",
+   "license_owner": "African Storybook Initiative",
+   "author": "Isabelle Duston",
+   "path": [
+    "African Storybook Library (multiple languages)",
+    "French",
+    "Level 2"
+   ],
+   "files": [
+    {
+     "preset": "epub",
+     "file_id": "5da449a8e155d029942d037230b10438",
+     "ext": "epub",
+     "size": 1065536
+    }
+   ]
+  },
+  {
+   "id": "952afb0bb81b5805b2faa060fd11a99e",
+   "parent_id": "69f3600732df501abb82776037afe13d",
+   "kind": "document",
+   "title": "Je Peins",
+   "description": "Un enfant peint avec ses crayon de couleur.",
+   "language": "fr",
+   "license": "CC BY",
+   "license_owner": "African Storybook Initiative",
+   "author": " Véronique Biddau et Isabelle Duston",
+   "path": [
+    "African Storybook Library (multiple languages)",
+    "French",
+    "Level 2"
+   ],
+   "files": [
+    {
+     "preset": "epub",
+     "file_id": "78838e84da812ad8110887bda362bb6f",
+     "ext": "epub",
+     "size": 2159116
+    }
+   ]
+  },
+  {
+   "id": "e8cf2c9b71e954ceae2df8cd79f239a1",
+   "parent_id": "69f3600732df501abb82776037afe13d",
+   "kind": "document",
+   "title": "Je Peux Le Faire!",
+   "description": "Amélie se réveille et pense: « Aujourd'hui,  c'est mon premier jour d'école. »",
+   "language": "fr",
+   "license": "CC BY",
+   "license_owner": "African Storybook Initiative",
+   "author": " Véronique Biddau et Isabelle Duston",
+   "path": [
+    "African Storybook Library (multiple languages)",
+    "French",
+    "Level 2"
+   ],
+   "files": [
+    {
+     "preset": "epub",
+     "file_id": "9a4dc70a62aa6d2e54ad9627689332c1",
+     "ext": "epub",
+     "size": 2231315
+    }
+   ]
+  },
+  {
+   "id": "8c412e0a4a4650e4aeaf76922e0010ef",
+   "parent_id": "69f3600732df501abb82776037afe13d",
+   "kind": "document",
+   "title": "Kabali Et Kateera",
+   "description": "Deux amis avaient chacun deux animaux différents. L'un avait un chat, l'autre un lapin. Quel est l'animal qui a  rapporté le plus d'argent ?",
+   "language": "fr",
+   "license": "CC BY",
+   "license_owner": "African Storybook Initiative",
+   "author": " Patricia Roth",
+   "path": [
+    "African Storybook Library (multiple languages)",
+    "French",
+    "Level 2"
+   ],
+   "files": [
+    {
+     "preset": "epub",
+     "file_id": "eb852da72d4c4eb25ff73a786c7060d4",
+     "ext": "epub",
+     "size": 1875193
+    }
+   ]
+  },
+  {
+   "id": "7469582fd7ba5afea9acb1ef6b27bba2",
+   "parent_id": "69f3600732df501abb82776037afe13d",
+   "kind": "document",
+   "title": "La Chèvre, Le Chien Et La Vache",
+   "description": "La chèvre, le chien et la vache sont bons amis. Ils décident de partir se promener ensemble en taxi mais lorsque le moment est venu de payer le chauffeur, l'un des trois amis a une réaction surprenante. Depuis lors, chaque animal réagit différemment à l'arrivée d'un véhicule.",
+   "language": "fr",
+   "license": "CC BY",
+   "license_owner": "African Storybook Initiative",
+   "author": " Claire Sjaarda",
+   "path": [
+    "African Storybook Library (multiple languages)",
+    "French",
+    "Level 2"
+   ],
+   "files": [
+    {
+     "preset": "epub",
+     "file_id": "3a9d5b5e9be32dd78954a434450a1ea8",
+     "ext": "epub",
+     "size": 983670
+    }
+   ]
+  },
+  {
+   "id": "4cb13215aa44554fba1be5e20b41b700",
+   "parent_id": "69f3600732df501abb82776037afe13d",
+   "kind": "document",
+   "title": "La Fille Du Nom De Norah",
+   "description": "Norah aime sa poupée et s'inquiète le jour où elle pense l'avoir perdue.",
+   "language": "fr",
+   "license": "CC BY",
+   "license_owner": "African Storybook Initiative",
+   "author": " Marianne Pasty-Abdul Wahid",
+   "path": [
+    "African Storybook Library (multiple languages)",
+    "French",
+    "Level 2"
+   ],
+   "files": [
+    {
+     "preset": "epub",
+     "file_id": "80571e0c4e3a110dec6d71333c5dee81",
+     "ext": "epub",
+     "size": 1328817
+    }
+   ]
+  },
+  {
+   "id": "2bde09ab5d16572fb25010787b8a8f96",
+   "parent_id": "69f3600732df501abb82776037afe13d",
+   "kind": "document",
+   "title": "La Maîtresse Akiny",
+   "description": "Une histoire courte et simple sur une maîtresse formidable et ce qu'elle nous apprend.",
+   "language": "fr",
+   "license": "CC BY",
+   "license_owner": "African Storybook Initiative",
+   "author": " Nadine Verdier",
+   "path": [
+    "African Storybook Library (multiple languages)",
+    "French",
+    "Level 2"
+   ],
+   "files": [
+    {
+     "preset": "epub",
+     "file_id": "6eb15479342e664b8463527444e6b881",
+     "ext": "epub",
+     "size": 2162887
+    }
+   ]
+  },
+  {
+   "id": "64386a0a789159099c0dd928b3f3b6a6",
+   "parent_id": "69f3600732df501abb82776037afe13d",
+   "kind": "document",
+   "title": "La Visite De Neyman en Afrique",
+   "description": "Une description imaginaire de la visite du footballeur Neyman da Silva Santos pour démontrer les compétences spécifiques liées au soccer.",
+   "language": "fr",
+   "license": "CC BY",
+   "license_owner": "African Storybook Initiative",
+   "author": " Binek Muriel",
+   "path": [
+    "African Storybook Library (multiple languages)",
+    "French",
+    "Level 2"
+   ],
+   "files": [
+    {
+     "preset": "epub",
+     "file_id": "886cdb6d247a5aa29c89949f01c39862",
+     "ext": "epub",
+     "size": 1212542
+    }
+   ]
+  },
+  {
+   "id": "48908c12c2cb5c38b7a4e07f43bd6440",
+   "parent_id": "69f3600732df501abb82776037afe13d",
+   "kind": "document",
+   "title": "L'Histoire Du Feu",
+   "description": "Le feu raconte sa propre histoire.",
+   "language": "fr",
+   "license": "CC BY",
+   "license_owner": "African Storybook Initiative",
+   "author": " Marianne Pasty-Abdul Wahid",
+   "path": [
+    "African Storybook Library (multiple languages)",
+    "French",
+    "Level 2"
+   ],
+   "files": [
+    {
+     "preset": "epub",
+     "file_id": "00b3568097a7da2311dd096391290a96",
+     "ext": "epub",
+     "size": 1554700
+    }
+   ]
+  },
+  {
+   "id": "8a179e562c8c562eb5269294f70584c5",
+   "parent_id": "69f3600732df501abb82776037afe13d",
+   "kind": "document",
+   "title": "L'Homme Qui Voulait Vivre Seul",
+   "description": "C'est l'histoire d'un homme qui ne voulait habiter près de personne. L'homme et sa femme s'en allèrent habiter  dans une maison isolée, à l'écart de tous. Leur isolement eut des conséquences terribles.",
+   "language": "fr",
+   "license": "CC BY",
+   "license_owner": "African Storybook Initiative",
+   "author": " Véronique Thomas",
+   "path": [
+    "African Storybook Library (multiple languages)",
+    "French",
+    "Level 2"
+   ],
+   "files": [
+    {
+     "preset": "epub",
+     "file_id": "027ac6e1b5d069f8c0961d60813bb0bd",
+     "ext": "epub",
+     "size": 581394
+    }
+   ]
+  },
+  {
+   "id": "b5e56bd9fafd5c4fa674c8a0a2619fca",
+   "parent_id": "69f3600732df501abb82776037afe13d",
+   "kind": "document",
+   "title": "Le chien de Dennis",
+   "description": "Le nouveau chien de Dennis fait pipi sur la botte de son ami. (Histoire et illustrations créées lors d'un atelier de vacances en Juin 2019, facilité par des services Psychologiques Communautaires de Sophiatown, à Johannesbourg.)",
+   "language": "fr",
+   "license": "CC BY",
+   "license_owner": "African Storybook Initiative",
+   "author": "Caroline  Oyugi",
+   "path": [
+    "African Storybook Library (multiple languages)",
+    "French",
+    "Level 2"
+   ],
+   "files": [
+    {
+     "preset": "epub",
+     "file_id": "2a8b6e93b7a4ca33ced9cf9df2bd420b",
+     "ext": "epub",
+     "size": 1460096
+    }
+   ]
+  },
+  {
+   "id": "0d272b3c0bff5fc7ae0e9cc848ac0b05",
+   "parent_id": "69f3600732df501abb82776037afe13d",
+   "kind": "document",
+   "title": "Le Crocodile Qui Avait Très Faim",
+   "description": "Le crocodile affamé glisse à travers les eaux…",
+   "language": "fr",
+   "license": "CC BY",
+   "license_owner": "African Storybook Initiative",
+   "author": " Marianne Pasty-Abdul Wahid",
+   "path": [
+    "African Storybook Library (multiple languages)",
+    "French",
+    "Level 2"
+   ],
+   "files": [
+    {
+     "preset": "epub",
+     "file_id": "ca06fa906a743296cd3f1c485796ddd2",
+     "ext": "epub",
+     "size": 799067
+    }
+   ]
+  },
+  {
+   "id": "f7114011f72859ce8d917782a5bd9c5d",
+   "parent_id": "69f3600732df501abb82776037afe13d",
+   "kind": "document",
+   "title": "Le foot c'est la vie",
+   "description": "Pour les enfants dans cette équipe, le foot, c'est la vie. (Histoire et illustrations créées par des enfants lors d'un atelier de vacances en Juin 2019, facilité par African Storybook dans la Bibliothèque Pimville à Soweto).",
+   "language": "fr",
+   "license": "CC BY",
+   "license_owner": "African Storybook Initiative",
+   "author": "Caroline  Oyugi",
+   "path": [
+    "African Storybook Library (multiple languages)",
+    "French",
+    "Level 2"
+   ],
+   "files": [
+    {
+     "preset": "epub",
+     "file_id": "5ce820b3b0c37c6edd82ee223ba42a63",
+     "ext": "epub",
+     "size": 1016778
+    }
+   ]
+  },
+  {
+   "id": "36611b367e345301a66f382520a7184b",
+   "parent_id": "69f3600732df501abb82776037afe13d",
+   "kind": "document",
+   "title": "Le Grand Bus Bleu",
+   "description": "Ebei et sa maman attendent le grand bus bleu qui va les emmener en ville. Mais le grand bus bleu est tombé est panne.  Comment vont-ils aller en ville maintenant ?",
+   "language": "fr",
+   "license": "CC BY",
+   "license_owner": "African Storybook Initiative",
+   "author": " Véronique Thomas",
+   "path": [
+    "African Storybook Library (multiple languages)",
+    "French",
+    "Level 2"
+   ],
+   "files": [
+    {
+     "preset": "epub",
+     "file_id": "1d59ece789799b944ec2bdf1ec8eee32",
+     "ext": "epub",
+     "size": 2611694
+    }
+   ]
+  },
+  {
+   "id": "cc82823da18c5c2588502142ac32656b",
+   "parent_id": "69f3600732df501abb82776037afe13d",
+   "kind": "document",
+   "title": "Le Jour De Chance D'Hamisi !",
+   "description": "Hamisi voit un garcon vêtu d'une belle chemise et souhaiterait en avoir une lui aussi.",
+   "language": "fr",
+   "license": "CC BY",
+   "license_owner": "African Storybook Initiative",
+   "author": " Nadine Verdier",
+   "path": [
+    "African Storybook Library (multiple languages)",
+    "French",
+    "Level 2"
+   ],
+   "files": [
+    {
+     "preset": "epub",
+     "file_id": "f26792549e73e0cd698d25e6803268ba",
+     "ext": "epub",
+     "size": 1467556
+    }
+   ]
+  },
+  {
+   "id": "e464528d19f85e65b04715d967cbbe73",
+   "parent_id": "69f3600732df501abb82776037afe13d",
+   "kind": "document",
+   "title": "Le Lion Qui Voulait Un Ami",
+   "description": "Un lion veut être l'ami d'un homme. Ils vivent quelque temps ensemble en paix, mais leur amitié ne dure pas. Cette histoire nous invite à bien choisir nos amis.",
+   "language": "fr",
+   "license": "CC BY",
+   "license_owner": "African Storybook Initiative",
+   "author": " Murielle Brugoux",
+   "path": [
+    "African Storybook Library (multiple languages)",
+    "French",
+    "Level 2"
+   ],
+   "files": [
+    {
+     "preset": "epub",
+     "file_id": "cf28a6066e20126f333dddb88cde72bd",
+     "ext": "epub",
+     "size": 1083165
+    }
+   ]
+  },
+  {
+   "id": "bca159a8457a557e9959e3bcc68dee89",
+   "parent_id": "69f3600732df501abb82776037afe13d",
+   "kind": "document",
+   "title": "Le soleil occupé, très occupé",
+   "description": "Cette histoire raconte le voyage du soleil de l'aube au crépuscule, vu à travers les yeux d'un élève.",
+   "language": "fr",
+   "license": "CC BY",
+   "license_owner": "African Storybook Initiative",
+   "author": "Zanne Viljoen",
+   "path": [
+    "African Storybook Library (multiple languages)",
+    "French",
+    "Level 2"
+   ],
+   "files": [
+    {
+     "preset": "epub",
+     "file_id": "4c6cc685ca6564fa41347ebcbe6ffc29",
+     "ext": "epub",
+     "size": 1723966
+    }
+   ]
+  },
+  {
+   "id": "dd40af58496255a6936d6777cbfc33ac",
+   "parent_id": "69f3600732df501abb82776037afe13d",
+   "kind": "document",
+   "title": "Le Taxi-Brousse De Nanu",
+   "description": "Nanu et sa maman attendent un taxi pour rentrer à la maison. En l'attendant,  Nanu observe les gens et la vie autour d'elle, un spectacle passionnant. Mais le taxi-brousse va t'il enfin arriver ?",
+   "language": "fr",
+   "license": "CC BY",
+   "license_owner": "African Storybook Initiative",
+   "author": " Véronique Thomas",
+   "path": [
+    "African Storybook Library (multiple languages)",
+    "French",
+    "Level 2"
+   ],
+   "files": [
+    {
+     "preset": "epub",
+     "file_id": "f246b32bb51073a943bc23f7e9d68aaa",
+     "ext": "epub",
+     "size": 1976704
+    }
+   ]
+  },
+  {
+   "id": "7dc139a76c6a58f2b58ad8ba54cda16e",
+   "parent_id": "69f3600732df501abb82776037afe13d",
+   "kind": "document",
+   "title": "Le visage",
+   "description": "Ce petit livre nous montre les différentes parties du visage humain.",
+   "language": "fr",
+   "license": "CC BY",
+   "license_owner": "African Storybook Initiative",
+   "author": "Mounifatou Idrissou",
+   "path": [
+    "African Storybook Library (multiple languages)",
+    "French",
+    "Level 2"
+   ],
+   "files": [
+    {
+     "preset": "epub",
+     "file_id": "f88d0f69183ece91967858f5071d9ea8",
+     "ext": "epub",
+     "size": 1322743
+    }
+   ]
+  },
+  {
+   "id": "107cabe40c5059ecabd60799a9107468",
+   "parent_id": "69f3600732df501abb82776037afe13d",
+   "kind": "document",
+   "title": "Lekishon Et Les Vaches",
+   "description": "Lekishon, le jeune gardien massaï, perd son troupeau de vaches.",
+   "language": "fr",
+   "license": "CC BY",
+   "license_owner": "African Storybook Initiative",
+   "author": " Lina Scarpellini",
+   "path": [
+    "African Storybook Library (multiple languages)",
+    "French",
+    "Level 2"
+   ],
+   "files": [
+    {
+     "preset": "epub",
+     "file_id": "4acd3fd68cc502654fa4342d416ed082",
+     "ext": "epub",
+     "size": 1384620
+    }
+   ]
+  },
+  {
+   "id": "a61114f911f45835a6c7a9b83765a6e2",
+   "parent_id": "69f3600732df501abb82776037afe13d",
+   "kind": "document",
+   "title": "Les chats de Selemeng",
+   "description": "Selemeng a beaucoup de chats. Combien en a-t-il ?",
+   "language": "fr",
+   "license": "CC BY",
+   "license_owner": "African Storybook Initiative",
+   "author": "Translators without Borders",
+   "path": [
+    "African Storybook Library (multiple languages)",
+    "French",
+    "Level 2"
+   ],
+   "files": [
+    {
+     "preset": "epub",
+     "file_id": "b08e9631211bf9a87a80da7749fdb446",
+     "ext": "epub",
+     "size": 1504713
+    }
+   ]
+  },
+  {
+   "id": "0845c1d96dc2505a90fbe631d8d95d61",
+   "parent_id": "69f3600732df501abb82776037afe13d",
+   "kind": "document",
+   "title": "Les Choses Que Je Connais",
+   "description": "Différentes choses que les enfants connaissent bien, chez eux et à l'école.",
+   "language": "fr",
+   "license": "CC BY",
+   "license_owner": "African Storybook Initiative",
+   "author": " Translators without Borders",
+   "path": [
+    "African Storybook Library (multiple languages)",
+    "French",
+    "Level 2"
+   ],
+   "files": [
+    {
+     "preset": "epub",
+     "file_id": "bd61bbc223e44f81b9595c5c1db86c44",
+     "ext": "epub",
+     "size": 1528855
+    }
+   ]
+  },
+  {
+   "id": "5e9af888abed5c8dace811d5a0ea0bfc",
+   "parent_id": "69f3600732df501abb82776037afe13d",
+   "kind": "document",
+   "title": "M. Paresseux Est Fatigué",
+   "description": "M. Paresseux cherche un endroit confortable pour sa sieste, mais il rencontre quelques problèmes en chemin!",
+   "language": "fr",
+   "license": "CC BY",
+   "license_owner": "African Storybook Initiative",
+   "author": " Isabelle Barth",
+   "path": [
+    "African Storybook Library (multiple languages)",
+    "French",
+    "Level 2"
+   ],
+   "files": [
+    {
+     "preset": "epub",
+     "file_id": "32635abd64a5b7ec5a03aae1de3dc971",
+     "ext": "epub",
+     "size": 1386896
+    }
+   ]
+  },
+  {
+   "id": "57dddd66578457049dd7455d6f6ddb37",
+   "parent_id": "69f3600732df501abb82776037afe13d",
+   "kind": "document",
+   "title": "Ma Famille Et Moi",
+   "description": "Les aventures d'un petit garçon qui a une famille très inhabituelle.",
+   "language": "fr",
+   "license": "CC BY",
+   "license_owner": "African Storybook Initiative",
+   "author": " Isabelle Duston et Véronique Biddau",
+   "path": [
+    "African Storybook Library (multiple languages)",
+    "French",
+    "Level 2"
+   ],
+   "files": [
+    {
+     "preset": "epub",
+     "file_id": "64437153a018093400b531749b8bbc2d",
+     "ext": "epub",
+     "size": 1558552
+    }
+   ]
+  },
+  {
+   "id": "b0648c439b105b21b9532d574670d822",
+   "parent_id": "69f3600732df501abb82776037afe13d",
+   "kind": "document",
+   "title": "Ma Mère a Fait Des Plantations",
+   "description": "Une mère et un père font des plantations. La famille travaille ensembe pour planter et récolter.",
+   "language": "fr",
+   "license": "CC BY",
+   "license_owner": "African Storybook Initiative",
+   "author": " Muriel Binek",
+   "path": [
+    "African Storybook Library (multiple languages)",
+    "French",
+    "Level 2"
+   ],
+   "files": [
+    {
+     "preset": "epub",
+     "file_id": "5e0d37db435ef96962f0dc733c1327ce",
+     "ext": "epub",
+     "size": 1508145
+    }
+   ]
+  },
+  {
+   "id": "4a3ed00ea2735e8c9300e0b909b49ad7",
+   "parent_id": "69f3600732df501abb82776037afe13d",
+   "kind": "document",
+   "title": "Mes beaux chiens",
+   "description": "A propos de deux chiens bien-aimés. (Histoire et les illustrations ont été créées lors d'un atelier de vacances au mois de juin 2019, facilitée par les services psychologiques communautaires de Sophiatown, à Johannesbourg).",
+   "language": "fr",
+   "license": "CC BY",
+   "license_owner": "African Storybook Initiative",
+   "author": "Caroline  Oyugi",
+   "path": [
+    "African Storybook Library (multiple languages)",
+    "French",
+    "Level 2"
+   ],
+   "files": [
+    {
+     "preset": "epub",
+     "file_id": "5cca9608206cebfaaf128a80ca3ba1f8",
+     "ext": "epub",
+     "size": 927346
+    }
+   ]
+  },
+  {
+   "id": "5d782e5443d9506fa78bb4c239268870",
+   "parent_id": "69f3600732df501abb82776037afe13d",
+   "kind": "document",
+   "title": "Mes parents",
+   "description": "Il peut être très difficile quand vos parents ne vivent plus ensemble. (Histoire et illustrations créées en 2019, lors d'un atelier de vacances facilité par les Services Psychologiques Communautaires de Sophiatown, à Johannesbourg).",
+   "language": "fr",
+   "license": "CC BY",
+   "license_owner": "African Storybook Initiative",
+   "author": "Caroline  Oyugi",
+   "path": [
+    "African Storybook Library (multiple languages)",
+    "French",
+    "Level 2"
+   ],
+   "files": [
+    {
+     "preset": "epub",
+     "file_id": "5863a2673c2eaeb92ccc5635b1d65477",
+     "ext": "epub",
+     "size": 940670
+    }
+   ]
+  },
+  {
+   "id": "33ba1f68ff695d76b751594527948c20",
+   "parent_id": "69f3600732df501abb82776037afe13d",
+   "kind": "document",
+   "title": "Où est ... ?",
+   "description": "Aide ces deux amis à trouver des animaux cachés.",
+   "language": "fr",
+   "license": "CC BY",
+   "license_owner": "African Storybook Initiative",
+   "author": "Mounifatou Idrissou",
+   "path": [
+    "African Storybook Library (multiple languages)",
+    "French",
+    "Level 2"
+   ],
+   "files": [
+    {
+     "preset": "epub",
+     "file_id": "85bfc42cec53176eca11db65687d589f",
+     "ext": "epub",
+     "size": 963576
+    }
+   ]
+  },
+  {
+   "id": "292943265fe550259bab30264e979877",
+   "parent_id": "69f3600732df501abb82776037afe13d",
+   "kind": "document",
+   "title": "Pourquoi le crapaud est si laid",
+   "description": "Ce conte populaire du Mozambique nous raconte pourquoi crapaud est si laid.",
+   "language": "fr",
+   "license": "CC BY",
+   "license_owner": "African Storybook Initiative",
+   "author": "Francoise  LHOMME",
+   "path": [
+    "African Storybook Library (multiple languages)",
+    "French",
+    "Level 2"
+   ],
+   "files": [
+    {
+     "preset": "epub",
+     "file_id": "449f036f1b382a36158fbb32ba887b6b",
+     "ext": "epub",
+     "size": 990342
+    }
+   ]
+  },
+  {
+   "id": "19ac74a1d0b551369a23f8724aef0974",
+   "parent_id": "69f3600732df501abb82776037afe13d",
+   "kind": "document",
+   "title": "Pourquoi Yayeri Est-Elle Grande ?",
+   "description": "Dans cette histoire, nous sommes en présence d'une enfant qui semble être parfaite à tout point de vue. Le lecteur est invité à réfléchir aux caractéristiques et actions qui font qu'une personne est grande. Yayeri est-elle grande?",
+   "language": "fr",
+   "license": "CC BY",
+   "license_owner": "African Storybook Initiative",
+   "author": " Nathalie Hecker",
+   "path": [
+    "African Storybook Library (multiple languages)",
+    "French",
+    "Level 2"
+   ],
+   "files": [
+    {
+     "preset": "epub",
+     "file_id": "bd4f31788a5a51fecd7139a163683648",
+     "ext": "epub",
+     "size": 2429517
+    }
+   ]
+  },
+  {
+   "id": "c678edaed8d850ccb2d33dd637a6c2ce",
+   "parent_id": "69f3600732df501abb82776037afe13d",
+   "kind": "document",
+   "title": "Punition",
+   "description": "Quelle est la punition quand on est glouton et qu'on mange trop de fruits ?",
+   "language": "fr",
+   "license": "CC BY",
+   "license_owner": "African Storybook Initiative",
+   "author": " Suzanne Alban",
+   "path": [
+    "African Storybook Library (multiple languages)",
+    "French",
+    "Level 2"
+   ],
+   "files": [
+    {
+     "preset": "epub",
+     "file_id": "1933aa94427c393680832b2041111365",
+     "ext": "epub",
+     "size": 1759191
+    }
+   ]
+  },
+  {
+   "id": "9c8ce6c8b612547cac856d08ab964343",
+   "parent_id": "69f3600732df501abb82776037afe13d",
+   "kind": "document",
+   "title": "Reviens, Chat!",
+   "description": "Un chat sournois a des problèmes avant la sieste.",
+   "language": "fr",
+   "license": "CC BY",
+   "license_owner": "African Storybook Initiative",
+   "author": " Gilles Falcone",
+   "path": [
+    "African Storybook Library (multiple languages)",
+    "French",
+    "Level 2"
+   ],
+   "files": [
+    {
+     "preset": "epub",
+     "file_id": "8fbb57de40baa7a4321d7f4db0361211",
+     "ext": "epub",
+     "size": 1895713
+    }
+   ]
+  },
+  {
+   "id": "e0f3996114ce5c8991bfac0df7e32f24",
+   "parent_id": "69f3600732df501abb82776037afe13d",
+   "kind": "document",
+   "title": "Rien ne doit se produire",
+   "description": "La jeune écrivaine de cette histoire s'inquiète pour sa famille. (Histoire et illustrations créées lors d'un atelier de vacances en Juin 2019, facilité par les services psychologiques communautaires de Sophiatown, à Johannesbourg).",
+   "language": "fr",
+   "license": "CC BY",
+   "license_owner": "African Storybook Initiative",
+   "author": "Caroline  Oyugi",
+   "path": [
+    "African Storybook Library (multiple languages)",
+    "French",
+    "Level 2"
+   ],
+   "files": [
+    {
+     "preset": "epub",
+     "file_id": "671ac556d4a28acf148e7b66dbafcc66",
+     "ext": "epub",
+     "size": 761700
+    }
+   ]
+  },
+  {
+   "id": "23835b6af29c5abbb0aa4f81631d584f",
+   "parent_id": "69f3600732df501abb82776037afe13d",
+   "kind": "document",
+   "title": "Tamara commence à l'école",
+   "description": "L'entrée à l'école est un grand pas dans la vie de tout enfant.",
+   "language": "fr",
+   "license": "CC BY",
+   "license_owner": "African Storybook Initiative",
+   "author": "Zanne Viljoen",
+   "path": [
+    "African Storybook Library (multiple languages)",
+    "French",
+    "Level 2"
+   ],
+   "files": [
+    {
+     "preset": "epub",
+     "file_id": "9e06cdffc8281d33a14a198626fa1909",
+     "ext": "epub",
+     "size": 1557125
+    }
+   ]
+  },
+  {
+   "id": "3fb34ea2d1805cfc9b1053a433a1a4a6",
+   "parent_id": "69f3600732df501abb82776037afe13d",
+   "kind": "document",
+   "title": "Tingi Et Les Vaches",
+   "description": "La grand-mère de Tingi lui sauve la vie.",
+   "language": "fr",
+   "license": "CC BY",
+   "license_owner": "African Storybook Initiative",
+   "author": " Olivia Mahe",
+   "path": [
+    "African Storybook Library (multiple languages)",
+    "French",
+    "Level 2"
+   ],
+   "files": [
+    {
+     "preset": "epub",
+     "file_id": "4c11588e39dfc40ebabf600afa3d6599",
+     "ext": "epub",
+     "size": 1472115
+    }
+   ]
+  },
+  {
+   "id": "55f765dd12da55fe990dbe85c2ef8177",
+   "parent_id": "69f3600732df501abb82776037afe13d",
+   "kind": "document",
+   "title": "Tout le monde va au Malawi",
+   "description": "Est-ce qu'il y a quelqu'un qui va rester avec la jeune écrivaine de cette histoire? (L'histoire et les illustrations créées lors d'un atelier de vacances au mois de juin 2019, facilitée par les services psychologiques communautaires de Sophiatown, à Johannesbourg).",
+   "language": "fr",
+   "license": "CC BY",
+   "license_owner": "African Storybook Initiative",
+   "author": "Caroline  Oyugi",
+   "path": [
+    "African Storybook Library (multiple languages)",
+    "French",
+    "Level 2"
+   ],
+   "files": [
+    {
+     "preset": "epub",
+     "file_id": "f88b0c64ea5762c89420338e3c84d34a",
+     "ext": "epub",
+     "size": 1103657
+    }
+   ]
+  },
+  {
+   "id": "a52e8fd393265f219933995c8ded2efa",
+   "parent_id": "69f3600732df501abb82776037afe13d",
+   "kind": "document",
+   "title": "Un Arc-En-Ciel De Passage Au Village",
+   "description": "Un garçon se promène dans les champs quand soudain il aperçoit un arc-en-ciel pour la première fois de sa vie. Il ne sait pas ce qu'est un arc-en-ciel, mais il aimerait pouvoir le garder dans son village.",
+   "language": "fr",
+   "license": "CC BY",
+   "license_owner": "African Storybook Initiative",
+   "author": " Patricia Roth",
+   "path": [
+    "African Storybook Library (multiple languages)",
+    "French",
+    "Level 2"
+   ],
+   "files": [
+    {
+     "preset": "epub",
+     "file_id": "ef934bfd7b3c507ebd8cae5f0222c601",
+     "ext": "epub",
+     "size": 1844134
+    }
+   ]
+  },
+  {
+   "id": "8463b4bef9195686ac1ae3d353a5ac47",
+   "parent_id": "69f3600732df501abb82776037afe13d",
+   "kind": "document",
+   "title": "Un Homme Très Grand",
+   "description": "Cette histoire raconte la vie d'un homme si grand que tout ce qui l'entoure est trop court ou trop petit. Il résout ce problème en créant des choses, qui correspondent à sa taille.",
+   "language": "fr",
+   "license": "CC BY",
+   "license_owner": "African Storybook Initiative",
+   "author": " Isabelle Duston et Véronique Biddau",
+   "path": [
+    "African Storybook Library (multiple languages)",
+    "French",
+    "Level 2"
+   ],
+   "files": [
+    {
+     "preset": "epub",
+     "file_id": "b86087eb2994b047515665647acc53cd",
+     "ext": "epub",
+     "size": 1417234
+    }
+   ]
+  },
+  {
+   "id": "f5320194e3965364adc7a76aa8fac222",
+   "parent_id": "69f3600732df501abb82776037afe13d",
+   "kind": "document",
+   "title": "Un Très Grand Bonhomme",
+   "description": "Le personnage de cette histoire est si grand qu'autour de lui tout est trop court, trop bas ou trop petit. Il résout ce problème en fabriquant des objets qui correspondent à sa taille.",
+   "language": "fr",
+   "license": "CC BY",
+   "license_owner": "African Storybook Initiative",
+   "author": " Nathalie Hecker",
+   "path": [
+    "African Storybook Library (multiple languages)",
+    "French",
+    "Level 2"
+   ],
+   "files": [
+    {
+     "preset": "epub",
+     "file_id": "5affba505734630423fe2d9df21be959",
+     "ext": "epub",
+     "size": 1414760
+    }
+   ]
+  },
+  {
+   "id": "dc45fbbcb1fb5aaf9a3664747eab0cc1",
+   "parent_id": "c9474805d93d567389f6b34d10cc458e",
+   "kind": "document",
+   "title": "Anansi Et Tortue",
+   "description": "Anansi ne veut pas partager ses délicieux ignames avec son ami, Tortue, et le persuade de ne pas en manger. Aussi quand Tortue invite Anansi à dîner dans sa maison sous l'eau, Tortue fait en sorte qu'Anansi ne profite pas non plus de la nourriture.",
+   "language": "fr",
+   "license": "CC BY",
+   "license_owner": "African Storybook Initiative",
+   "author": "Boulanger Mirei",
+   "path": [
+    "African Storybook Library (multiple languages)",
+    "French",
+    "Level 5"
+   ],
+   "files": [
+    {
+     "preset": "epub",
+     "file_id": "39860a5476b5eaafe66b82db1f98e0b6",
+     "ext": "epub",
+     "size": 1940308
+    }
+   ]
+  },
+  {
+   "id": "7204a97b3f1c5678aac365d03d54d02b",
+   "parent_id": "c9474805d93d567389f6b34d10cc458e",
+   "kind": "document",
+   "title": "Bouche et Main",
+   "description": "Bouche et Main sont les meilleurs amis du monde mais, un jour, Bouche perd sa femme, et rien ne va plus. Les outils s'égarent, les amis se fâchent, un drôle de chien surgit de nulle part……",
+   "language": "fr",
+   "license": "CC BY",
+   "license_owner": "African Storybook Initiative",
+   "author": "Anne  Pizard",
+   "path": [
+    "African Storybook Library (multiple languages)",
+    "French",
+    "Level 5"
+   ],
+   "files": [
+    {
+     "preset": "epub",
+     "file_id": "ecd6aae70a7f657ef5ce93c8ba35083e",
+     "ext": "epub",
+     "size": 1427449
+    }
+   ]
+  },
+  {
+   "id": "0578ea76596c5a77aebca69fe4e2ba39",
+   "parent_id": "c9474805d93d567389f6b34d10cc458e",
+   "kind": "document",
+   "title": "Katitu Momambo, L'Histoire D'Une Petite Fille Très Intelligente",
+   "description": "Katitu Momambo utilise son intelligence pour se sauver, elle et ses sœurs, d'un Serpent géant. Mais ensuite, ses sœurs l'abandonnent dans un puits et un éléphant l'avale. Comment Katitu s'est-elle sauvée ?",
+   "language": "fr",
+   "license": "CC BY",
+   "license_owner": "African Storybook Initiative",
+   "author": " Berthelot Paul (Bruno)",
+   "path": [
+    "African Storybook Library (multiple languages)",
+    "French",
+    "Level 5"
+   ],
+   "files": [
+    {
+     "preset": "epub",
+     "file_id": "5fbfbe60cf687575379be72782a18c3a",
+     "ext": "epub",
+     "size": 1849570
+    }
+   ]
+  },
+  {
+   "id": "97a931a968435bb78e5b818700eab2f1",
+   "parent_id": "c9474805d93d567389f6b34d10cc458e",
+   "kind": "document",
+   "title": "La grande sècheresse et Beelel Barka",
+   "description": "Confrontés à une longue saison sèche, les animaux font preuve de solidarité pour surmonter le problème.",
+   "language": "fr",
+   "license": "CC BY",
+   "license_owner": "African Storybook Initiative",
+   "author": "Fary  Silate",
+   "path": [
+    "African Storybook Library (multiple languages)",
+    "French",
+    "Level 5"
+   ],
+   "files": [
+    {
+     "preset": "epub",
+     "file_id": "ebb632beaf546a79154c480899d5d9fc",
+     "ext": "epub",
+     "size": 1665602
+    }
+   ]
+  },
+  {
+   "id": "b3f51812a1ba585c8f0e48320bb17989",
+   "parent_id": "c9474805d93d567389f6b34d10cc458e",
+   "kind": "document",
+   "title": "La Hyène Et Le Corbeau",
+   "description": "La Hyène veut savoir ce qu'est la marque blanche sur la nuque du Corbeau. En entendant qu'il s'agit de viande, elle veut aussi pouvoir voler dans les nuages pour avoir cette “viande”.",
+   "language": "fr",
+   "license": "CC BY",
+   "license_owner": "African Storybook Initiative",
+   "author": " Nadine Verdier",
+   "path": [
+    "African Storybook Library (multiple languages)",
+    "French",
+    "Level 5"
+   ],
+   "files": [
+    {
+     "preset": "epub",
+     "file_id": "678df275e8bf7477aadcf374170edf00",
+     "ext": "epub",
+     "size": 1998824
+    }
+   ]
+  },
+  {
+   "id": "2682ce5c133c532482f64acae89cfd38",
+   "parent_id": "c9474805d93d567389f6b34d10cc458e",
+   "kind": "document",
+   "title": "L'Arbre Qui Sauva Le Village D'Ombalantu",
+   "description": "Thaïmi  et son frère Angula aiment rendre visite à leur arbre préféré, un baobab. Un jour, alors que des voleurs s'approchent du village, Thaïmi  trouve un plan astucieux pour cacher et sauver tous ses habitants. Un arbre peut-il vraiment sauver un village ?",
+   "language": "fr",
+   "license": "CC BY",
+   "license_owner": "African Storybook Initiative",
+   "author": " Olivia Mahe",
+   "path": [
+    "African Storybook Library (multiple languages)",
+    "French",
+    "Level 5"
+   ],
+   "files": [
+    {
+     "preset": "epub",
+     "file_id": "ef43806eb1e6d187fb5d362ccf504f72",
+     "ext": "epub",
+     "size": 842404
+    }
+   ]
+  },
+  {
+   "id": "ca018514a35c521fa260b074824eee96",
+   "parent_id": "c9474805d93d567389f6b34d10cc458e",
+   "kind": "document",
+   "title": "L'Oiseau De Pluie",
+   "description": "Un oiseau magnifique vivait au cœur de la forêt, un oiseau qui faisait tomber la pluie. Mais les gens ne croyaient plus à cet oiseau, et ils cessèrent de prendre soin de lui. Une terrible sécheresse s'abattit alors sur le pays, jusqu'à ce qu'une petite fille aille dans la forêt retrouver l'oiseau de pluie et lui offre de la nourriture. La sécheresse prit fin, mais les gens ne voulurent toujours pas croire à l'oiseau de pluie.",
+   "language": "fr",
+   "license": "CC BY",
+   "license_owner": "African Storybook Initiative",
+   "author": " Nathalie Hecker",
+   "path": [
+    "African Storybook Library (multiple languages)",
+    "French",
+    "Level 5"
+   ],
+   "files": [
+    {
+     "preset": "epub",
+     "file_id": "b0fbe60b4dbbdc384d1c63c4066d0d53",
+     "ext": "epub",
+     "size": 2625188
+    }
+   ]
+  },
+  {
+   "id": "9a4f5c8bfab55e25a745dee6f5a291ad",
+   "parent_id": "c9474805d93d567389f6b34d10cc458e",
+   "kind": "document",
+   "title": "Le Lapin Sous Un Arbre",
+   "description": "Alors que le lapin est endormi sous un pommier, une pomme tombe sur le sol. Au même instant, le lapin entend une voix crier : « Cours, lapin, cours ! »",
+   "language": "fr",
+   "license": "CC BY",
+   "license_owner": "African Storybook Initiative",
+   "author": "Translators without Borders",
+   "path": [
+    "African Storybook Library (multiple languages)",
+    "French",
+    "Level 5"
+   ],
+   "files": [
+    {
+     "preset": "epub",
+     "file_id": "60246993ddbad42b1ee3b20434ddb198",
+     "ext": "epub",
+     "size": 2467045
+    }
+   ]
+  },
+  {
+   "id": "b94c5b568eaf5a36b2687b0b705c623c",
+   "parent_id": "c9474805d93d567389f6b34d10cc458e",
+   "kind": "document",
+   "title": "Les Baguettes Du Lion",
+   "description": "Au début des temps, seul le lion possédait des baguettes qui lui permettaient de détenir le pouvoir du feu. Les autres animaux et les humains décidèrent un jour qu'ils voulaient eux aussi profiter des bienfaits du feu et préparèrent un plan pour voler les baguettes servant à faire le feu.",
+   "language": "fr",
+   "license": "CC BY",
+   "license_owner": "African Storybook Initiative",
+   "author": " Lina Scarpellini",
+   "path": [
+    "African Storybook Library (multiple languages)",
+    "French",
+    "Level 5"
+   ],
+   "files": [
+    {
+     "preset": "epub",
+     "file_id": "5f640e6526ad42e0d6d7660185807110",
+     "ext": "epub",
+     "size": 2058629
+    }
+   ]
+  },
+  {
+   "id": "1b4cb232803c5ae8a10e52e4fb985d25",
+   "parent_id": "c9474805d93d567389f6b34d10cc458e",
+   "kind": "document",
+   "title": "Les Fruits",
+   "description": "Il était une fois une très jolie jeune fille que tous les hommes voulaient épouser. Dans la concession de sa famille poussait un arbre aux fruits délicieux. Ses parents décidèrent que leur fille se marierait au premier visiteur qui réussirait à rester chez eux toute une journée sans manger de fruit.",
+   "language": "fr",
+   "license": "CC BY",
+   "license_owner": "African Storybook Initiative",
+   "author": " Nathalie Hecker",
+   "path": [
+    "African Storybook Library (multiple languages)",
+    "French",
+    "Level 5"
+   ],
+   "files": [
+    {
+     "preset": "epub",
+     "file_id": "9bd56999618a70729b3e89b9f888f0ec",
+     "ext": "epub",
+     "size": 1406679
+    }
+   ]
+  },
+  {
+   "id": "d572e5138f36521393cf171716659859",
+   "parent_id": "c9474805d93d567389f6b34d10cc458e",
+   "kind": "document",
+   "title": "Un Œuf Pour Le Prix De La Fiancée",
+   "description": "Voici l'histoire d'un jeune home et d'un œuf très important qui lui avait été donné par sa grand-mère. Ce jeune homme ne prend pas bien soin de son œuf, mais, heureusement, la chance lui sourit.",
+   "language": "fr",
+   "license": "CC BY",
+   "license_owner": "African Storybook Initiative",
+   "author": "Marianne Pasty-Abdul Wahid",
+   "path": [
+    "African Storybook Library (multiple languages)",
+    "French",
+    "Level 5"
+   ],
+   "files": [
+    {
+     "preset": "epub",
+     "file_id": "637dca3e068da30eece29a100fe15a77",
+     "ext": "epub",
+     "size": 1873174
+    }
+   ]
+  },
+  {
+   "id": "87a6a261a3e25d818984516a245c6ffd",
+   "parent_id": "c9474805d93d567389f6b34d10cc458e",
+   "kind": "document",
+   "title": "Un Bébé Enlevé Par Des Grues",
+   "description": "Un groupe de grues aperçoit un bébé qui pleure et décide de l'emporter avec  elles.",
+   "language": "fr",
+   "license": "CC BY",
+   "license_owner": "African Storybook Initiative",
+   "author": " Stéphanie Bellumat",
+   "path": [
+    "African Storybook Library (multiple languages)",
+    "French",
+    "Level 5"
+   ],
+   "files": [
+    {
+     "preset": "epub",
+     "file_id": "1e22c6fab8bec6551d9cd3d4a560d7df",
+     "ext": "epub",
+     "size": 1141784
+    }
+   ]
+  },
+  {
+   "id": "692d08265f66533d90b5353b7bf2cd6f",
+   "parent_id": "c9474805d93d567389f6b34d10cc458e",
+   "kind": "document",
+   "title": "Un Crocodile Dans Mon Corps",
+   "description": "Ntombi vit avec une terrible maladie, et elle doit faire très attention pour rester forte et en bonne santé. Sa Grand-mère veille sur elle pour qu'elle ait une nourriture saine et les médicaments dont elle a besoin pour mener une vie normale.",
+   "language": "fr",
+   "license": "CC BY",
+   "license_owner": "African Storybook Initiative",
+   "author": "Translators without Borders",
+   "path": [
+    "African Storybook Library (multiple languages)",
+    "French",
+    "Level 5"
+   ],
+   "files": [
+    {
+     "preset": "epub",
+     "file_id": "419d1214463236bd38fb06926e220653",
+     "ext": "epub",
+     "size": 1095521
+    }
+   ]
+  },
+  {
+   "id": "41c35179e3d4539d9b5a6f836f4ac086",
+   "parent_id": "e101668c06d35584a277ba89a7f50c55",
+   "kind": "document",
+   "title": "Agent secret",
+   "description": "Quand Dr Sournois kidnappe les parents de Kay, elle est déterminée à les récupérer. (Histoire et illustrations créées par des enfants lors d'un atelier de vacances en juillet 2019, facilité par African Storybook, dans la bibliothèque de Pimville à Soweto).",
+   "language": "fr",
+   "license": "CC BY",
+   "license_owner": "African Storybook Initiative",
+   "author": "Caroline  Oyugi",
+   "path": [
+    "African Storybook Library (multiple languages)",
+    "French",
+    "Level 3"
+   ],
+   "files": [
+    {
+     "preset": "epub",
+     "file_id": "2291da191a95f65ea3ffff794ceb5e19",
+     "ext": "epub",
+     "size": 1404905
+    }
+   ]
+  },
+  {
+   "id": "72a63a57b43e50e8ab894f8a836b9381",
+   "parent_id": "e101668c06d35584a277ba89a7f50c55",
+   "kind": "document",
+   "title": "Akai Et Sa Natte Spéciale",
+   "description": "Cette jeune fille de la tribu des Turkanas a grandi avec une natte remarquable. La natte d'Akai l'a protégée du danger et, avec l'aide d'un petit oiseau, lui a permis de retrouver le chemin de sa maison alors qu'elle s'était perdue.",
+   "language": "fr",
+   "license": "CC BY",
+   "license_owner": "African Storybook Initiative",
+   "author": "Boulanger Mirei",
+   "path": [
+    "African Storybook Library (multiple languages)",
+    "French",
+    "Level 3"
+   ],
+   "files": [
+    {
+     "preset": "epub",
+     "file_id": "e07f9f0c19738a3d6b7be7da52fcb429",
+     "ext": "epub",
+     "size": 2247597
+    }
+   ]
+  },
+  {
+   "id": "3b5baeec699c515f80e27aa32416098d",
+   "parent_id": "e101668c06d35584a277ba89a7f50c55",
+   "kind": "document",
+   "title": "Chanter La Vérité: L'histoire De Miriam Makeba",
+   "description": "Découvrez l'histoire incroyable d'une petite fille qui a utilisé le don qu'elle avait, le chant, pour apporter la liberté à l'Afrique du Sud.",
+   "language": "fr",
+   "license": "CC BY",
+   "license_owner": "African Storybook Initiative",
+   "author": " Isabelle Barth",
+   "path": [
+    "African Storybook Library (multiple languages)",
+    "French",
+    "Level 3"
+   ],
+   "files": [
+    {
+     "preset": "epub",
+     "file_id": "45f7e24234521416ff9476473b280dec",
+     "ext": "epub",
+     "size": 1288853
+    }
+   ]
+  },
+  {
+   "id": "e9744e8100d55aa38c520b1f04df3c2b",
+   "parent_id": "e101668c06d35584a277ba89a7f50c55",
+   "kind": "document",
+   "title": "Coq Et Lièvre",
+   "description": "Faites attention à ce qui peut arriver quand vous faites une farce à quelqu'un.",
+   "language": "fr",
+   "license": "CC BY",
+   "license_owner": "African Storybook Initiative",
+   "author": " Gilles Falcone",
+   "path": [
+    "African Storybook Library (multiple languages)",
+    "French",
+    "Level 3"
+   ],
+   "files": [
+    {
+     "preset": "epub",
+     "file_id": "f076716755b7c3b018c39c3554a524c5",
+     "ext": "epub",
+     "size": 1329263
+    }
+   ]
+  },
+  {
+   "id": "f670c882591e5fd2a06166673ff52003",
+   "parent_id": "e101668c06d35584a277ba89a7f50c55",
+   "kind": "document",
+   "title": "Des Amis Devenus Ennemis",
+   "description": "Est-ce que Hyène si travaillant tirera une leçon de Lièvre, son ami paresseux?",
+   "language": "fr",
+   "license": "CC BY",
+   "license_owner": "African Storybook Initiative",
+   "author": " Lina Scarpellini",
+   "path": [
+    "African Storybook Library (multiple languages)",
+    "French",
+    "Level 3"
+   ],
+   "files": [
+    {
+     "preset": "epub",
+     "file_id": "f0c7a5ed148191ca0b530acbaf13b654",
+     "ext": "epub",
+     "size": 1821249
+    }
+   ]
+  },
+  {
+   "id": "16cb4111af1c5c318a31394824c95721",
+   "parent_id": "e101668c06d35584a277ba89a7f50c55",
+   "kind": "document",
+   "title": "Des animaux que nous avons vus",
+   "description": "Un voyage en famille pour voir des animaux. (Histoire et des illustrations créées lors d'un atelier de vacances en Juin 2019, facilité par des services psychologiques communautaires de Sophiatown, à Johannesbourg.)",
+   "language": "fr",
+   "license": "CC BY",
+   "license_owner": "African Storybook Initiative",
+   "author": "Caroline  Oyugi",
+   "path": [
+    "African Storybook Library (multiple languages)",
+    "French",
+    "Level 3"
+   ],
+   "files": [
+    {
+     "preset": "epub",
+     "file_id": "59b0cfc844b4e2b35d5666f09e4df67f",
+     "ext": "epub",
+     "size": 1400567
+    }
+   ]
+  },
+  {
+   "id": "d13d52955fb7511cb426a9f2546bcd86",
+   "parent_id": "e101668c06d35584a277ba89a7f50c55",
+   "kind": "document",
+   "title": "Des Aventures Avec Des Mots Et Des Phrases",
+   "description": "Des mots et des phrases pour l'alphabétisation précoce.",
+   "language": "fr",
+   "license": "CC BY",
+   "license_owner": "African Storybook Initiative",
+   "author": " Véronique Biddau et Isabelle Duston",
+   "path": [
+    "African Storybook Library (multiple languages)",
+    "French",
+    "Level 3"
+   ],
+   "files": [
+    {
+     "preset": "epub",
+     "file_id": "d8da64a074c4e237ab9720df6d921840",
+     "ext": "epub",
+     "size": 3660946
+    }
+   ]
+  },
+  {
+   "id": "7f544f5b8e6f52a58897b01003c9f6d8",
+   "parent_id": "e101668c06d35584a277ba89a7f50c55",
+   "kind": "document",
+   "title": "Interdit Aux Cochons",
+   "description": "Cette histoire explique pourquoi les cochons ont des nez plats. Que nous enseigne-t-elle d'autre ?",
+   "language": "fr",
+   "license": "CC BY",
+   "license_owner": "African Storybook Initiative",
+   "author": " Isabelle Barth",
+   "path": [
+    "African Storybook Library (multiple languages)",
+    "French",
+    "Level 3"
+   ],
+   "files": [
+    {
+     "preset": "epub",
+     "file_id": "cddf96fb453a191ec490e35dc42fb841",
+     "ext": "epub",
+     "size": 1488525
+    }
+   ]
+  },
+  {
+   "id": "67bee881e8eb562ea5475f18bdd4475f",
+   "parent_id": "e101668c06d35584a277ba89a7f50c55",
+   "kind": "document",
+   "title": "Kalabushe, La Bavarde",
+   "description": "Kalabushe est amicale, curieuse et elle adore parler. Cela lui attire souvent des ennuis mais l'aide aussi à s'évader. Qu'avez-vous appris avec Kalabusche?",
+   "language": "fr",
+   "license": "CC BY",
+   "license_owner": "African Storybook Initiative",
+   "author": " Johanne Jean-maître",
+   "path": [
+    "African Storybook Library (multiple languages)",
+    "French",
+    "Level 3"
+   ],
+   "files": [
+    {
+     "preset": "epub",
+     "file_id": "c17046298f7f4c4dbf520b90044065e7",
+     "ext": "epub",
+     "size": 1949097
+    }
+   ]
+  },
+  {
+   "id": "b359591ae6435a4295b564e8f5557c33",
+   "parent_id": "e101668c06d35584a277ba89a7f50c55",
+   "kind": "document",
+   "title": "Keeper Et Son Orphelinat Spécial",
+   "description": "Une histoire sur la survie de petits animaux qui arrivent à l'orphelinat. Ces petits animaux sont nourris et entretenus par une personne engagée ainsi que son équipe d'assistants.",
+   "language": "fr",
+   "license": "CC BY",
+   "license_owner": "African Storybook Initiative",
+   "author": " Johanne Jean-maître",
+   "path": [
+    "African Storybook Library (multiple languages)",
+    "French",
+    "Level 3"
+   ],
+   "files": [
+    {
+     "preset": "epub",
+     "file_id": "fd6684bb02390db87be5d6f9f11f35b9",
+     "ext": "epub",
+     "size": 2886129
+    }
+   ]
+  },
+  {
+   "id": "fbb2250a04405b21b688d1067b39bea1",
+   "parent_id": "e101668c06d35584a277ba89a7f50c55",
+   "kind": "document",
+   "title": "L'arbre de la paix",
+   "description": "Nous avons tous besoin d'un lieu où nous pouvons trouver la paix. (L'histoire créée par les enfants pendant un atelier de vacances au mois de Juillet 2019, facilité par African Storybook dans la bibliothèque Pimville à Soweto).",
+   "language": "fr",
+   "license": "CC BY",
+   "license_owner": "African Storybook Initiative",
+   "author": "Caroline  Oyugi",
+   "path": [
+    "African Storybook Library (multiple languages)",
+    "French",
+    "Level 3"
+   ],
+   "files": [
+    {
+     "preset": "epub",
+     "file_id": "3cfa041393cb8841e83125926af3647d",
+     "ext": "epub",
+     "size": 1488967
+    }
+   ]
+  },
+  {
+   "id": "d9d12d0c597658ac8915ef2e7c6981fa",
+   "parent_id": "e101668c06d35584a277ba89a7f50c55",
+   "kind": "document",
+   "title": "La Balançoire De Kéké",
+   "description": "Kéké se balance sur sa balançoire préférée. Elle va haut, très haut. Elle a peur d'être envoyée sur la lune.",
+   "language": "fr",
+   "license": "CC BY",
+   "license_owner": "African Storybook Initiative",
+   "author": " Isabelle Barth",
+   "path": [
+    "African Storybook Library (multiple languages)",
+    "French",
+    "Level 3"
+   ],
+   "files": [
+    {
+     "preset": "epub",
+     "file_id": "54963a72a40e6263231cd1ac79e16305",
+     "ext": "epub",
+     "size": 1751009
+    }
+   ]
+  },
+  {
+   "id": "81ca04d82e8c5b49894c8259efc3ca88",
+   "parent_id": "e101668c06d35584a277ba89a7f50c55",
+   "kind": "document",
+   "title": "La jeune fille qui devint riche",
+   "description": "Deux jeunes filles sont à la recherché de nourriture. Elles rencontrent toutes deux une vieille femme sur leur chemin, mais une seule d'entre elles accepte de l'aider.",
+   "language": "fr",
+   "license": "CC BY",
+   "license_owner": "African Storybook Initiative",
+   "author": " Isabelle Duston et Véronique Biddau",
+   "path": [
+    "African Storybook Library (multiple languages)",
+    "French",
+    "Level 3"
+   ],
+   "files": [
+    {
+     "preset": "epub",
+     "file_id": "c7554c1f95d86213cc6e4140322b1009",
+     "ext": "epub",
+     "size": 2259146
+    }
+   ]
+  },
+  {
+   "id": "9ba1f4ad7c695a85b97d2f2244184b14",
+   "parent_id": "e101668c06d35584a277ba89a7f50c55",
+   "kind": "document",
+   "title": "La Natte Spéciale D'Akai",
+   "description": "This young Turkana girl grows up with a most unusual and remarkable mat. Akai's mat protects her from harm and, with the help of a little bird, helps her to find her way home after she gets lost in the hills.",
+   "language": "fr",
+   "license": "CC BY",
+   "license_owner": "African Storybook Initiative",
+   "author": "Meike Wernicke",
+   "path": [
+    "African Storybook Library (multiple languages)",
+    "French",
+    "Level 3"
+   ],
+   "files": [
+    {
+     "preset": "epub",
+     "file_id": "8333da47dd0a4ecf1213df329004cc64",
+     "ext": "epub",
+     "size": 2243336
+    }
+   ]
+  },
+  {
+   "id": "5c6ad14a7ad55980bddf48e4d5843687",
+   "parent_id": "e101668c06d35584a277ba89a7f50c55",
+   "kind": "document",
+   "title": "Le Bébé Éléphant Est Très Curieux",
+   "description": "Il y a longtemps, le nez de l'éléphant était gros et court, mais à cause d'un petit éléphant curieux, ils ont maintenant de très longs nez.",
+   "language": "fr",
+   "license": "CC BY",
+   "license_owner": "African Storybook Initiative",
+   "author": " Isabelle Duston et Véronique Biddau",
+   "path": [
+    "African Storybook Library (multiple languages)",
+    "French",
+    "Level 3"
+   ],
+   "files": [
+    {
+     "preset": "epub",
+     "file_id": "77a6f8de87c95bb553c99e277f14b3ca",
+     "ext": "epub",
+     "size": 2004128
+    }
+   ]
+  },
+  {
+   "id": "ae2733d46c645ee28532a57bac32aaf3",
+   "parent_id": "e101668c06d35584a277ba89a7f50c55",
+   "kind": "document",
+   "title": "Le Chacal Affamé Et Les Raisins Acidulés",
+   "description": "Un chacal affamé découvre un verger où des grappes de raisins bien mûrs pendent d'une branche. Le chacal saute pour attraper les raisins, mais il tombe sur le dos. Il continue de sauter, chaque fois un peu plus haut, mais il tombe toujours sur le dos, se frappant toujours un peu plus fort à chaque reprise. Réussira-t-il à attraper les raisins?",
+   "language": "fr",
+   "license": "CC BY",
+   "license_owner": "African Storybook Initiative",
+   "author": " Lina Scarpellini",
+   "path": [
+    "African Storybook Library (multiple languages)",
+    "French",
+    "Level 3"
+   ],
+   "files": [
+    {
+     "preset": "epub",
+     "file_id": "fc174507cffdc2107b1e7f4755ac4d96",
+     "ext": "epub",
+     "size": 1185253
+    }
+   ]
+  },
+  {
+   "id": "0a8b1371f9945acaa2879ed73f381f5f",
+   "parent_id": "e101668c06d35584a277ba89a7f50c55",
+   "kind": "document",
+   "title": "Le chat et le chien - Le chat est jaune",
+   "description": "Qui frappe à la porte ? C'est le chat. Il est jaune. Un chat jaune ?",
+   "language": "fr",
+   "license": "CC BY",
+   "license_owner": "African Storybook Initiative",
+   "author": "Stefanie Zaske",
+   "path": [
+    "African Storybook Library (multiple languages)",
+    "French",
+    "Level 3"
+   ],
+   "files": [
+    {
+     "preset": "epub",
+     "file_id": "f638f758ffffcedd4522274b36744343",
+     "ext": "epub",
+     "size": 1964663
+    }
+   ]
+  },
+  {
+   "id": "74556481d7eb553eb93efdcfe42f63a1",
+   "parent_id": "e101668c06d35584a277ba89a7f50c55",
+   "kind": "document",
+   "title": "Le chat, le chien et l'œuf",
+   "description": "Le chat et le chien sont de bons amis. Ils voient un œuf dans l'herbe. Qu'est-ce qu'ils vont faire avec cela ?",
+   "language": "fr",
+   "license": "CC BY",
+   "license_owner": "African Storybook Initiative",
+   "author": "Stefanie Zaske",
+   "path": [
+    "African Storybook Library (multiple languages)",
+    "French",
+    "Level 3"
+   ],
+   "files": [
+    {
+     "preset": "epub",
+     "file_id": "00827f793a4038f8d501850b1087bbad",
+     "ext": "epub",
+     "size": 1618222
+    }
+   ]
+  },
+  {
+   "id": "e9600223e33d59edb4bc340c83a4fada",
+   "parent_id": "e101668c06d35584a277ba89a7f50c55",
+   "kind": "document",
+   "title": "Le chat, le chien et le ballon",
+   "description": "Le chat et le chien sont de bons amis. Ils aiment bien jouer au ballon ensemble.",
+   "language": "fr",
+   "license": "CC BY",
+   "license_owner": "African Storybook Initiative",
+   "author": "Stefanie Zaske",
+   "path": [
+    "African Storybook Library (multiple languages)",
+    "French",
+    "Level 3"
+   ],
+   "files": [
+    {
+     "preset": "epub",
+     "file_id": "9753c3c93adf12c063c9ffab4057ca5a",
+     "ext": "epub",
+     "size": 1395350
+    }
+   ]
+  },
+  {
+   "id": "3b0c0885d5e4574daebac578b7ad0b36",
+   "parent_id": "e101668c06d35584a277ba89a7f50c55",
+   "kind": "document",
+   "title": "Le Crocodile Et Le Babouin",
+   "description": "Crocodile et Babouin sont de bons amis et tout va bien... jusqu'à ce que Crocodile tombe malade. On dirait que Babouin va devoir faire un grand sacrifice s'il veut que son ami guérisse.",
+   "language": "fr",
+   "license": "CC BY",
+   "license_owner": "African Storybook Initiative",
+   "author": "Gilles Falcone",
+   "path": [
+    "African Storybook Library (multiple languages)",
+    "French",
+    "Level 3"
+   ],
+   "files": [
+    {
+     "preset": "epub",
+     "file_id": "290f3c8dc7a4afe698eb0fd9137e2121",
+     "ext": "epub",
+     "size": 1538007
+    }
+   ]
+  },
+  {
+   "id": "dbbc5d5e7c02572f961db00e522baaae",
+   "parent_id": "e101668c06d35584a277ba89a7f50c55",
+   "kind": "document",
+   "title": "Le Lièvre Et L'Éléphant",
+   "description": "Le lièvre s'achète des souliers à la mode et l'éléphant en est jaloux. Le lièvre profite de la jalousie de l'éléphant pour le tromper.",
+   "language": "fr",
+   "license": "CC BY",
+   "license_owner": "African Storybook Initiative",
+   "author": " Lina Scarpellini",
+   "path": [
+    "African Storybook Library (multiple languages)",
+    "French",
+    "Level 3"
+   ],
+   "files": [
+    {
+     "preset": "epub",
+     "file_id": "0b94bbda159bdeb1600ea85f38329030",
+     "ext": "epub",
+     "size": 2163587
+    }
+   ]
+  },
+  {
+   "id": "71176a6a849d5c6ea481ae7314900beb",
+   "parent_id": "e101668c06d35584a277ba89a7f50c55",
+   "kind": "document",
+   "title": "Le Nez Crochu De Tortue",
+   "description": "Cette histoire nous offre une bonne morale à adopter dans nos vies.",
+   "language": "fr",
+   "license": "CC BY",
+   "license_owner": "African Storybook Initiative",
+   "author": " Johanne Jean-maître",
+   "path": [
+    "African Storybook Library (multiple languages)",
+    "French",
+    "Level 3"
+   ],
+   "files": [
+    {
+     "preset": "epub",
+     "file_id": "9967282110507b9564588b809e1f5ac5",
+     "ext": "epub",
+     "size": 710803
+    }
+   ]
+  },
+  {
+   "id": "df9941990ab657479c4f3d69047200ed",
+   "parent_id": "e101668c06d35584a277ba89a7f50c55",
+   "kind": "document",
+   "title": "Le père, le fils et l'âne",
+   "description": "Il est impossible à satisfaire tout le monde. Voici la version éthiopienne de la fable d'Aesop.",
+   "language": "fr",
+   "license": "CC BY",
+   "license_owner": "African Storybook Initiative",
+   "author": "Jacqueline  Meugnier",
+   "path": [
+    "African Storybook Library (multiple languages)",
+    "French",
+    "Level 3"
+   ],
+   "files": [
+    {
+     "preset": "epub",
+     "file_id": "762d63d6ba980481ca240d027dda878d",
+     "ext": "epub",
+     "size": 961902
+    }
+   ]
+  },
+  {
+   "id": "009fcbdeef0056de9e5890cdae73c9b4",
+   "parent_id": "e101668c06d35584a277ba89a7f50c55",
+   "kind": "document",
+   "title": "Le Pou Écrasé",
+   "description": "Deux jeunes hommes ayant perdu les vaches qu'ils surveillaient cherchent leurs bêtes jusqu'à ce qu'il soit très tard. Il voient une maison avec une lumière allumée, et décident d'y entrer. Un pou leur offre à manger et à boire, et quitte la maison. Les jeunes hommes acceptent l'hospitalité du pou, mais le regrettent par la suite.",
+   "language": "fr",
+   "license": "CC BY",
+   "license_owner": "African Storybook Initiative",
+   "author": " Maïté Indacochéa",
+   "path": [
+    "African Storybook Library (multiple languages)",
+    "French",
+    "Level 3"
+   ],
+   "files": [
+    {
+     "preset": "epub",
+     "file_id": "e18e05dd72f723d3c96e7261aa195a82",
+     "ext": "epub",
+     "size": 1695191
+    }
+   ]
+  },
+  {
+   "id": "1b89b17e865f5a6cbc7514de14d44ff4",
+   "parent_id": "e101668c06d35584a277ba89a7f50c55",
+   "kind": "document",
+   "title": "Le Premier Homme Et La Première Femme",
+   "description": "Une histoire sur les débuts du monde et les premiers  hommes. Nés serpents, ils ont surgi des profondeurs d'une mare sombre et froide pour entrer dans un monde lumineux et coloré. Lors de leur montée vers la surface, les serpents ont changé de forme.",
+   "language": "fr",
+   "license": "CC BY",
+   "license_owner": "African Storybook Initiative",
+   "author": " Marianne Pasty-Abdul Wahid",
+   "path": [
+    "African Storybook Library (multiple languages)",
+    "French",
+    "Level 3"
+   ],
+   "files": [
+    {
+     "preset": "epub",
+     "file_id": "faceebf4744697a36ae5944164b4b291",
+     "ext": "epub",
+     "size": 998742
+    }
+   ]
+  },
+  {
+   "id": "46ff12ff345b5d71a5aa7ce9240db8fd",
+   "parent_id": "e101668c06d35584a277ba89a7f50c55",
+   "kind": "document",
+   "title": "Le Roi Des Oiseaux",
+   "description": "Les oiseaux veulent avoir un roi, mais ils n'arrivent pas à le choisir. Ils décident que l'oiseau qui volera le plus haut deviendra roi. Le vautour africain pense qu'il a gagné, mais un oiseau minuscule lui joue un tour. Les oiseaux réussiront-il à trouver leur roi ?",
+   "language": "fr",
+   "license": "CC BY",
+   "license_owner": "African Storybook Initiative",
+   "author": " Nathalie Hecker",
+   "path": [
+    "African Storybook Library (multiple languages)",
+    "French",
+    "Level 3"
+   ],
+   "files": [
+    {
+     "preset": "epub",
+     "file_id": "8beff04a37d30aea56dc8658cfec5b68",
+     "ext": "epub",
+     "size": 1369923
+    }
+   ]
+  },
+  {
+   "id": "acfd018bdf5956e18f06c9b7cc040d5c",
+   "parent_id": "e101668c06d35584a277ba89a7f50c55",
+   "kind": "document",
+   "title": "Maman Singe Et La Femme Du Chasseur",
+   "description": "Tous les petits de Maman Singe sont morts, et sa tristesse croît de jour en jour. Lorsqu'elle donne à nouveau naissance à un bébé, elle est déterminée à ce qu'il ait davantage de chance que les précédents.",
+   "language": "fr",
+   "license": "CC BY",
+   "license_owner": "African Storybook Initiative",
+   "author": " Nathalie Hecker",
+   "path": [
+    "African Storybook Library (multiple languages)",
+    "French",
+    "Level 3"
+   ],
+   "files": [
+    {
+     "preset": "epub",
+     "file_id": "04d3506a11544cab21b357a768bbf910",
+     "ext": "epub",
+     "size": 1050583
+    }
+   ]
+  },
+  {
+   "id": "e5696e3cbcb55fa199eb9edc10bce691",
+   "parent_id": "e101668c06d35584a277ba89a7f50c55",
+   "kind": "document",
+   "title": "Namukhaywa",
+   "description": "Un homme est père de 6 filles, et il menace sa femme de la répudier si elle ne donne pas naissance à un garçon. La femme accouche de jumeaux, une fille et un garçon, Lis l'histoire pour connaître la suite.",
+   "language": "fr",
+   "license": "CC BY",
+   "license_owner": "African Storybook Initiative",
+   "author": " Isabelle Duston et Véronique Biddau",
+   "path": [
+    "African Storybook Library (multiple languages)",
+    "French",
+    "Level 3"
+   ],
+   "files": [
+    {
+     "preset": "epub",
+     "file_id": "85ae270a179d1917275ab66e8a2d92b7",
+     "ext": "epub",
+     "size": 2180667
+    }
+   ]
+  },
+  {
+   "id": "7a206e038d2851db80d457346e220ef9",
+   "parent_id": "e101668c06d35584a277ba89a7f50c55",
+   "kind": "document",
+   "title": "Père Et Fils",
+   "description": "Une histoire en deux langues : luganda et français. Les enfants doivent-ils toujours faire ce que leur disent les adultes ?",
+   "language": "fr",
+   "license": "CC BY",
+   "license_owner": "African Storybook Initiative",
+   "author": " Suzanne Alban",
+   "path": [
+    "African Storybook Library (multiple languages)",
+    "French",
+    "Level 3"
+   ],
+   "files": [
+    {
+     "preset": "epub",
+     "file_id": "cb168ef6911d4f69aedc137889aef653",
+     "ext": "epub",
+     "size": 1494932
+    }
+   ]
+  },
+  {
+   "id": "d4b0129961c05be59ecf23d7411030dc",
+   "parent_id": "e101668c06d35584a277ba89a7f50c55",
+   "kind": "document",
+   "title": "Tortue Trouve Sa Maison",
+   "description": "Tortue cherche sa maison. Où va-t-elle la trouver ?",
+   "language": "fr",
+   "license": "CC BY",
+   "license_owner": "African Storybook Initiative",
+   "author": "Translators without Borders",
+   "path": [
+    "African Storybook Library (multiple languages)",
+    "French",
+    "Level 3"
+   ],
+   "files": [
+    {
+     "preset": "epub",
+     "file_id": "c792aa17b504302a7c42579974555a02",
+     "ext": "epub",
+     "size": 1585401
+    }
+   ]
+  },
+  {
+   "id": "d9b5bee2733653e8b98e2ff2de43a3c6",
+   "parent_id": "e101668c06d35584a277ba89a7f50c55",
+   "kind": "document",
+   "title": "Un Désaccord Sur L'Importance De Divers Emplois",
+   "description": "Certains emplois sont ils plus importants que d'autres?",
+   "language": "fr",
+   "license": "CC BY",
+   "license_owner": "African Storybook Initiative",
+   "author": " Translators without Borders",
+   "path": [
+    "African Storybook Library (multiple languages)",
+    "French",
+    "Level 3"
+   ],
+   "files": [
+    {
+     "preset": "epub",
+     "file_id": "df3a96ff8e2dbb2f80ff420ba948d38b",
+     "ext": "epub",
+     "size": 1545850
+    }
+   ]
+  },
+  {
+   "id": "98e7b29175e65c7d81853734ceeeda26",
+   "parent_id": "e101668c06d35584a277ba89a7f50c55",
+   "kind": "document",
+   "title": "Un Poisson Et Un Cadeau",
+   "description": "Yusuf attend avec impatience le retour de son père de la pêche. Pour son anniversaire, il a promis de lui apporter un cadeau.",
+   "language": "fr",
+   "license": "CC BY",
+   "license_owner": "African Storybook Initiative",
+   "author": " Lina Scarpellini",
+   "path": [
+    "African Storybook Library (multiple languages)",
+    "French",
+    "Level 3"
+   ],
+   "files": [
+    {
+     "preset": "epub",
+     "file_id": "de2241f1c0fb6a0ee46989652c239967",
+     "ext": "epub",
+     "size": 1059272
+    }
+   ]
+  },
+  {
+   "id": "afb16967c1de5d4a91e95f08bfd45dae",
+   "parent_id": "e101668c06d35584a277ba89a7f50c55",
+   "kind": "document",
+   "title": "Un Samedi Après-Midi De Grande Chaleur",
+   "description": "Un après-midi de grande chaleur, trois enfants jouent à côté de la rivière. Même s'ils n'ont pas le droit de nager, ils commencent rapidement à se déshabiller et à s'éclabousser dans l'eau. Quand ils veulent rentrer, ils ne trouvent plus leurs habits. Comment vont-ils expliquer cela à leur mère ?",
+   "language": "fr",
+   "license": "CC BY",
+   "license_owner": "African Storybook Initiative",
+   "author": " Isabelle Barth",
+   "path": [
+    "African Storybook Library (multiple languages)",
+    "French",
+    "Level 3"
+   ],
+   "files": [
+    {
+     "preset": "epub",
+     "file_id": "83528838f8b44e0deb7a3bb16ec08c6e",
+     "ext": "epub",
+     "size": 1649153
+    }
+   ]
+  },
+  {
+   "id": "8159bbb431ec5e8e95fec972359331da",
+   "parent_id": "e101668c06d35584a277ba89a7f50c55",
+   "kind": "document",
+   "title": "Undeelu!",
+   "description": "C'est l'histoire d'un être mystique qui vit dans la forêt qui se nourrit à l'aide d'une calebasse dont l'incantation est '' Undeelu.''",
+   "language": "fr",
+   "license": "CC BY",
+   "license_owner": "African Storybook Initiative",
+   "author": "Bienvenu  Azehoungbo",
+   "path": [
+    "African Storybook Library (multiple languages)",
+    "French",
+    "Level 3"
+   ],
+   "files": [
+    {
+     "preset": "epub",
+     "file_id": "3f5897f54f54c4ebd051181312e56abf",
+     "ext": "epub",
+     "size": 2317396
+    }
+   ]
+  },
+  {
+   "id": "2711a8796916542fb5b5959267dc5bd2",
+   "parent_id": "e101668c06d35584a277ba89a7f50c55",
+   "kind": "document",
+   "title": "Walugo et les poissons",
+   "description": "Walugo ne résiste pas à la tentation de manger les bons morceaux de poisson frit !",
+   "language": "fr",
+   "license": "CC BY",
+   "license_owner": "African Storybook Initiative",
+   "author": "Nicole  Ehrhart",
+   "path": [
+    "African Storybook Library (multiple languages)",
+    "French",
+    "Level 3"
+   ],
+   "files": [
+    {
+     "preset": "epub",
+     "file_id": "39986efb64a8655939996ff657f7b131",
+     "ext": "epub",
+     "size": 1746861
+    }
+   ]
+  },
+  {
+   "id": "78e53a9ec998501491042ba2d1d5f384",
+   "parent_id": "e101668c06d35584a277ba89a7f50c55",
+   "kind": "document",
+   "title": "Zìnzìnklézìn Le Chaton",
+   "description": "Pourquoi la panthère et le chat ne sont plus amis? Découvrez pourquoi dans l'histoire d'un chaton intelligent nommé Zìnzìnklézìn. Cette histoire est basée sur un conte populaire de la République du Bénin.",
+   "language": "fr",
+   "license": "CC BY",
+   "license_owner": "African Storybook Initiative",
+   "author": "Bienvenu  Azehoungbo",
+   "path": [
+    "African Storybook Library (multiple languages)",
+    "French",
+    "Level 3"
+   ],
+   "files": [
+    {
+     "preset": "epub",
+     "file_id": "417e5c66501c01d9a3ae28568c3b67be",
+     "ext": "epub",
+     "size": 2559590
+    }
+   ]
+  }
+ ],
+ "refused": []
+}
