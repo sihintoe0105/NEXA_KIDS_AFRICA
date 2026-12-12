@@ -32,10 +32,19 @@ jobs:
             .buildozer
           key: buildozer-${{ hashFiles('buildozer.spec') }}
 
-      - name: Compiler l'APK
+      - name: Préparer le SDK (1re passe, échec toléré)
         run: |
           pip install buildozer cython virtualenv
-          buildozer -v android debug
+          buildozer -v android debug || true
+
+      - name: Installer des build-tools stables
+        run: |
+          SDK=$HOME/.buildozer/android/platform/android-sdk
+          yes | $SDK/tools/bin/sdkmanager --sdk_root=$SDK --licenses || true
+          $SDK/tools/bin/sdkmanager --sdk_root=$SDK "build-tools;34.0.0"
+
+      - name: Compiler l'APK
+        run: buildozer -v android debug
 
       - name: Publier l'APK
         uses: actions/upload-artifact@v4
