@@ -4,7 +4,7 @@ package.name = nexakids
 package.domain = org.nexakids
 source.dir = .
 source.include_exts = py,png,jpg,kv,json,ogg,wav,ttf
-source.exclude_dirs = tests,tools,.github,bin
+source.exclude_dirs = tests,tools,.github,bin,__pycache__
 version = 1.0.0
 # Versions a FIGER apres test (proposition, a verifier sur votre environnement)
 requirements = python3,kivy==2.3.0
